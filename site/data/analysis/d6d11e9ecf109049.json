@@ -1,0 +1,159 @@
+{
+ "found": true,
+ "region": "國內",
+ "category": "國際關係",
+ "summary": "川普與習近平在邁阿密G20期間舉行晚宴會談，是兩人今年第四度會面。議題包括2027年1月10日到期的貿易休戰、AI晶片管制與走私、對台軍售，以及能源與關稅。",
+ "summary_src": [
+  0,
+  1,
+  3
+ ],
+ "pro": {
+  "stance": "持續元首對話有助穩定美中關係、延長貿易休戰，也能避免關稅戰重啟。",
+  "points": [
+   {
+    "text": "川普表示貿易休戰將延長，雙方保持接觸可降低關稅戰重燃的風險。",
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "text": "今年已有訪中、訪美、APEC三次會面，頻繁對話被視為維持緩和的機制。",
+    "src": [
+     0,
+     3
+    ]
+   },
+   {
+    "text": "有分析認為，川普可藉此鞏固對中政策的成果。",
+    "src": [
+     2
+    ]
+   },
+   {
+    "text": "有大西洋理事會專家指川普對台立場是「台灣就是台灣」，不必擔心他在台灣議題上讓步。",
+    "src": [
+     2
+    ]
+   }
+  ]
+ },
+ "con": {
+  "stance": "會談恐只有空泛承諾，晶片管制、對台軍售等結構性分歧沒有解決，美方還可能因此讓步。",
+  "points": [
+   {
+    "text": "大西洋理事會分析師認為，最可能的結果是沒有實質成果，只承諾維持建設性對話。",
+    "src": [
+     0
+    ]
+   },
+   {
+    "text": "對台140億美元軍售自5月起擱置，川普曾稱其為「談判籌碼」，引發疑慮。",
+    "src": [
+     3,
+     2
+    ]
+   },
+   {
+    "text": "美國兩黨議員要求加強限制中國取得先進晶片，還有輝達晶片走私調查，與緩和路線有衝突。",
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "text": "川普因期中選舉失利而政治上被削弱，外界質疑他的談判籌碼。",
+    "src": [
+     2
+    ]
+   }
+  ]
+ },
+ "support_pct": {
+  "pro": 35,
+  "con": 40,
+  "neutral": 25
+ },
+ "basis": "搜尋到的多為外媒與智庫的會前分析和評論，沒有查到PTT、Dcard、臉書等平台的網友討論，也沒有相關民調。比例是依媒體與分析評論的傾向所做的粗略估計。",
+ "basis_src": [
+  0,
+  2,
+  3
+ ],
+ "confidence": "低",
+ "comparison": [
+  {
+   "aspect": "貿易休戰",
+   "pro": "川普稱休戰將延長，可避免重啟關稅戰。",
+   "con": "休戰1月10日到期，中方尚未確認延長。",
+   "src": [
+    1,
+    3
+   ]
+  },
+  {
+   "aspect": "科技與晶片",
+   "pro": "對話可管控摩擦，避免出口管制升級。",
+   "con": "國會推動更嚴格管制，走私案使互信下降。",
+   "src": [
+    3,
+    0
+   ]
+  },
+  {
+   "aspect": "台灣議題",
+   "pro": "有專家認為川普不會在台灣議題上讓步。",
+   "con": "軍售擱置，北京正爭取延後或取消。",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "aspect": "實質成果",
+   "pro": "維持元首溝通本身就是穩定因素。",
+   "con": "分析預期成果有限，多為口頭承諾。",
+   "src": [
+    0
+   ]
+  },
+  {
+   "aspect": "美方談判地位",
+   "pro": "川普可藉此鞏固對中政策成果。",
+   "con": "期中選舉失利，川普政治地位被削弱。",
+   "src": [
+    2,
+    3
+   ]
+  }
+ ],
+ "commentary": "支持者的論點偏重風險管理：元首頻繁接觸，加上休戰延長，能降低市場和供應鏈的不確定性。質疑者的重點則是實質進展。分析預期這次可能只有空泛承諾，而晶片管制、台灣軍售等核心分歧仍懸而未決。正方比較沒有說明，延長休戰是否要以科技或台灣議題的讓步交換。反方則較少討論，若沒有元首層級的對話，關稅與出口管制衝突升高的可能成本。另外，本次搜尋到的多是會前報導與智庫評論，沒有查到會後正式聲明，也缺乏一般網友與民調的資料，因此民意比例只能粗估。後續值得觀察的事實有：休戰是否正式延長及期限、對台軍售是否解禁、晶片出口管制是否調整，以及雙方對會談內容的說法是否一致。",
+ "sources": [
+  {
+   "title": "Trump sidesteps question on China trade truce as Xi arrives in Miami for G20",
+   "url": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage",
+   "site": "SCMP",
+   "date": "2026-12-14 00:22"
+  },
+  {
+   "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
+   "url": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
+   "site": "CNBC",
+   "date": "2026-12-15 13:34"
+  },
+  {
+   "title": "why g20 meeting xi could give weakened trump chance cement his china legacy",
+   "url": "https://scmp.com/news/china/diplomacy/article/3377842/why-g20-meeting-xi-could-give-weakened-trump-chance-cement-his-china-legacy",
+   "site": "SCMP",
+   "date": "2026-12-13 06:00"
+  },
+  {
+   "title": "Trump, Xi prepare to meet again as Nvidia fallout leaves rockier path for US-China relations",
+   "url": "https://www.koreatimes.co.kr/world/20261213/trump-xi-prepare-to-meet-again-as-nvidia-fallout-leaves-rockier-path-for-us-china-relations",
+   "site": "Korea Times",
+   "date": "2026-12-13 13:21"
+  }
+ ],
+ "generated": 1797346323.4436905
+}

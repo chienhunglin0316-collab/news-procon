@@ -324,7 +324,13 @@
    "id": "397a68c7a56aef31",
    "region": "國內",
    "category": "社會",
-   "top_date": "2026-12-15"
+   "top_date": "2026-12-15",
+   "analyzed": true,
+   "pct": {
+    "pro": 45,
+    "con": 25,
+    "neutral": 30
+   }
   },
   {
    "title": "亞股又熄火！韓股一度狂瀉4.5％摜破4900點 日經收跌485點",
@@ -361,7 +367,13 @@
    "id": "d6d11e9ecf109049",
    "region": "國外",
    "category": "國際關係",
-   "top_date": "2026-12-15"
+   "top_date": "2026-12-15",
+   "analyzed": true,
+   "pct": {
+    "pro": 35,
+    "con": 40,
+    "neutral": 25
+   }
   },
   {
    "title": "梁傑財紐約遇襲致死：涉案青少年不認罪",
@@ -459,7 +471,13 @@
    "id": "31353d9c93faca25",
    "region": "國外",
    "category": "社會",
-   "top_date": "2026-12-15"
+   "top_date": "2026-12-15",
+   "analyzed": true,
+   "pct": {
+    "pro": 40,
+    "con": 30,
+    "neutral": 30
+   }
   },
   {
    "title": "性工作者被嫖客殺害　意外揭靠皮肉錢養活三女兒讀到碩博士",
@@ -793,7 +811,13 @@
    "id": "55028e198e9d178a",
    "region": "國內",
    "category": "政治",
-   "top_date": "2026-12-15"
+   "top_date": "2026-12-15",
+   "analyzed": true,
+   "pct": {
+    "pro": 35,
+    "con": 35,
+    "neutral": 30
+   }
   },
   {
    "title": "資安院對企業資安長提出三大行動建議，籲展開年底資安大掃除",
