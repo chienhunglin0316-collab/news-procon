@@ -933,5 +933,88 @@
    "31353d9c93faca25",
    "55028e198e9d178a"
   ]
+ },
+ "beauties": {
+  "date": "2026-12-15",
+  "updated": 1797348331.2268949,
+  "items": [
+   {
+    "id": "Q124153833",
+    "name": "詹子萱",
+    "desc": "台灣女演員",
+    "views": 2683,
+    "day": "2026-12-14",
+    "wiki": "中文維基百科",
+    "page": "https://zh.wikipedia.org/wiki/%E8%A9%B9%E5%AD%90%E8%90%B1",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Tzuhsuan_Chan.jpg/500px-Tzuhsuan_Chan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Tzuhsuan_Chan.jpg",
+    "license": "CC0",
+    "author": "Mokii033",
+    "taken": "2025-08-06"
+   },
+   {
+    "id": "Q61203781",
+    "name": "谷愛凌",
+    "desc": "滑雪運動員",
+    "views": 2567,
+    "day": "2026-12-14",
+    "wiki": "中文維基百科",
+    "page": "https://zh.wikipedia.org/wiki/%E8%B0%B7%E7%88%B1%E5%87%8C",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/2020-01-20_Freestyle_skiing_at_the_2020_Winter_Youth_Olympics_%E2%80%93_Women%27s_Halfpipe_%E2%80%93_Mascot_Ceremony_%28Martin_Rulsch%29_06_%28cropped%29.jpg/500px-2020-01-20_Freestyle_skiing_at_the_2020_Winter_Youth_Olympics_%E2%80%93_Women%27s_Halfpipe_%E2%80%93_Mascot_Ceremony_%28Martin_Rulsch%29_06_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:2020-01-20_Freestyle_skiing_at_the_2020_Winter_Youth_Olympics_%E2%80%93_Women%27s_Halfpipe_%E2%80%93_Mascot_Ceremony_(Martin_Rulsch)_06_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Original: Martin Rulsch, Wikimedia Commons / Derivative work: Danyele",
+    "taken": "2020"
+   },
+   {
+    "id": "Q486320",
+    "name": "金有貞",
+    "desc": "韓國女演員",
+    "views": 2476,
+    "day": "2026-12-14",
+    "wiki": "中文維基百科",
+    "page": "https://zh.wikipedia.org/wiki/%E9%87%91%E8%A3%95%E8%B2%9E_%28%E6%BC%94%E5%93%A1%29",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Kim_Yoo-jung_in_October_2025_02.png/500px-Kim_Yoo-jung_in_October_2025_02.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Kim_Yoo-jung_in_October_2025_02.png",
+    "license": "CC BY 4.0",
+    "author": "TV10",
+    "taken": "2025-10-23"
+   },
+   {
+    "id": "Q1080180",
+    "name": "宋慧喬",
+    "desc": "韓國女演員",
+    "views": 2238,
+    "day": "2026-12-14",
+    "wiki": "中文維基百科",
+    "page": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E6%85%A7%E5%96%AC",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Song_Hye-kyo_in_2026.jpg/500px-Song_Hye-kyo_in_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Song_Hye-kyo_in_2026.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Republic of Korea",
+    "taken": "2026-12-03"
+   },
+   {
+    "id": "Q108611192",
+    "name": "陳星妤",
+    "desc": "香港女演員",
+    "views": 2157,
+    "day": "2026-12-14",
+    "wiki": "中文維基百科",
+    "page": "https://zh.wikipedia.org/wiki/%E9%99%B3%E6%98%9F%E5%A6%A4",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Yvette_Chan_20261024.jpg/500px-Yvette_Chan_20261024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Yvette_Chan_20261024.jpg",
+    "license": "CC0",
+    "author": "Will629",
+    "taken": "2026-10-24"
+   }
+  ]
+ },
+ "beauties_seen": {
+  "Q124153833": "2026-12-15",
+  "Q61203781": "2026-12-15",
+  "Q486320": "2026-12-15",
+  "Q1080180": "2026-12-15",
+  "Q108611192": "2026-12-15"
  }
 }
