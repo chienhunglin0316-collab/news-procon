@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d1947">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>正反新聞</title>
+<style>
+  :root {
+    --bg: #eeedfa; --card: #fff; --ink: #1d1947; --muted: #666188; --line: #dcd9f0; --soft: #f5f4fd;
+    --pro: #3350f0; --con: #dc3d22; --neu: #b9b5d3; --pro-bg: #e2e7ff; --con-bg: #ffe5de;
+    --pro-ink: #2439b8; --con-ink: #ad2a13; --pop: #ffd23f; --head: #1d1947; --head-ink: #fff; --head-muted: #b9b5e3;
+    --shadow: 0 2px 0 #d5d2ec;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #12102b; --card: #1f1c43; --ink: #f2f0ff; --muted: #aaa5d0; --line: #353063; --soft: #28244f;
+      --pro: #4d69ff; --con: #e4492e; --neu: #66618f; --pro-bg: #263173; --con-bg: #5a2430;
+      --pro-ink: #c3ceff; --con-ink: #ffc4b8; --head: #0b0920; --shadow: 0 2px 0 #0b0920; }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.6 -apple-system, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
+  button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--pop); outline-offset: 2px; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes grow { from { transform: scaleX(0); } }
+  @keyframes rise { from { opacity: 0; transform: translateY(10px); } }
+
+  header { position: sticky; top: 0; z-index: 5; background: var(--head); color: var(--head-ink);
+    padding: calc(env(safe-area-inset-top) + 12px) 14px 0; border-radius: 0 0 22px 22px; }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  .top { display: flex; align-items: center; gap: 10px; }
+  .logo { width: 46px; height: 40px; flex: none; }
+  .name { flex: 1; min-width: 0; }
+  h1 { font-size: 23px; line-height: 1.2; font-weight: 900; margin: 0; }
+  .updated { font-size: 12px; color: var(--head-muted); }
+  .icon-btn { width: 44px; height: 44px; border-radius: 50%; font-size: 20px; flex: none; }
+  .icon-btn.spin { animation: spin 1s linear infinite; }
+  .region { display: flex; gap: 2px; margin-top: 10px; }
+  .region button { flex: 1; min-height: 44px; padding: 8px 2px; border-radius: 14px 14px 0 0; font-weight: 700; font-size: 15px;
+    color: var(--head-muted); white-space: nowrap; }
+  .region button.on { background: var(--pop); color: #1d1947; font-weight: 900; }
+  .cats { display: flex; gap: 8px; overflow-x: auto; padding: 12px 14px 2px; max-width: 760px; margin: 0 auto; scrollbar-width: none; }
+  .cats::-webkit-scrollbar { display: none; }
+  .cats button { flex: none; min-height: 38px; padding: 4px 13px; border-radius: 99px; background: var(--card); font-size: 14px; font-weight: 700; }
+  .cats button.on { background: var(--ink); color: var(--bg); }
+  .cats .n { opacity: .65; font-size: 12px; margin-left: 4px; }
+
+  main { padding: 10px 14px calc(env(safe-area-inset-bottom) + 30px); max-width: 760px; margin: 0 auto; }
+  .item { display: flex; gap: 12px; width: 100%; text-align: left; background: var(--card); border-radius: 18px;
+    padding: 14px; margin-bottom: 10px; box-shadow: var(--shadow); transition: transform .12s; }
+  .item:active { transform: scale(.98); }
+  .body { flex: 1; min-width: 0; }
+  .badge { flex: none; width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; font-size: 22px;
+    background: hsl(var(--h) 85% 88%); }
+  .badge.num { font-size: 22px; font-weight: 900; color: hsl(var(--h) 65% 26%); }
+  .item .t { font-weight: 700; line-height: 1.45; text-wrap: pretty; }
+  .meta { font-size: 12px; color: var(--muted); margin-top: 5px; display: flex; gap: 4px 10px; flex-wrap: wrap; }
+  .meta b { color: var(--ink); }
+  .tug { display: flex; align-items: center; gap: 8px; margin-top: 9px; font-size: 13px; font-weight: 900; font-variant-numeric: tabular-nums; }
+  .tug .p { color: var(--pro-ink); } .tug .c { color: var(--con-ink); }
+  .track { flex: 1; display: flex; gap: 3px; height: 10px; }
+  .track i { border-radius: 99px; min-width: 0; animation: grow .6s cubic-bezier(.2,.8,.2,1); }
+  .track .p { background: var(--pro); transform-origin: left; } .track .n { background: var(--neu); } .track .c { background: var(--con); transform-origin: right; }
+
+  /* 第一名放大 */
+  .hero { display: block; background: var(--head); color: #fff; padding: 18px; border-radius: 24px; box-shadow: none; }
+  .hero .flag { display: inline-block; background: var(--pop); color: #1d1947; font-weight: 900; font-size: 13px; border-radius: 99px; padding: 2px 12px; margin-bottom: 8px; }
+  .hero .t { font-size: 22px; font-weight: 900; line-height: 1.4; }
+  .hero .meta { color: var(--head-muted); } .hero .meta b { color: #fff; }
+  .hero .tug { font-size: 20px; margin-top: 14px; } .hero .track { height: 16px; }
+  .hero .tug .p { color: #a9b8ff; } .hero .tug .c { color: #ffab9b; }
+  .empty, .msg { text-align: center; color: var(--muted); padding: 40px 10px; }
+  .empty::before { content: "🗞️"; display: block; font-size: 44px; }
+
+  /* 我的分析 */
+  .ask { background: var(--pop); color: #1d1947; border-radius: 24px; padding: 18px; margin-bottom: 14px; }
+  .ask label { font-weight: 900; font-size: 19px; display: block; margin-bottom: 8px; }
+  .ask textarea { width: 100%; font: inherit; padding: 12px; border-radius: 14px; resize: vertical; border: 0; background: #fff; color: #1d1947; }
+  .ask textarea:focus-visible { outline-color: #1d1947; }
+  .ask .note { color: #4a4010; }
+  .primary { width: 100%; min-height: 48px; margin-top: 10px; padding: 10px; border-radius: 14px; background: #1d1947; color: #fff; font-weight: 900; }
+  section .primary { background: var(--pop); color: #1d1947; }
+  .pending { padding: 12px 16px; border: 2px dashed var(--neu); border-radius: 18px; margin-bottom: 10px; font-weight: 700; }
+  .pending button { text-decoration: underline; padding: 0 6px; }
+
+  /* 詳細頁 */
+  #detail { position: fixed; inset: 0; background: var(--bg); z-index: 10; overflow-y: auto; visibility: hidden;
+    transform: translateX(100%); transition: transform .28s cubic-bezier(.2,.8,.2,1), visibility 0s .28s; }
+  #detail.open { transform: none; visibility: visible; transition-delay: 0s; }
+  .dhead { position: sticky; top: 0; z-index: 2; background: var(--head); color: #fff; padding: calc(env(safe-area-inset-top) + 4px) 8px 4px;
+    display: flex; align-items: center; gap: 4px; }
+  .dhead .src { font-size: 13px; color: var(--head-muted); overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  .title { background: var(--head); color: #fff; border-radius: 0 0 28px 28px; padding: 6px 18px 22px; }
+  .title h2 { font-size: 24px; font-weight: 900; line-height: 1.42; margin: 0 auto 10px; max-width: 724px; text-wrap: pretty; }
+  .title p { margin: 0 auto; max-width: 724px; }
+  .title a { display: inline-block; color: #1d1947; background: var(--pop); font-weight: 700; font-size: 14px; text-decoration: none; padding: 6px 14px; border-radius: 99px; }
+  .dbody > :not(.title) { width: calc(100% - 28px); max-width: 732px; margin-left: auto; margin-right: auto; }
+  .dbody { padding-bottom: calc(env(safe-area-inset-bottom) + 40px); }
+  section { background: var(--card); border-radius: 22px; padding: 18px; margin-top: 14px; box-shadow: var(--shadow); animation: rise .35s backwards; }
+  section h3 { margin: 0 0 10px; font-size: 18px; font-weight: 900; }
+  .duel { display: flex; justify-content: space-between; align-items: end; font-weight: 900; font-variant-numeric: tabular-nums; }
+  .duel div { font-size: 46px; line-height: 1; } .duel small { display: block; font-size: 14px; margin-bottom: 6px; }
+  .duel .unit { font-size: 22px; }
+  .duel .p { color: var(--pro-ink); } .duel .c { color: var(--con-ink); text-align: right; }
+  .duel .n { font-size: 13px; line-height: 1.5; color: var(--muted); text-align: center; font-weight: 700; }
+  .duel + .track { height: 20px; margin-top: 12px; }
+  .note { font-size: 12px; color: var(--muted); margin-top: 10px; }
+  .side { background: none; box-shadow: none; padding: 8px 0 0; }
+  .side .stance { display: inline-block; color: #fff; font-weight: 900; border-radius: 18px; padding: 10px 16px; margin-bottom: 8px; }
+  .side ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  .side li { width: fit-content; max-width: 90%; padding: 10px 15px; border-radius: 18px; }
+  .side.pro .stance { background: var(--pro); border-bottom-left-radius: 4px; }
+  .side.pro li { background: var(--pro-bg); color: var(--pro-ink); border-bottom-left-radius: 4px; }
+  .side.con { text-align: right; }
+  .side.con .stance { background: var(--con); border-bottom-right-radius: 4px; text-align: left; }
+  .side.con li { background: var(--con-bg); color: var(--con-ink); border-bottom-right-radius: 4px; justify-self: end; text-align: left; }
+  table { width: 100%; border-collapse: separate; border-spacing: 6px; table-layout: fixed; font-size: 15px; line-height: 1.5; margin: 0 -6px; width: calc(100% + 12px); }
+  th, td { text-align: left; vertical-align: top; }
+  thead th { font-size: 14px; font-weight: 900; padding: 0 4px; } thead .p { color: var(--pro-ink); } thead .c { color: var(--con-ink); }
+  tbody th { font-weight: 900; padding: 8px 4px 0; }
+  td { padding: 10px 12px; border-radius: 12px; } td.p { background: var(--pro-bg); } td.c { background: var(--con-bg); }
+  .commentary { white-space: pre-wrap; line-height: 1.8; }
+  .sources { margin: 0; padding-left: 20px; font-size: 14px; } .sources li { margin: 6px 0; } .sources a { color: var(--pro-ink); overflow-wrap: anywhere; }
+  .cite { display: flex; flex-wrap: wrap; gap: 2px 12px; margin-top: 6px; font-size: 12px; line-height: 1.7; }
+  .cite a { color: inherit; text-decoration: underline; text-underline-offset: 2px; overflow-wrap: anywhere; }
+  .cite .none { opacity: .85; }
+  td.cites { background: none; padding: 0 4px 4px; color: var(--muted); }
+  .when { font-size: 13px; color: var(--head-muted); margin: 0 auto 12px !important; }
+  .sources small { display: block; color: var(--muted); }
+  .loading { text-align: center; padding: 50px 10px; color: var(--muted); }
+  .loading .spinner { width: 38px; height: 38px; border: 5px solid var(--con); border-left-color: var(--pro); border-top-color: var(--pro);
+    border-radius: 50%; margin: 0 auto 14px; animation: spin .9s linear infinite; }
+  .err { color: var(--con-ink); }
+  @media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="top">
+    <svg class="logo" viewBox="0 0 46 40" aria-hidden="true"><path d="M8 2h18a7 7 0 0 1 7 7v7a7 7 0 0 1-7 7H11l-8 6V9a7 7 0 0 1 5-7z" fill="#5b75ff"/><path d="M20 13h18a6 6 0 0 1 6 6v19l-8-6H20a7 7 0 0 1-7-7v-5a7 7 0 0 1 7-7z" fill="#ff6a4d" stroke="#1d1947" stroke-width="2.5"/></svg>
+    <div class="name"><h1>正反新聞</h1><div class="updated" id="updated">載入中…</div></div>
+    <button class="icon-btn" id="refresh" title="重新載入" aria-label="重新載入">⟳</button>
+  </div>
+  <div class="region" id="region">
+    <button data-r="top" class="on">今日五大</button>
+    <button data-r="國內">國內</button>
+    <button data-r="國外">國外</button>
+    <button data-r="mine">我的分析</button>
+  </div>
+</div></header>
+<div class="cats" id="cats"></div>
+<main id="list"><div class="msg">載入中…</div></main>
+
+<div id="detail">
+  <div class="dhead">
+    <button class="icon-btn" id="back" title="返回">←</button>
+    <div class="src" id="dsrc"></div>
+  </div>
+  <div class="dbody" id="dbody"></div>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm = s => s.replace(/[^\p{L}\p{N}]/gu, "");
+let db = {items: [], categories: []}, tab = "top", cat = "全部", draft = "";
+
+// 已送出、還在等結果的標題（只記在這支手機）
+const getPending = () => JSON.parse(localStorage.getItem("pending") || "[]");
+const setPending = p => localStorage.setItem("pending", JSON.stringify(p));
+
+function ago(ts) {
+  const m = Math.floor((Date.now() / 1000 - ts) / 60);
+  if (m < 1) return "剛剛";
+  if (m < 60) return m + " 分鐘前";
+  if (m < 1440) return Math.floor(m / 60) + " 小時前";
+  return Math.floor(m / 1440) + " 天前";
+}
+
+// 一律顯示台灣時間
+const stamp = ts => new Date(ts * 1000).toLocaleString("zh-TW", {timeZone: "Asia/Taipei", year: "numeric", month: "numeric",
+  day: "numeric", hour: "2-digit", minute: "2-digit", hourCycle: "h23"});
+const origin = n => n.source === "我的要求" ? `你的要求 · ${stamp(n.ts)}` : `${n.source || "來源不明"} · ${stamp(n.ts)}`;
+
+async function getJson(path) {
+  const r = await fetch(path, {cache: "no-cache"});
+  if (!r.ok) throw new Error("讀取失敗（" + r.status + "）");
+  return r.json();
+}
+
+async function load() {
+  $("#refresh").classList.add("spin");
+  try {
+    db = await getJson("data/news.json");
+    const done = new Set(db.items.filter(n => n.requested).map(n => norm(n.title)));
+    setPending(getPending().filter(p => !done.has(norm(p.title)) && Date.now() - p.at < 2 * 86400e3));
+    $("#updated").textContent = (db.updated ? "更新於 " + stamp(db.updated) + "（" + ago(db.updated) + "）" : "尚未取得新聞") + (db.error ? "｜⚠ " + db.error : "");
+    render();
+  } catch (e) {
+    $("#updated").textContent = "讀不到新聞，請確認網路";
+    if (!db.items.length) $("#list").innerHTML = '<div class="msg err">讀不到新聞，請確認網路</div>';
+  }
+  $("#refresh").classList.remove("spin");
+}
+
+// 每個分類的圖示與色相
+const LOOK = {政治: ["🏛️", 255], 社會: ["🏙️", 200], 財經: ["💰", 45], 科技: ["💡", 185], 娛樂: ["🎬", 320], 體育: ["🏀", 25],
+  健康: ["🩺", 150], 國際關係: ["🌏", 215], 網路討論: ["💬", 285], 其他: ["📌", 0]};
+const look = c => LOOK[c] || LOOK.其他;
+const track = p => `<div class="track"><i class="p" style="flex:${+p.pro}"></i><i class="n" style="flex:${+p.neutral}"></i><i class="c" style="flex:${+p.con}"></i></div>`;
+
+function card(n, rank) {
+  const [icon, hue] = look(n.category), hero = rank === 1;
+  const tug = n.analyzed && n.pct ? `<div class="tug"><span class="p">正 ${+n.pct.pro}%</span>${track(n.pct)}<span class="c">${+n.pct.con}% 反</span></div>` : "";
+  return `<button class="item${hero ? " hero" : ""}" data-id="${esc(n.id)}">
+    ${hero ? '<span class="flag">今日頭條</span>' : `<span class="badge${rank ? " num" : ""}" style="--h:${hue}">${rank || icon}</span>`}
+    <div class="body"><div class="t">${esc(n.title)}</div>
+    <div class="meta"><b>${rank ? icon + " " : ""}${esc(n.category)}</b><span>${esc(origin(n))}</span></div>${tug}</div></button>`;
+}
+
+function render() {
+  let list, head = "", empty = "這個分類目前沒有新聞";
+  const ranked = tab === "top";
+  if (ranked) {
+    const by = Object.fromEntries(db.items.map(n => [n.id, n]));
+    list = (db.top?.ids || []).map(id => by[id]).filter(Boolean);
+    empty = "今天的重點新聞還沒產生";
+  } else if (tab === "mine") {
+    list = db.items.filter(n => n.requested).sort((a, b) => b.requested - a.requested);
+    empty = "還沒有分析過的標題";
+    head = `<form class="ask" id="ask"><label for="q">輸入想分析的新聞標題</label>
+      <textarea id="q" rows="2" maxlength="200" required placeholder="貼上或輸入新聞標題">${esc(draft)}</textarea>
+      <button class="primary">要求分析</button>
+      <div class="note">會開啟 GitHub，請按綠色的「Create」送出，約需幾分鐘。只有儲存庫擁有者送出的才會分析，標題會公開顯示。</div></form>` +
+      getPending().map(p => `<div class="pending">${esc(p.title)}<div class="meta"><span>等待分析結果</span>
+        <button data-drop="${esc(p.title)}">移除</button></div></div>`).join("");
+  } else {
+    list = db.items.filter(n => n.region === tab);
+  }
+  const counts = {};
+  list.forEach(n => counts[n.category] = (counts[n.category] || 0) + 1);
+  const cats = ["全部", ...db.categories.filter(c => counts[c])];
+  if (!cats.includes(cat)) cat = "全部";
+  $("#cats").innerHTML = cats.map(c =>
+    `<button data-c="${esc(c)}" class="${c === cat ? "on" : ""}">${c === "全部" ? "" : look(c)[0] + " "}${esc(c)}<span class="n">${c === "全部" ? list.length : counts[c]}</span></button>`).join("");
+  const cards = list.map((n, i) => cat === "全部" || n.category === cat ? card(n, ranked && i + 1) : "").join("");
+  $("#list").innerHTML = head + (cards || `<div class="empty">${empty}</div>`);
+}
+
+// 開啟已填好標題的 GitHub Issue；由使用者自己按送出，網頁裡不存任何金鑰
+function requestAnalysis(title) {
+  title = title.replace(/\s+/g, " ").trim().slice(0, 200);
+  if (!title) return;
+  if (!db.repo) return alert("GitHub 還沒設定完成，暫時不能送出分析要求");
+  setPending([{title, at: Date.now()}, ...getPending().filter(p => norm(p.title) !== norm(title))]);
+  draft = "";
+  window.open(`https://github.com/${db.repo}/issues/new?title=${encodeURIComponent("分析：" + title)}`, "_blank", "noopener");
+  render();
+}
+
+$("#region").onclick = e => {
+  const b = e.target.closest("button"); if (!b) return;
+  tab = b.dataset.r; cat = "全部";
+  document.querySelectorAll("#region button").forEach(x => x.classList.toggle("on", x === b));
+  render(); scrollTo(0, 0);
+};
+$("#cats").onclick = e => { const b = e.target.closest("button"); if (b) { cat = b.dataset.c; render(); scrollTo(0, 0); } };
+$("#refresh").onclick = load;
+$("#list").onclick = e => {
+  const drop = e.target.closest("[data-drop]");
+  if (drop) { setPending(getPending().filter(p => p.title !== drop.dataset.drop)); return render(); }
+  const b = e.target.closest(".item"); if (b) openDetail(b.dataset.id);
+};
+$("#list").oninput = e => { if (e.target.id === "q") draft = e.target.value; };
+$("#list").onsubmit = e => { e.preventDefault(); requestAnalysis($("#q").value); };
+$("#back").onclick = () => history.back();
+window.onpopstate = () => $("#detail").classList.remove("open");
+
+async function openDetail(id) {
+  const n = db.items.find(x => x.id === id); if (!n) return;
+  if (!$("#detail").classList.contains("open")) history.pushState({id}, "");
+  $("#detail").classList.add("open");
+  $("#detail").scrollTop = 0;
+  $("#dsrc").textContent = `${n.region} · ${n.category} `;
+  const head = `<div class="title"><h2>${esc(n.title)}</h2><p class="when">${n.source === "我的要求" ? "" : "新聞來源："}${esc(origin(n))}</p><p><a href="${esc(n.link)}" target="_blank" rel="noopener">${n.source === "我的要求" ? "搜尋相關新聞" : "閱讀原文"} ↗</a></p></div>`;
+  if (!n.analyzed) {
+    const waiting = getPending().some(p => norm(p.title) === norm(n.title));
+    $("#dbody").innerHTML = head + `<section><h3>這則還沒有正反分析</h3>
+      <div>${waiting ? "已要求分析，完成後會出現在「我的分析」。" : "每天自動分析最重要的 5 則。對這則有興趣的話，可以要求分析。"}</div>
+      <button class="primary" id="askThis">${waiting ? "再送一次" : "要求分析這則"}</button>
+      <div class="note">會開啟 GitHub，請按綠色的「Create」送出。</div></section>`;
+    $("#askThis").onclick = () => { requestAnalysis(n.title); };
+    return;
+  }
+  $("#dbody").innerHTML = head + '<div class="loading"><div class="spinner"></div>載入分析…</div>';
+  let body;
+  try {
+    body = renderAnalysis(await getJson(`data/analysis/${id}.json`));
+  } catch (e) {
+    body = '<div class="msg err">分析讀取失敗，請返回後再試一次</div>';
+  }
+  $("#dbody").innerHTML = head + body;
+}
+
+function renderAnalysis(a) {
+  const p = a.support_pct;
+  const day = s => s.date ? s.date.replace(/-0?/g, "/") : "日期不明";
+  const cite = src => `<div class="cite">${src.length ? src.map(i => a.sources[i]).map(s =>
+    `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.site)} · ${day(s)}</a>`).join("")
+    : '<span class="none">AI 歸納，沒有直接來源</span>'}</div>`;
+  const list = arr => arr.map(x => `<li>${esc(x.text)}${cite(x.src)}</li>`).join("");
+  const made = stamp(a.generated);
+  return `
+  <section><h3>新聞重點</h3><div>${esc(a.summary)}</div>${cite(a.summary_src)}</section>
+
+  <section><h3>網路支持比例</h3>
+    <div class="duel"><div class="p"><small>正方</small>${+p.pro}<span class="unit">%</span></div>
+      <span class="n">中立／未表態<br>${+p.neutral}%</span>
+      <div class="c"><small>反方</small>${+p.con}<span class="unit">%</span></div></div>
+    ${track(p)}
+    <div class="note">可信度：${esc(a.confidence)}。${esc(a.basis)}<br>
+      比例是 AI 依據搜尋到的網路討論與民調所做的粗估，不是精確統計。估計時間：${made}</div>${cite(a.basis_src)}
+  </section>
+
+  <section class="side pro"><h3>正方怎麼說</h3><div class="stance">${esc(a.pro.stance)}<div class="cite">AI 歸納自下列論點 · ${made}</div></div><ul>${list(a.pro.points)}</ul></section>
+  <section class="side con"><h3>反方怎麼說</h3><div class="stance">${esc(a.con.stance)}<div class="cite">AI 歸納自下列論點 · ${made}</div></div><ul>${list(a.con.points)}</ul></section>
+
+  <section><h3>正反比較表</h3>
+    <table><thead><tr><th class="p">正方</th><th class="c">反方</th></tr></thead>
+    <tbody>${a.comparison.map(r => `<tr><th colspan="2">${esc(r.aspect)}</th></tr>
+      <tr><td class="p">${esc(r.pro)}</td><td class="c">${esc(r.con)}</td></tr>
+      <tr><td class="cites" colspan="2">${cite(r.src)}</td></tr>`).join("")}</tbody></table>
+  </section>
+
+  <section><h3>中立評論</h3><div class="commentary">${esc(a.commentary)}</div><div class="note">來源：Claude AI 依上方比較表撰寫 · ${made}</div></section>
+  <section><h3>參考來源</h3><ul class="sources">${a.sources.map(s =>
+    `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a><small>${esc(s.site)} · 發布：${day(s)} · 查閱：${made}</small></li>`).join("")}</ul></section>
+`;
+}
+
+load();
+// 有等待中的要求時每分鐘檢查；正在輸入時不重畫，以免打斷
+setInterval(() => { if (document.activeElement?.id !== "q" && (getPending().length || Date.now() % 600e3 < 60e3)) load(); }, 60e3);
+document.addEventListener("visibilitychange", () => { if (!document.hidden && document.activeElement?.id !== "q") load(); });
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+</script>
+</body>
+</html>
