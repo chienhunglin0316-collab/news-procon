@@ -6,6 +6,7 @@
 結果寫進 site/data/，網頁直接讀取這些檔案。
 """
 import hashlib
+import html
 import json
 import os
 import re
@@ -14,11 +15,12 @@ import sys
 import tempfile
 import time
 import traceback
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
-from urllib.parse import quote, urlparse
+from urllib.parse import quote, urlencode, urlparse
 
 # ---------------------------------------------------------------- 設定
 TOP_N = 5                                                    # 每天分析幾則
@@ -366,6 +368,126 @@ def daily(db):
         raise RuntimeError(f"有 {failed} 則重點新聞分析失敗")
 
 
+# ---------------------------------------------------------------- 今日五美
+# 人氣 = 前一天維基百科的瀏覽量；照片只用維基共享資源上可自由使用的授權照片。不使用 Claude 額度。
+BEAUTY_N = 5
+BEAUTY_AGES = (20, 49)
+BEAUTY_WIKIS = (("zh", "中文"), ("ja", "日文"), ("ko", "韓文"))   # 中文維基不夠時才往後找
+ASIA = set("""Q865 Q148 Q8646 Q1054923 Q14773 Q17 Q884 Q334 Q833 Q869 Q881 Q928 Q252 Q668 Q711 Q836 Q424""".split())
+PERFORMER = set("Q33999 Q10800557 Q10798782 Q2259451 Q177220 Q55960555 Q4610556 Q947873 Q5716684".split())
+NOT_LISTED = set("Q488111 Q1079215 Q82955".split())          # 成人片演員、政治人物不列入
+
+
+def wiki_get(url, **query):
+    if query:
+        url += "?" + urlencode({**query, "format": "json", "formatversion": "2"})
+    for wait in (10, 30, None):
+        time.sleep(1)  # 放慢速度，避免被限流
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "news-app/1.0 (personal daily news page)"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or wait is None:
+                raise
+            time.sleep(wait)
+
+
+def top_articles(lang):
+    """最近一天的瀏覽量排行。資料通常晚一天，所以從昨天往前找。"""
+    for back in (1, 2, 3):
+        day = datetime.now(timezone.utc) - timedelta(days=back)
+        try:
+            url = f"https://wikimedia.org/api/rest_v1/metrics/pageviews/top/{lang}.wikipedia/all-access/{day:%Y/%m/%d}"
+            return f"{day:%Y-%m-%d}", wiki_get(url)["items"][0]["articles"]
+        except urllib.error.HTTPError as e:
+            if e.code != 404:
+                raise
+    return "", []
+
+
+def performer(entity):
+    """符合條件就回傳照片檔名，否則回傳 None。"""
+    def values(prop):
+        return [c["mainsnak"]["datavalue"]["value"] for c in entity.get("claims", {}).get(prop, [])
+                if c["mainsnak"].get("datavalue")]
+    jobs, born, photo = {v["id"] for v in values("P106")}, values("P569"), values("P18")
+    if ([v["id"] for v in values("P21")] != ["Q6581072"] or values("P570") or not born or not photo
+            or not jobs & PERFORMER or jobs & NOT_LISTED or not {v["id"] for v in values("P27")} & ASIA):
+        return None
+    # 只有年份時，用「今年 - 出生年 - 1」算，確保一定成年
+    age = int(taipei_date()[:4]) - int(born[0]["time"][1:5]) - 1
+    return photo[0] if BEAUTY_AGES[0] <= age <= BEAUTY_AGES[1] else None
+
+
+def photo_info(name):
+    page = wiki_get("https://commons.wikimedia.org/w/api.php", action="query", titles="File:" + name, prop="imageinfo",
+                    iiprop="url|size|extmetadata", iiurlwidth=500)["query"]["pages"][0]
+    info = (page.get("imageinfo") or [None])[0]
+    if not info or info["width"] < 300 or info["width"] > info["height"] * 1.5:
+        return None
+    meta = {k: html.unescape(re.sub(r"<[^>]+>", "", str(v.get("value", "")))).strip()
+            for k, v in info.get("extmetadata", {}).items()}
+    thumb = info.get("thumburl", "")
+    if not meta.get("LicenseShortName") or not thumb.startswith(("https://upload.wikimedia.org/", "https://thumb.wikimedia.org/")):
+        return None
+    taken = re.search(r"\d{4}(-\d{2}(-\d{2})?)?", meta.get("DateTimeOriginal", ""))
+    return {"photo": thumb, "photo_page": info["descriptionurl"], "license": meta["LicenseShortName"],
+            "author": re.sub(r"\s+", " ", meta.get("Artist", ""))[:80] or "作者不明", "taken": taken.group(0) if taken else ""}
+
+
+def find_beauties(lang, label, skip, need):
+    day, articles = top_articles(lang)
+    found = []
+    for start in range(0, len(articles), 50):
+        batch = {a["article"].replace("_", " "): a for a in articles[start:start + 50]}
+        q = wiki_get(f"https://{lang}.wikipedia.org/w/api.php", action="query", prop="pageprops",
+                     ppprop="wikibase_item", titles="|".join(batch), redirects=1)["query"]
+        source = {r["to"]: r["from"] for k in ("normalized", "redirects") for r in q.get(k, [])}
+        people = {}
+        for p in q["pages"]:
+            a = batch.get(p["title"]) or batch.get(source.get(p["title"], ""))
+            qid = p.get("pageprops", {}).get("wikibase_item")
+            if a and qid and qid not in skip and qid not in people:
+                people[qid] = (p["title"], a)
+        if not people:
+            continue
+        entities = wiki_get("https://www.wikidata.org/w/api.php", action="wbgetentities", ids="|".join(people),
+                            props="claims|labels|descriptions", languages="zh-tw", languagefallback=1)["entities"]
+        for qid, (title, a) in sorted(people.items(), key=lambda x: x[1][1]["rank"]):
+            name = performer(entities[qid])
+            photo = name and photo_info(name)
+            if not photo:
+                continue
+            text = lambda k: entities[qid].get(k, {}).get("zh-tw", {}).get("value", "")
+            found.append({"id": qid, "name": text("labels") or title, "desc": text("descriptions") if re.search(r"[\u4e00-\u9fff]", text("descriptions")) else "", "views": a["views"],
+                          "day": day, "wiki": label + "維基百科",
+                          "page": f"https://{lang}.wikipedia.org/wiki/" + quote(title.replace(" ", "_")), **photo})
+            if len(found) == need:
+                return found
+    return found
+
+
+def beauties(db):
+    """每天五位、不重複。失敗時保留前一次的內容，不影響新聞。"""
+    today, old = taipei_date(), db.get("beauties", {})
+    if old.get("date") == today:
+        return
+    try:
+        seen, people = db.get("beauties_seen", {}), []
+        for lang, label in BEAUTY_WIKIS:
+            if len(people) < BEAUTY_N:
+                people += find_beauties(lang, label, {*seen, *(p["id"] for p in people)}, BEAUTY_N - len(people))
+        if len(people) < BEAUTY_N:
+            raise RuntimeError(f"只找到 {len(people)} 位沒出現過的人選")
+        db["beauties"] = {"date": today, "updated": time.time(), "items": people}
+        db["beauties_seen"] = {**seen, **{p["id"]: today for p in people}}
+        print("今日五美：", "、".join(p["name"] for p in people))
+        save(db)
+    except Exception as e:
+        print("今日五美更新失敗，保留前一次的內容：", e)
+
+
 # ---------------------------------------------------------------- 標題分析要求（GitHub Issue）
 def gh(*args):
     r = subprocess.run(["gh", *args], capture_output=True, text=True, encoding="utf-8", timeout=60)
@@ -442,7 +564,7 @@ def main():
         sys.exit("用法：python build.py daily 或 python build.py requests")
     db = load_json(NEWS_FILE, {"updated": None, "items": []})
     errors = []
-    for step in ([daily, requests] if mode == "daily" else [requests]):
+    for step in ([beauties, daily, requests] if mode == "daily" else [requests]):
         try:
             step(db)
         except ClaudeUnavailable as e:
