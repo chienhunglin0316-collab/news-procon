@@ -2,6 +2,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: https://upload.wikimedia.org https://thumb.wikimedia.org; connect-src 'self'; form-action 'self'; base-uri 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#1d1947">
 <link rel="manifest" href="manifest.json">
@@ -40,7 +41,7 @@
   .icon-btn { width: 44px; height: 44px; border-radius: 50%; font-size: 20px; flex: none; }
   .icon-btn.spin { animation: spin 1s linear infinite; }
   .region { display: flex; gap: 2px; margin-top: 10px; }
-  .region button { flex: 1; min-height: 44px; padding: 8px 2px; border-radius: 14px 14px 0 0; font-weight: 700; font-size: 15px;
+  .region button { flex: 1 1 auto; min-height: 44px; padding: 8px 4px; border-radius: 14px 14px 0 0; font-weight: 700; font-size: 14px;
     color: var(--head-muted); white-space: nowrap; }
   .region button.on { background: var(--pop); color: #1d1947; font-weight: 900; }
   .cats { display: flex; gap: 8px; overflow-x: auto; padding: 12px 14px 2px; max-width: 760px; margin: 0 auto; scrollbar-width: none; }
@@ -76,6 +77,20 @@
   .empty, .msg { text-align: center; color: var(--muted); padding: 40px 10px; }
   .empty::before { content: "🗞️"; display: block; font-size: 44px; }
 
+  /* 今日五美 */
+  .cats:empty { display: none; }
+  .lead { margin: 8px 2px 14px; font-size: 13px; color: var(--muted); }
+  .star { background: var(--card); border-radius: 26px; overflow: hidden; margin: 0 0 18px; box-shadow: var(--shadow); }
+  .star .pic { position: relative; background: var(--soft); }
+  .star img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 15%; }
+  .star .no { position: absolute; left: 14px; top: 14px; width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center;
+    background: var(--pop); color: #1d1947; font-size: 26px; font-weight: 900; }
+  .star .name { position: absolute; left: 0; right: 0; bottom: 0; padding: 60px 18px 14px; color: #fff; background: linear-gradient(transparent, rgb(18 14 52 / .88)); }
+  .star .name b { display: block; font-size: 28px; line-height: 1.25; font-weight: 900; }
+  .star figcaption { padding: 14px 18px 16px; }
+  .star .pop { font-weight: 900; font-size: 17px; }
+  .star a { color: var(--pro-ink); }
+
   /* 我的分析 */
   .ask { background: var(--pop); color: #1d1947; border-radius: 24px; padding: 18px; margin-bottom: 14px; }
   .ask label { font-weight: 900; font-size: 19px; display: block; margin-bottom: 8px; }
@@ -86,6 +101,7 @@
   section .primary { background: var(--pop); color: #1d1947; }
   .pending { padding: 12px 16px; border: 2px dashed var(--neu); border-radius: 18px; margin-bottom: 10px; font-weight: 700; }
   .pending button { text-decoration: underline; padding: 0 6px; }
+
 
   /* 詳細頁 */
   #detail { position: fixed; inset: 0; background: var(--bg); z-index: 10; overflow-y: auto; visibility: hidden;
@@ -147,6 +163,7 @@
   </div>
   <div class="region" id="region">
     <button data-r="top" class="on">今日五大</button>
+    <button data-r="beauty">今日五美</button>
     <button data-r="國內">國內</button>
     <button data-r="國外">國外</button>
     <button data-r="mine">我的分析</button>
@@ -222,7 +239,23 @@ function card(n, rank) {
     <div class="meta"><b>${rank ? icon + " " : ""}${esc(n.category)}</b><span>${esc(origin(n))}</span></div>${tug}</div></button>`;
 }
 
+function renderBeauties() {
+  const b = db.beauties;
+  $("#cats").innerHTML = "";
+  if (!b) return $("#list").innerHTML = '<div class="empty">今日五美還沒產生，下次更新後就會出現</div>';
+  const slash = s => s.replace(/-0?/g, "/");
+  $("#list").innerHTML = `<p class="lead">${esc(slash(b.date))} 精選。依維基百科前一日瀏覽量，從亞洲女演員、歌手、模特兒中選出五位，出現過的不再重複。</p>` +
+    b.items.map((p, i) => `<figure class="star"><div class="pic">
+      <img src="${esc(p.photo)}" alt="${esc(p.name)}" ${i ? 'loading="lazy"' : ""} referrerpolicy="no-referrer">
+      <span class="no">${i + 1}</span><div class="name"><b>${esc(p.name)}</b>${esc(p.desc)}</div></div>
+      <figcaption><div class="pop">${Number(p.views).toLocaleString("zh-TW")} 次瀏覽</div>
+        <div class="note" style="margin-top:4px">人氣來源：<a href="${esc(p.page)}" target="_blank" rel="noopener">${esc(p.wiki)}</a> · ${esc(slash(p.day))}<br>
+        照片：<a href="${esc(p.photo_page)}" target="_blank" rel="noopener">${esc(p.author)}</a>，${esc(p.license)}，維基共享資源 · ${p.taken ? "拍攝 " + esc(slash(p.taken)) : "拍攝日期不明"}</div>
+      </figcaption></figure>`).join("");
+}
+
 function render() {
+  if (tab === "beauty") return renderBeauties();
   let list, head = "", empty = "這個分類目前沒有新聞";
   const ranked = tab === "top";
   if (ranked) {
@@ -235,7 +268,7 @@ function render() {
     head = `<form class="ask" id="ask"><label for="q">輸入想分析的新聞標題</label>
       <textarea id="q" rows="2" maxlength="200" required placeholder="貼上或輸入新聞標題">${esc(draft)}</textarea>
       <button class="primary">要求分析</button>
-      <div class="note">會開啟 GitHub，請按綠色的「Create」送出，約需幾分鐘。只有儲存庫擁有者送出的才會分析，標題會公開顯示。</div></form>` +
+      <div class="note">會開啟 GitHub，請按綠色的「Create」送出，說明欄留空即可，約需幾分鐘。標題和結果會公開顯示。</div></form>` +
       getPending().map(p => `<div class="pending">${esc(p.title)}<div class="meta"><span>等待分析結果</span>
         <button data-drop="${esc(p.title)}">移除</button></div></div>`).join("");
   } else {
@@ -276,7 +309,12 @@ $("#list").onclick = e => {
   const b = e.target.closest(".item"); if (b) openDetail(b.dataset.id);
 };
 $("#list").oninput = e => { if (e.target.id === "q") draft = e.target.value; };
-$("#list").onsubmit = e => { e.preventDefault(); requestAnalysis($("#q").value); };
+$("#list").onsubmit = e => {
+  e.preventDefault();
+  const title = $("#q").value, ready = db.items.find(n => n.analyzed && norm(n.title) === norm(title));
+  if (ready) return openDetail(ready.id);   // 已經分析過，直接打開，不重複花額度
+  requestAnalysis(title);
+};
 $("#back").onclick = () => history.back();
 window.onpopstate = () => $("#detail").classList.remove("open");
 
@@ -292,8 +330,8 @@ async function openDetail(id) {
     $("#dbody").innerHTML = head + `<section><h3>這則還沒有正反分析</h3>
       <div>${waiting ? "已要求分析，完成後會出現在「我的分析」。" : "每天自動分析最重要的 5 則。對這則有興趣的話，可以要求分析。"}</div>
       <button class="primary" id="askThis">${waiting ? "再送一次" : "要求分析這則"}</button>
-      <div class="note">會開啟 GitHub，請按綠色的「Create」送出。</div></section>`;
-    $("#askThis").onclick = () => { requestAnalysis(n.title); };
+      <div class="note">會開啟 GitHub，請按綠色的「Create」送出，說明欄留空即可。</div></section>`;
+    $("#askThis").onclick = () => requestAnalysis(n.title);
     return;
   }
   $("#dbody").innerHTML = head + '<div class="loading"><div class="spinner"></div>載入分析…</div>';
@@ -344,8 +382,8 @@ function renderAnalysis(a) {
 
 load();
 // 有等待中的要求時每分鐘檢查；正在輸入時不重畫，以免打斷
-setInterval(() => { if (document.activeElement?.id !== "q" && (getPending().length || Date.now() % 600e3 < 60e3)) load(); }, 60e3);
-document.addEventListener("visibilitychange", () => { if (!document.hidden && document.activeElement?.id !== "q") load(); });
+setInterval(() => { if (!document.activeElement?.matches("input, textarea") && (getPending().length || Date.now() % 600e3 < 60e3)) load(); }, 60e3);
+document.addEventListener("visibilitychange", () => { if (!document.hidden && !document.activeElement?.matches("input, textarea")) load(); });
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 </script>
 </body>
