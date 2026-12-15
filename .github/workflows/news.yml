@@ -1,0 +1,84 @@
+name: 更新正反新聞
+
+on:
+  schedule:
+    - cron: "23 21 * * *"        # 世界標準時間 21:23 = 台灣清晨 5:23
+  issues:
+    types: [opened, reopened]    # 從 App 送出的標題分析要求
+  push:
+    branches: [main]
+    paths: ["site/**"]           # 更換網頁檔案時只重新發布，不執行 Claude
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "這次最多分析幾則重點新聞（試跑填 1）"
+        default: "1"
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: news
+  cancel-in-progress: false
+
+jobs:
+  news:
+    # Issue 只接受儲存庫擁有者本人開的，其他人無法用到你的 Claude 額度
+    if: >-
+      github.event_name != 'issues' ||
+      (github.event.issue.user.login == github.repository_owner &&
+       github.actor == github.repository_owner &&
+       startsWith(github.event.issue.title, '分析：'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # 取最新內容，不是觸發當時的版本
+
+      - name: 安裝 Claude Code
+        if: github.event_name != 'push'
+        run: npm install -g @anthropic-ai/claude-code
+
+      - name: 產生新聞與分析
+        id: build
+        if: github.event_name != 'push'
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+          GH_TOKEN: ${{ github.token }}
+          LIMIT: ${{ inputs.limit }}
+          MODE: ${{ github.event_name == 'issues' && 'requests' || 'daily' }}
+          PYTHONUNBUFFERED: "1"
+        run: python3 build.py "$MODE"
+
+      - name: 儲存結果
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A site/data
+          if ! git diff --cached --quiet; then
+            git commit -m "更新新聞資料"
+            git pull --rebase
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v5
+
+      - name: 回報是否有失敗
+        if: steps.build.outputs.failed == 'true'
+        run: |
+          echo "::error::部分新聞沒有完成，請看「產生新聞與分析」步驟的訊息"
+          exit 1
