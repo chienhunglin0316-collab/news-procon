@@ -1,0 +1,156 @@
+{
+ "found": true,
+ "region": "國外",
+ "category": "國際關係",
+ "summary": "POLITICO 報導指共和黨議員對護航川普感到厭倦，並出現集體倒戈跡象。背景是2026年期中選舉共和黨失去國會兩院，且川普支持度偏低。",
+ "summary_src": [
+  0,
+  1
+ ],
+ "pro": {
+  "stance": "川普已失去對國會的掌控，共和黨議員不再無條件護航。",
+  "points": [
+   {
+    "text": "期中選舉中，民主黨奪回眾議院與參議院，共和黨在多個深紅席次失利。",
+    "src": [
+     0
+    ]
+   },
+   {
+    "text": "選後共和黨內有人要求川普調整白宮團隊，並重新檢討伊朗戰爭與關稅政策。",
+    "src": [
+     0
+    ]
+   },
+   {
+    "text": "選前已有議員在戰爭授權表決中跳出來違逆川普，其中包括競爭激烈選區的眾議員。",
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "text": "川普被問到是否失去參議院掌控時說「我真的不知道」。馬康諾與提利斯即將離開國會，也讓壓力更集中。",
+    "src": [
+     4
+    ]
+   },
+   {
+    "text": "Reuters/Ipsos 民調顯示川普支持率為32%，低支持度降低了議員公開反對他的成本。",
+    "src": [
+     2
+    ]
+   }
+  ]
+ },
+ "con": {
+  "stance": "川普對共和黨仍有相當影響力，所謂失去掌控的說法言過其實。",
+  "points": [
+   {
+    "text": "Cassidy 在初選敗給川普背書的對手，顯示川普的背書在黨內初選仍有威力。",
+    "src": [
+     0
+    ]
+   },
+   {
+    "text": "Daily Beast 指出多數共和黨選民仍與川普站在同一邊。",
+    "src": [
+     2
+    ]
+   },
+   {
+    "text": "NPR/PBS/Marist 民調中，59% 的共和黨人表示投票是為了支持總統。",
+    "src": [
+     2
+    ]
+   },
+   {
+    "text": "違逆川普的多半是即將卸任或選情艱困的議員，整體黨團並未大規模反叛。",
+    "src": [
+     4
+    ]
+   }
+  ]
+ },
+ "support_pct": {
+  "pro": 55,
+  "con": 30,
+  "neutral": 15
+ },
+ "basis": "本次只查到主流媒體與民調報導，沒有找到 PTT、Dcard、Facebook、X 或 YouTube 留言的討論，也沒有找到 POLITICO 原文。比例是依選舉結果和民調推估，信心偏低。",
+ "basis_src": [
+  0,
+  2,
+  4
+ ],
+ "confidence": "低",
+ "comparison": [
+  {
+   "aspect": "選舉結果",
+   "pro": "共和黨同時失去眾議院與參議院，顯示川普拖累黨內選情。",
+   "con": "選敗不等於議員在黨內不再服從川普；初選仍受其背書影響。",
+   "src": [
+    0
+   ]
+  },
+  {
+   "aspect": "國會表決",
+   "pro": "戰爭授權等表決出現共和黨人倒戈，川普受到挫敗。",
+   "con": "倒戈者多為選情艱困或即將卸任者，人數有限。",
+   "src": [
+    2,
+    4
+   ]
+  },
+  {
+   "aspect": "黨內民意",
+   "pro": "只有34%的共和黨人主要自認是川普支持者。",
+   "con": "多數共和黨人仍支持川普，投票也以支持他為主。",
+   "src": [
+    2
+   ]
+  },
+  {
+   "aspect": "後續影響",
+   "pro": "民主黨掌控國會後，調查、傳票與立法僵局將增加。",
+   "con": "川普仍可用行政權與黨內影響力維持議程。",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "commentary": "主張川普已失去掌控的一方，有選舉結果、選後黨內要求調整路線，以及低支持率這幾項具體證據。不過，「失去掌控」的說法偏強。倒戈多半集中在選情吃緊或即將卸任的議員身上，不能直接推論整個黨團都已脫離川普。反方也有依據：川普背書仍能左右初選，多數共和黨選民依然支持他。但反方多引用較早或較籠統的資料，未必反映選後最新情勢。兩邊都容易把「議員的公開表態」和「選民基本盤的態度」混為一談。目前還需要觀察幾件事：新國會開議後共和黨黨團的投票紀律、民主黨調查啟動後共和黨人是否協助護航，以及2028年布局下黨內權力是否轉移。另外，POLITICO 原文與社群輿論這次沒有查到，所以網路聲量的估計只能當作粗略參考。",
+ "sources": [
+  {
+   "title": "WIPEOUT: GOP LOSES HOUSE AND SENATE",
+   "url": "https://www.axios.com/2026/11/03/election-day-midterm-trump-democrats-republicans?stream=top",
+   "site": "Axios",
+   "date": "2026-11-03"
+  },
+  {
+   "title": "Trump faces Republican revolt after midterm rout puts Democrats in control of Congress",
+   "url": "https://www.thevibes.com/articles/world/129195/trump-faces-republican-revolt-after-midterm-rout-puts-democrats-in-control-of-congress",
+   "site": "The Vibes",
+   "date": "2026-11-05 08:37"
+  },
+  {
+   "title": "Republican Candidates Break Ranks With Trump as Midterms Near",
+   "url": "https://news.bloomberglaw.com/bloomberg-government-news/republican-candidates-break-ranks-with-trump-as-midterms-near",
+   "site": "Bloomberg Government",
+   "date": "2026-09-23 17:00"
+  },
+  {
+   "title": "GOP breaking with an unpopular Trump",
+   "url": "https://www.axios.com/2026/09/22/republicans-trump-congresss-iran-diesel",
+   "site": "Axios",
+   "date": "2026-09-22"
+  },
+  {
+   "title": "Is Trump losing traction in Congress?",
+   "url": "https://theweek.com/politics/trump-losing-traction-in-congress",
+   "site": "The Week",
+   "date": "2026-06-09 22:22"
+  }
+ ],
+ "generated": 1797641081.2446058
+}

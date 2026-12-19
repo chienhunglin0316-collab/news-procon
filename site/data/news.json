@@ -1,12 +1,875 @@
 {
- "updated": 1797554907.296419,
+ "updated": 1797640949.557548,
  "items": [
+  {
+   "title": "美國宣布47實體列晶片管制黑名單！12家台企及個人入列",
+   "source": "自由財經",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JblFwODd3MW5QZkF2OGlJWDlja2pQU1NmQkk1MkxRa1BjOU1vOTYydF9FQlVYNkZ2YXpMc25HM3VQY0JiNmRiNmxvVVJmblVvVXMyRUNXd1BXNDZGWHU40gFkQVVfeXFMTUU1NmJaT0MybU45SWNBRkJsTWJRQ25mV1ZVaHdZNjQwLW1pZVM3NC1SU0R6ZElUSkk3R28xTWJyOGQyZ0tzbWtCRXlhN0gwWGVGV3loVWs5MjFNZk4tYTlGU1JTZQ?oc=5",
+   "ts": 1797636947.0,
+   "id": "eefc3b1e998c0267",
+   "region": "國內",
+   "category": "國際關係",
+   "top_date": "2026-12-19",
+   "analyzed": true,
+   "pct": {
+    "pro": 45,
+    "con": 30,
+    "neutral": 25
+   }
+  },
+  {
+   "title": "美國懷俄明州爆發麻疹疫情 累計48例確診多數未接種疫苗",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOMWJDVGFfY2xid3VjRmJYaEphRzdqd3VZNENMSjZxQ3kxd1lrOXZReUVCTEF2VHpYM0VBZTJqeDQxTkVvdkZzX2M3cmVqV3JsaHFld21TbllqT1VzUHdsOUVxeUlCUkxiYnkzakxXU1dINURlRU16MUdEQ01PMEZzVERwNVcyZV9NVHFQZElRMDhSWThQLXF5LWFka09TZVhUTlhoS05Ed2lxa0FpbjNxQ3dYUWZxQmRqQkI1TVdhVlV4aVlZZlF0MVNpSUNIM1ZOVDFsdWhMcjdTTGJFdkJZOURsZUN3RmhzemNuMFNfajVncWNtdHJTWm02MU5hXzloeHBmTUk2WTllNV9SMktDN0Q2X2lDZklqTklvT3AtWE1SeHotdm1rSFhidnUxR29vRGNBZTgzemtEUjlPeUVRb1lsUXFQNlEzb3ZRMDVFdDhsZUM3U0RaNUNYRFlUWTNaV0pjZzdHc1o5LXM?oc=5",
+   "ts": 1797636197.0,
+   "id": "c97ca21c07cf59d4",
+   "region": "國外",
+   "category": "健康"
+  },
+  {
+   "title": "強冷空氣接力報到！ 全台氣溫急降中部以北雨勢最大 第2周偏冷時間長",
+   "source": "UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Tb1dEbHgwSGV4Z0hoNk9hX3BkYjRXdkgtR0VteEJ1bXo4R2pscVNQb0x2N2tmWWJFZ2VRRE85Z01XM1lGYzRMbWZlanNNckVo?oc=5",
+   "ts": 1797635779.0,
+   "id": "f2d04586bdb4e903",
+   "region": "國內",
+   "category": "社會"
+  },
+  {
+   "title": "半導體、科技股回神！道瓊收復4.9萬點、那指週漲5.5% 美股聖誕行情進入倒數",
+   "source": "Yahoo股市",
+   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPUktrSlY4V1kxbWFjbS1CNFdaSTNKbDZCYVBTQlBrV3oxZkJCY1EycU9jcWtBNXBvOFlGNkd4UFFEVTlUV1RQVXVsTm5kVVlxb1VnbVFxVWRCeURZbmNuX2RRT2loMExwZzVrOFFUQy14ZFl0UzB4cWctN1RTT1dtZW5JQk9PbTdDMVhMekgtdmJxZjQ3U2M4OW9LLUtSM3Z4b25qb29NSTBzUVBrZ1ZTc2dsbzV3aktwQ2NTNTRqaHBwR19HMjB3ZFJRYjdvb0gtVE90X21LcGRFVng0UV9ETFk1cjJnNk5xM2JxSkVwZnd6YmlmTV9GU0E5cHA5cnR6LTFncFZFd0c2dmtKdnJNUTRQQlV3SkxRSnhUOGNETVMtemtkdFc0MTFiYUdNbDJPLUlzbGZCazVSdldp?oc=5",
+   "ts": 1797635700.0,
+   "id": "48b76e24db3bc69e",
+   "region": "國外",
+   "category": "財經"
+  },
+  {
+   "title": "日本慶應大學研發卵巢癌AI血檢技術 特異度達99.5%",
+   "source": "商傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQam5pQlNSeEZhN2pxYm00S0hpZWg3ZG9ORzk3Mmc2TlUycVZDbGItV2VfUEQ4QTAyYmNXdndTdC1xa1RMYUhCZUpaS0o3SG1jM1lHUUFETFQyeFN4cjV4OWNaeVRuVHBYdm12M1h1OS1EV0plLUVBTExKaWUyam5OdWxmRVhrNGxvbVJvRk5YSVRyUF9LbjBRR0hzcnRGRldlZE1vZlNXX0hjb2prQUFpSy1FZkQ4eGVGSjZLZDFRLXIzRVYwU2tvYTRablFhQzNqdkVnR2FzNXN3emxsMHkwNi1vNEI4cmtnSXd1dDA3RGRwSTZVQlAtZmZHcndkdDVEWTR5YXlpNkduS0I0OFgxYXFMZTNZOFFiek5wT0dMNXhQWlE?oc=5",
+   "ts": 1797635051.0,
+   "id": "6018b0bc05be0748",
+   "region": "國外",
+   "category": "健康"
+  },
+  {
+   "title": "豪砸223億元擴產！電子五哥「這檔」拚AI火力全開 Q4營收挑戰全年高峰",
+   "source": "Yahoo股市",
+   "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxNbF9WUEFmT0UxYlRDdFpOcThtQnQybTFfNDFkRU1IM2FFa2wyTmZzcV8tWVBnX2g5bUYtUy00X1NiemUzbFJXUUJNZUwza3ZEZGVZRmt1QUVqWHRxRVNfWWZYb0YxMk5oREpTSmhfbkxndVlZVTZKdGQ4eVVyMlQzV0hsNjJ5MHFTOXNlUXFQcHljQzE4a3BvZThxYllHUXdrVXVKd2s4T2xzRmtJdER0T0JHMWN2alJJQ2Zia1dmT1ZnNnFTYTVnX0xnQ1pTQVhUMnZtQUIyMFZBa1gtdk1iYWpYbTNYbmZ2XzRvUDNWS1l6dHdBM2FYQzZYN0xzM1dBbkNqaEZIWmhVM21sNGdhQU1QYWZlNDlIamFUMUNtUkFDRWd5Nld5SFBBVjJydl9ySU1BczRSOHR4Vm1wQnQ5YW83UDAzWDY2d0N5R1RvVUt3ZnNDX3FNcTgwT3dfWko0aEdWTkhzWW1pMlNSeXkwb3ROUHd6Wkw1RDJSLUhQV1l6QTdUWUl1TV91T3ExMlAxWWFGNUlB?oc=5",
+   "ts": 1797634800.0,
+   "id": "e4f6c7a99b9f5581",
+   "region": "國內",
+   "category": "財經"
+  },
+  {
+   "title": "劉德華結婚18年罕見高調放閃！首度公開朱麗蒨「大婚紅袍照」 鄭秀文驚喜登台",
+   "source": "Yahoo新聞",
+   "link": "https://news.google.com/rss/articles/CBMizgNBVV95cUxNR2NFbTVYYzhwLTl1cEcyV1RyUlBoaGFsWXBiS1RyODdxNW9EdUJHS1BLLUE3VlRlMGxxRnQ5clU1VnZSYWpRV1Vsd1QtNHRPNnBJdnVZRnc4LWpMak9VbjB2NDl0bDE3SFl1cVVjZDVDd000UUJkd21uMnY4aERYaUNRWDdZTUk4VlRCZ2twQUxwckhCZy1Vc0xPTWdWMWlaZ1VtaDZyNWR2NGZuWTNJTXBmZkF0STlXeEhJcFF0dVdnXzNwMmpuWmptSjZidU9HWXViQjg4Vm00VG95aUpTMTFxZGt3TE1IazQzU2w4czdRMjI5cEVWQ1d2dmpXZGJrWGNBR1o5TjBadmFiYVFrS1RfNnVDaWhPMlYtT2lmUGJMeXlib3pMZWR2T3pQUUpuQzRpbmFjbG1LaEllUmlPQlBXLThmdHFmMzhNZTh4b3h1MEhmUXhkSFIzMFBPOG4yOFZJRV9uNjBlUXF4NkJlQlNyLXJPdkxLbHdJOUJsUUxXaGktQm1Td3E4bGR5UFl3ajJyTVpIdXQ0X284ek1qWFUxNXlZYzNIZW9oVnBmSGlWek9MM09LbEhwb3I4M2tqS191UGU0R2EyMGF5WWc?oc=5",
+   "ts": 1797634200.0,
+   "id": "139af183a3af0598",
+   "region": "國外",
+   "category": "娛樂"
+  },
+  {
+   "title": "東海大學18歲男大生騎車遭撞噴「重傷住ICU」搶命5天不治！校方哀痛發聲",
+   "source": "Yahoo新聞",
+   "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxOTWdHWm1zbGN1MmcwbklLV1JaWTdHbDdYRGMwUW5UMXdGVF9ZVTdvY2tlSFJpU2dJNmtodGR6TnNlcFNDMmlOOEY0QXBHaUdxYnRCZTUtUGQ4SGJGdldlaDNsRTlHT3VrSkc0N2Zha2xNcU1fMjdDbXZqU3dWQVY2NjdzZG5VYnBNNFVIc2NJRTIwNFZNdFFJMHJpSkVyOWtnWVE2Uzl3SXhka2xoRDdNalVFZUxoWHdkcmdsdk0yQnQ3N1hOZlhWN3FCNk11YTdDcTdYaGpLekdqNFZqQTdFQmpqQnFnZjVMdmtXWm1qRWxNeUlYXzhWNUZWM1FPWG5zU2FPUno4dVB0amtpa3ZYRy0wS0pyc2ZoRldXRWdwblVIWW1XdjVHaXB4ekNiejRxLTBibjJReTRGVGRmNEVQVkFORkdHWmRWNUU5b2FZSmxHa3ZkQzg0SWlCcE9Ha2p2MU5VZWpkU2ZBeC1QeHVGdm1VYUM3b0dxZ0w4THVnTkZ6X1VKbThqVE9NajNjX3VJbzRMVVZhS1o4M0dZSzFncjE1aw?oc=5",
+   "ts": 1797634080.0,
+   "id": "ba4578ef5885b8c2",
+   "region": "國內",
+   "category": "社會"
+  },
+  {
+   "title": "黃仁勳為何火速復職？《紐時》輝達董事會全說了",
+   "source": "鉅亨網",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iM01Kb216c3R6ajRGbDdwT25mWEFRMUZBeU5aVDROTW9JRXRSNGNBZjNBY1VpWTlNMVJXejFrU09TX29rdmdCYVlDbGdIa2c?oc=5",
+   "ts": 1797630682.0,
+   "id": "3f1d9273bc8de14e",
+   "region": "國外",
+   "category": "科技"
+  },
+  {
+   "title": "國民黨團+盧秀燕對抗鄭麗文1人 沈富雄：藍委命快沒了",
+   "source": "自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LbUdpSm4yMFNZaV82QlJLNWNxNlRCWms4RlZTV08xT3lxQXVBempVbnZxZjNuSHBYbkZvbnE5a1RBcHNGdEpPTE9VajRvQ3ltSTN1ZURBNVY5S2lUVUkwWmtJYy1UanRPYUHSAW9BVV95cUxNMVBiazZISE9EVGdQaEhSUmZISy1oR29aODZfOEF6NXRoSE9sRXNIQUI1U0lCTDFqRmRJVjM0bWluTU9KdEtWaG1KNDA2VGJxbXBuZFJVQnMyWlFqc2VGZFRtSEpoczB0VDhRX2NGM0U?oc=5",
+   "ts": 1797630600.0,
+   "id": "cc14aa3c30495d5f",
+   "region": "國內",
+   "category": "政治"
+  },
+  {
+   "title": "納瓦洛掀搶人戰 龍續約成功",
+   "source": "自由體育",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWMGdDeFdqNGNsS08wTlNlSGQ2TEJBa3FnOURwVVZTdGd1dEIyN3pUcEt3U3R1ajlMQzlkckdjYUNDb1Z2MllHTlJZYlhOclNHc0FpbXRqRdIBXEFVX3lxTE05aU0waHBBRmJLdVNhaWhNZENZc05tWkRfenhMU2wwcm5yTEdnWDdPTXlCT2s5UlUwYXF6Sy1ZUlBpRmNwUmE5elk2Zm1CVVFDWDNPUzRpcGR5TW9B?oc=5",
+   "ts": 1797629400.0,
+   "id": "3673b7cb2a7b1173",
+   "region": "國內",
+   "category": "體育"
+  },
+  {
+   "title": "台灣在美心中分量 學者揭4指標",
+   "source": "中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jZGc1THlUbkNJWGw3WUt4NUg0VUlrYnRmQUtUQ085d1ZDcnVIQ19OU0tTMkZjQ3IwUVZQd1c1cGRWNUw2dFdkSTJJZUwybWM0QWJGR3BrQTVPeWJOb1ZnLUtkSUFQOGtNZ0Rr?oc=5",
+   "ts": 1797624600.0,
+   "id": "c234447bf700bf37",
+   "region": "國內",
+   "category": "國際關係"
+  },
+  {
+   "title": "美光財報後一度崩跌近10% 為何反而是AI產業好兆頭？",
+   "source": "鉅亨網",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzU1dNNU5LS2dYS2MzS1JPY0ktc3A4cUVGbk5nSkRZYVYwUXZrZF83MTZLMG5zWFB1elEtemhLc2lXZ3llUHB4a01lSFZzQm8?oc=5",
+   "ts": 1797624196.0,
+   "id": "f9a67d99c31cd222",
+   "region": "國外",
+   "category": "財經"
+  },
+  {
+   "title": "前 Anthropic 研究員表示：Dario Amodei 告訴員工 奧特曼 不是好人",
+   "source": "Business Insider Taiwan",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9SV0dKNF8tdG02MVhTTjU2SVI4WGRCRG1SbTVzLUdEOG1DZWtvSjFIanBBaTJSQUhnVnJUVGUxOVNCWVFBVVVoeVJQam9aWWNJYV8zZkZ4RQ?oc=5",
+   "ts": 1797617066.0,
+   "id": "637b12de7124c395",
+   "region": "國外",
+   "category": "科技"
+  },
+  {
+   "title": "新版「安保三文件」引鄰國抗議 日本未修改非核3原則",
+   "source": "UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KcWRFNHMwLVRtUmcyUnBHZGowbHNLZzEzNkZQMWo4TkUzdkJPUDU0c0w2MUZSazZ2ZmNad3ZaQ05KNmUwRHByZUFhQmVzWGlS0gFWQVVfeXFMTndrY19KVl8ySHBtalY3SFdSdVJlczlDQlZFSWEzNVQyTnZIcHhwSnpuSkNGZ21IVUg4dXFxRjgzVHhSeGRTTFpHaDRXZXV1VWRJakFSSmc?oc=5",
+   "ts": 1797609628.0,
+   "id": "2c3a73116b16592c",
+   "region": "國外",
+   "category": "國際關係"
+  },
+  {
+   "title": "北海道外海規模7.2地震！最大震度5強 未傳停電、無海嘯疑慮",
+   "source": "UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54Yy0yeXJ4MGZOM2JrSHRXRWtOWTdzMGgzTXoxWThGclEtSzBRTXNEWjJlazdiT2NxRUlTaXpEakdSbzZ3MGpwejdDcUpmWTFo0gFWQVVfeXFMTmtybWhFYWNwUmFOUzJwdFZTQUhYRzhFaTVNN0tYWjh3NVlYalV1MjFpaUJMQnBsejQtUGwtMzVNQ3Yxc0xFc0dFTmpXMnBZa3JwaGhsdEE?oc=5",
+   "ts": 1797606786.0,
+   "id": "3311789353351434",
+   "region": "國外",
+   "category": "社會"
+  },
+  {
+   "title": "美光財報賺翻也沒用！自營商脫手「這3檔記憶體」共計3146張 脫手華邦電2470張抽回2.6億元",
+   "source": "Yahoo股市",
+   "link": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxONURzeDMtMzhQVzdoc2RIaEZybUNuVkloMVd0cUE2bzUta0NsZzVXZXBYUHh0Vk5ZRm9RWFBzT1I4WkxxNWxBcmpWbWk1b010bGMyblNTWjVIZVZRTkt0VUN0MzEyaEFHV2phWkZVQ1JZLUt2bWZzc21DczFnZ0VZSmZLcHhjWUsxY0xNd2tLQ3NkaU1XRS1lQlRHZkxzNGFPOTh2SHVBYmcycV9fOFdVS2hONEZtYlo5UzNJamN2Znl3cjhDdDJndEJqRXUxblc1VEZGcDlaV1hQWlpORW5fbmtHS2tOOVZmOERkaTRKTFFjRVZGV1FzQUF3Rnd5ejVJenlSUnZPMFZtNnZVUGNDZjBQVFplZnZ0T0o1RXZWOUE2VHUxOWNsRklBM1hMRmpnNWNKN3l4V25PcmxpaVgxTkwyanBhXzUzQXdHZHQ1eWVnYjhLS21FbVNrUW1qOTBTcUFSUkJwd1hSMU9yZ2FCYnlEZW9YbEIxLWcxWWZoaE1hQVJTRWhxZzFFamxaNFZpdU10NjE3MUJQYU1kdTZRSm1LZG53YldKX29vc29CZmM0SmFYUWRlZ2JuX3VKcExlUWdETTJrZm1HSVEtaFg3Tmlkd0hqZw?oc=5",
+   "ts": 1797605100.0,
+   "id": "41cecc42d2ffec34",
+   "region": "國內",
+   "category": "財經"
+  },
+  {
+   "title": "台灣注意！輝達防堵中國偷租算力祭1狠招 晶片出貨恐延宕",
+   "source": "自由財經",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96YWR4MVJBU2hMdnBQcW5Vc3VTMEV0d1NNclVsUTlIU2lTMjk0SmVELW45M1ZQcVJPeDVIXzZCVk9MNk5YczQtOXNSZmNMZjhFRHhVUG1xY1dJWmd6SnBr0gFkQVVfeXFMUElKNnJucVVRYm5xOUNTa3k3eUFzNXJTUU80dXE3c1pDTG1KY3pLYnFZaTJTYi00SlR3Smk4cW1rZ190TVZuTTV4Tk9TV0o0WDZzQkl6MkNwWWlZcF9aQV9UR0VTWg?oc=5",
+   "ts": 1797604183.0,
+   "id": "4c86f1bcd5eb8fbe",
+   "region": "國內",
+   "category": "科技"
+  },
+  {
+   "title": "直擊／田馥甄又哭！年過四十看開了 公開點名她協助迎接更年期",
+   "source": "Yahoo新聞",
+   "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQcmhiM0NIdW56bGZvQ3IxUmNKUDRKeF95VElxbjg1Q2tRdkVOQ2daYVhqd3ZKWGtBck5LUWxyLVpnOVpsalpqTXFjWTQydnV4d0dvdGg2djlQZ3FydWtGN0pkRnNmaWxPSkoxeDB0VnhHM3pTOFRmZFFOMGY5S0NUYlBJWklVd0R0dnpjektfOHFiMG9ObTJueFotMDY4R2tGSFJBWTBSbDBLaWtoTFZDcWh1bEZHMElUcEN4RWhGbUVSdXZTX1NtTE9RR29NbXhYMkRmOEota25HN3dTWUtDRlY1WmEwWmswMFdWc2s2MEVnY2tIRW5qVWFnU09TTmhFQ1lKcHBqVll6c2V6czBLU191QTNBVG1YbHUxby16bDV2T3FXN2p5LUJnYWRKd2pFVW1XYTNvbW9jMFVaMHhkR19uR29zbHYya3U1UzljTkRQbTl6M1RlbXBNMThYRnRrVFBQNGNSTnVpRndFQU12aVFHbXJBY2xCRHo0a0FfZjBqSTBrZExPa1pvM2VzT1E?oc=5",
+   "ts": 1797603300.0,
+   "id": "8152898cbb839a4d",
+   "region": "國內",
+   "category": "娛樂"
+  },
+  {
+   "title": "3年掃18金！香港泳壇國家隊新星馬麗雅「游進哈佛大學」將赴美挑戰",
+   "source": "Yahoo運動",
+   "link": "https://news.google.com/rss/articles/CBMinANBVV95cUxOMHlwSXJFdGxqb2VYV0ltSm0zaUtOT0QzT3pTaUFuaEVWX1lyejNwRzhFbUdWaWwwVEhzanhyd3hHdTBNc3JwSm5pOVBFb2FsYXdYNF9SRzJFeW4zZ1AtZ2pHZ1k3YURzQVd5dHZnd1hGZk85YUY3aEpsYlNkNW5iY3lmY3RQZDRDdFJiaHZ2LUdHcUtxQlRUSmF2bHVKSTVQSXNzdkNHcy1ETDloUGM1M1ZWVEQyb3RJR0FaYXJBenE2S2pNRjhBT19Oc2hSb1lmd2ZUanhTcW1UZmlQTnhZRDBDcjRIaUVwU0k0U1FlMGQ1bEFGMEJ2VFNKSHd3VFB2ODlFeHF4Z3Z2Q29tWFZ0eGR2R01HaXB0VlE4OWJ2eHRMSVFNdk1OTmFmU0NPOTVnaWd2cU1XY3I0emZmRWJmRnBEb0dqSjR2dGpKTmZvQUJicjVOa0FjOEtHZm4wdmhOTU5qeVlYSEFkRXRzdEdyTXNpSi1Qam4yZ3E3WGFRdkk2UnBycV85cjdlQ2pUcHBEQU1BMUNQLXQ0a0tI?oc=5",
+   "ts": 1797602029.0,
+   "id": "a6f432f5b5b27006",
+   "region": "國外",
+   "category": "體育"
+  },
+  {
+   "title": "深圳峰會內幕》二戰同盟入和平宣言? 美提「中華民國」中方知難而退",
+   "source": "自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sOUhrVV8zQXp5dTVYZGRWUlRVLVg4aGFYM0JoRFV3bGo2QWxKV3hOQ3JGQ0RwZl83bWNZOVRVMlNWRDJadHVtalh3SmVHcS1PeGZtSkw1OXRwV2ZaakZPc1ZpMmRjZ9IBa0FVX3lxTFBqak90MHFFSjZSQVAzYjBJRGtUODZZRjFWSVRIM3RXck1FYkxTbVBDcW5YLWJPSGxnYXNsWjIxNk03VWQ1dll1UVhfSC15OVdIc21Yb0VSYnlsWmZPOHljM0ZlSENOU25uTGdr?oc=5",
+   "ts": 1797600254.0,
+   "id": "9964e90a9bf2eede",
+   "region": "國外",
+   "category": "國際關係"
+  },
+  {
+   "title": "北海道外海規模7.2強震！日本氣象廳示警防海嘯",
+   "source": "中天新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBVmp2VnNfOUMyeWdlX3A4MDN1MndLbGR2U1ZUU1l2WkNzb1BxRVh1VVdReFNSR0RyenozYlRRYTlWMXZyYUd4ODZIeWJVRlRmcFM0?oc=5",
+   "ts": 1797599845.0,
+   "id": "176ef3dc98152ac3",
+   "region": "國外",
+   "category": "社會",
+   "top_date": "2026-12-19",
+   "analyzed": true,
+   "pct": {
+    "pro": 45,
+    "con": 15,
+    "neutral": 40
+   }
+  },
+  {
+   "title": "台南殺2警案二審逆轉改判無期！PTT炸鍋轟：殺不夠多不判死？",
+   "source": "TVBS新聞",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE96YTFDREgwQVROOGZOck85UG5fYUFzVGJwWDdwMmZZSkZtMU5UNzJDeEl1ZEY3emtKUHJFeldTS1dibjZIUlZ0MmhOWW1aRms?oc=5",
+   "ts": 1797599760.0,
+   "id": "0d8a409ce47ee6b2",
+   "region": "國內",
+   "category": "網路討論"
+  },
+  {
+   "title": "「財次護盤護到血壓飆高」 謝金河喊「擋土牆加碼」：外資狂賣2兆，國安基金5000億擋不住",
+   "source": "Yahoo新聞",
+   "link": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxPeGtuWGwzUE9ZMEVlaWoyYWlXQkZCckVLb2phS3psMTZoOXJOai1iOTNud1JfZHpQaDZENFF4aE9PRWRfYW1sNzdvZ09RTDRDRVk4TXJVZ3I5cWdKbHAxbndnWXBCRDZnVU5uR3RoMkU2T3dpTXluYjBCSlctRVRQUFI4dDhKS2hudjZRZVlrLWtHTklJOXBLLUd6LU05TUpMYlJ2ZTg5dThfaWFSVTNaMGh0aDVnVXpEaXZ0SXRNaVBtb1hsUExjM3BRdWwwdjhMZjdPT0U0bEZ6eVFuU3FPeExaTkJVLVF2em15Vml0bExKNGtTMEZoZ1N3akowQ3l3U21GUDFYQzFBa2FzOVBVXzl6N0NWRUJsWHRobEFtQ1lhTmFRUFNGOXVwY25nMVBqVGphU3JBRUEyRWhuZUVsQUt6SXpSOU1yNkd4bWwtQkVoWHNheDdPRWdVWTV5OEs1ejdqT1lLMlRfV2tDLXJNZGFSZlNIN1Mwa1cwSTVtYVVJejZxa2RUYjVfcjRXS0VCUHJNbC1TVlJQTXVnSDg1Vl9yQno4RDhBejBIbXIyRzlEbVhXc1VoRWFHQ2MyU2NUZzZTb1hYTlVvTjNjQW5ITDZ0dVRWblRibGdEREVVNA?oc=5",
+   "ts": 1797599448.0,
+   "id": "7bee6be6920bb98c",
+   "region": "國內",
+   "category": "財經"
+  },
+  {
+   "title": "Siyata PTT推SD7 Ultra 5G對講手機 支援FirstNet網絡",
+   "source": "巴士的報",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUm1UNW9tT0c4ZXlpS0p1Q25SRl8zMU5CM0lrOFZOTXlsRHZlNmUxQ01BRzRlVHA3V1ZjM3owQmRPYWtwelptMEEyYVZGZTVFMHVQdDZ1NldhMm1NV0dIaVhpSVZYMV9rWDg5QzRmY0NyLTFoWlFNMWNKcHppS1A0azc0ek8tMXRjdFloWG51TG9qQXNvXzZxckVubkh5dmpnTE5Vb2ZhM21TSTJBNlU2TEFRSk1PZmdLblIyTERmb202ZWVFV1FIWFlSRmYzcnRxTkY2bHJNbzQwS1o5d0RyZnJkMmNHNHVidndob0RGSENtdjdLZWl6NW9WRQ?oc=5",
+   "ts": 1797598861.0,
+   "id": "abd518a67bb012b9",
+   "region": "國外",
+   "category": "科技"
+  },
+  {
+   "title": "新北U18／王建民協助調整 林亞倫完投6局飆8K找回151公里火球",
+   "source": "Yahoo運動",
+   "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNUzA5TEw4VWZtRFEyNzV2bnoyS3hrWUFIdlVjVzVkZUd5Z1lLdEx5M3BxcFVPS1RGRFFTakdqbWtJSHUzMV8yZmhsdGJlaVJla0lWVVpvelhtcURCLTJnc253UmZxcFhiYzJiNEJqM3poVGhNZDBVeTcwMk9qLXhxczFTTkZZNlNUbTNTeVIxWW9aQ1BzQlJJb2tjSFJjdzVzTUJNaWRUOTEwVGt2N21mU2VfM3J6TFNsWnBWMllnS2Fzd1lkQ3UtRWRQNHFuYnlFbVRqeTNlczd6NTZHM0RBQWhzLUJ6REl5RmRUcDNHemlhcC1jdWVaaXVVWEZ4akRYbW5XMkJxQ2hhbXhnaTFQVTJxRU9BeFU1VWtSdlhfSFZrNkdKam4zOFA2SFRBX1M1ckdYc2hYN0QybFUwTjZPZXoxaElLMWpJRGdWSEEyQldBQzR1RWtraDI0SExNWlo0VTNzdGhSdVBsOXVpal84UnZtQQ?oc=5",
+   "ts": 1797598061.0,
+   "id": "abacc3c6c1de7675",
+   "region": "國內",
+   "category": "體育"
+  },
+  {
+   "title": "一名士官殉職…海軍宜陽艦大修燒焊引火警憲檢將釐清事故原因| 軍事 | 要聞",
+   "source": "UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02eTFESHpyRUJWaG4ySU1wSUxsVDV0bUZaZmdVUUs5bWJuUW0ydWo2TDF4Zjc0UHhrMDVGVGY5bi1hbjliVzJMc2V6bzdrdDhvR0E?oc=5",
+   "ts": 1797596252.0,
+   "id": "f2db42f18e5ca7c6",
+   "region": "國內",
+   "category": "社會"
+  },
+  {
+   "title": "定存族有福了！公股銀跟進央行升息12／21起存款利率全面調升- 金融",
+   "source": "工商時報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80SUlDcnpiOS1WcVRqcXhKTEVVOUwycEFGSkJsc0xxV2l4emE5eFVVOE5tcC13czBvSllHOVVpNGc1dGN3UmtBcnYxRmMxSkJBRXhUeEFqdnY2ejAxa1VV?oc=5",
+   "ts": 1797595440.0,
+   "id": "eb238452e7b1b90d",
+   "region": "國內",
+   "category": "財經"
+  },
+  {
+   "title": "巴鈺痛批蔣萬安惹議！陳沂力挺孫德榮　狠酸「出道至今最紅」：智商低落",
+   "source": "娛樂星聞",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB5X2k3MzlOZ2tJQk9qWE1Vb2hpbDl1Q09BVzdfc2JYdVM5YThZbVljLUk4RGkxUVFVWkJQWkhya1RPWWlWbWtsSVJR0gFfQVVfeXFMTlN6NmozOVdSRGZXS1Z6QW44SXdFRWdUODQ4ZHYzY2tiMW05cHBEVWhHZ0FQRTRkaldLa2thRjdVeVkyc1BXYXpQd1hoem9PaUdMSmJ2bTNvVVRDR3B0Z00?oc=5",
+   "ts": 1797594396.0,
+   "id": "4a1474c93eb699ed",
+   "region": "國內",
+   "category": "網路討論"
+  },
+  {
+   "title": "新聞透視》當G20抹掉0 當北京也學會「切香腸」",
+   "source": "中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHUEV6eVNoelpYZW9uVkI0d1M0S01pMlVpUVpSRldVQkVCbHNNZGpIb1JYOFI1RGw4Znp0RnhrbFNuUGtlTnhsd2FOcnJPdGRzWmRSaUtaZWtPM2ZYRlpSM09FWjZzS2Y5VkZDaFN3?oc=5",
+   "ts": 1797593488.0,
+   "id": "d4452629c06031dc",
+   "region": "國外",
+   "category": "國際關係"
+  },
+  {
+   "title": "女大生家教被嫌賺太少！父炒股慘賠竟勸她「下海」　怒嗆：你自己去 | 生活 | CTWANT",
+   "source": "CTWANT",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9XM3JHcGhpS2lMRWN0RkJXaW0tQ2FHZEhQa1lQUnJXMmdMNkFpVnVsVVBpSjVLVFcxZ0FFMmxLSzFJX2tlejlEZU42cmxxOGvSAVRBVV95cUxOS05jQkJlVy00MWpKZ0twdXZHMlYzYnY5ZzhTOFRzdGtxcnRfX3ZfU0pSaFVDZTZLTW9KVUY4TTZWMFZsVDkwUkswTF9pRng1ajk3N24?oc=5",
+   "ts": 1797592571.0,
+   "id": "7a2ec41f379dfcd4",
+   "region": "國內",
+   "category": "網路討論"
+  },
+  {
+   "title": "美光桃園工會4度調解破局 籲會員「退會」循自救會模式拿獎金",
+   "source": "自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xZ04xbTlGM2syVXFXVlNGTFBUU0ZZdzZadkVzdmRDSTZ6OTN6aXZpbTdic28zcGo0eG8wQlVhNlpJLUtKVlNWOGNnY1FqV0JYakY4RHBraFNWbVBMb1J4SnhZNUHSAWpBVV95cUxNZm0xVXJoU1o2bFRqckVDeEJxbTEwTjEyQ0ZWRFh4eVFaX1JoZDVFVThMcmZoa1BtR2UtVnNzM09jMXRfa2pHeHlIUTR5aTFsWmUyeG9DX2NJUWFQVHQ4Mktka0paQWhsX2FR?oc=5",
+   "ts": 1797590493.0,
+   "id": "f56634fffa44edca",
+   "region": "國內",
+   "category": "財經"
+  },
+  {
+   "title": "台南殺警案二審逆轉改判無期！PTT炸鍋灌爆：連殺2警都逃死？",
+   "source": "Yahoo新聞",
+   "link": "https://news.google.com/rss/articles/CBMinwNBVV95cUxNVjl3MGpEXzlPS01Dd0t5YUxQN3RxdUtfQTZxSXdCejlpMFctMl9nVXk3dFdFZFhTOFJqTGdMOXBGTHJCT3p1a01xc1lDYVFzdFo5MnNlOTFMSVNPRWlLckVVeWtaeEllQklPUzNGTXJFZnYwOXJvRUFONUpkZVpTZ1pWcWpGR20xVWVqYmx4UmIxbEhDYm1ld2VDejBaMVBQM1VvelN0cDJCeGRuczVRV3FTdXJJY1ZVbVVtcGtJRzJjUmZRbjZOUGMwMUN2Ni1GNDh3MF93eENNck1pLTJUQzI4UnlGbHU4OE0ySUpfNzFmSlljTFNTMDhXbll2NmlVOFFGTlctWk91empuMXZ6d01jRnE5eUowRnF4TURILXBRQmxsN0JaRGNabUEwd1lSUlg4LTJGODFneWJzUGhrWGpFMXlBQW1MWFd1VWZMMXJma05XU0xYTWlSb3hrVU9FblpZSW11clBaNktFMjN5d0xZYnA3REFTOGxsaDJmSVo4d3BkSGp0RVJhV1FFUXVjbWJITDFVLXZpY2xRNEd3?oc=5",
+   "ts": 1797590040.0,
+   "id": "afa4576e0304876a",
+   "region": "國內",
+   "category": "網路討論"
+  },
+  {
+   "title": "📊 2026-12-18 台股社群輿情海巡日報｜理柴知道:法說最速報! - 方格子",
+   "source": "vocus",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHelVUMjNWTVo3Q1RiMGFsRVF2QXdqU3BrVGd5QldsODV5aGJBZS1qamc0VmdGMHhyVW1wTndmbEFzbElqOEt0RGNZU29sZ1hDM2NoaE1GQmJNdUs3SVHSAWNBVV95cUxQT1JLTG0tSFR6dHczMU83UTlWZTRDV3hOV2g4RzUzd1ZSeUNORlpqOWlWOUN0VWctdWlXMVdweWQ1TkxkSVVjODdIcVZfS0ZXSGNHZmxSZnBzQ3BhS2hQZ1dKSGc?oc=5",
+   "ts": 1797589912.0,
+   "id": "b235c38d35c7c703",
+   "region": "國內",
+   "category": "財經"
+  },
+  {
+   "title": "KBS歌謠大祝祭今6點直播！官方免費看連結、29組卡司時間表懶人包 | 日韓 | 娛樂",
+   "source": "NOWnews今日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2WjN6MXF1MUNUbklhRGRDbWNwSkt4RElLUlNGMEU1cGF3ZWlacDdUYXg5WHVzVHpQTi00X0V0ZWk0eDdTbVRNSkhVNHg?oc=5",
+   "ts": 1797589906.0,
+   "id": "7296c2aa018d8b16",
+   "region": "國外",
+   "category": "娛樂"
+  },
+  {
+   "title": "交友軟體踩大雷！男帶母赴約還做「這件事」 網笑翻：媽寶巨嬰",
+   "source": "鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ldU90MVdoSG1FYUdva2JYdnZwOVFWRThPQlBDcU5GRVRWLTNSWmtSSzlDZmFxa0x5Tm1XQVlwX001V0dtX2Q1Q09QM2RPNHJzN2owU0l5NmtRLXdtTWZwb1FucjZHdw?oc=5",
+   "ts": 1797589080.0,
+   "id": "ae25dfa060055c2a",
+   "region": "國內",
+   "category": "網路討論"
+  },
+  {
+   "title": "梁傑財出殯前夕 紐約法官下令釋放15歲女孩",
+   "source": "BBC",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sZ3ZEN0VUWjJTQ21kUjI5MTdkRXM5NU9pLTcyZVRvc2V2MG94QUdnMWc1cnlxUVc1Q3VybDlCZmFqUXdyc09KSm5YQ1FzVTVNN0d5MV9Bb3FUWlp1U2FxNWJPRzhpTGPSAWxBVV95cUxOWXpIOV9YOEVaZGV1MEhXVllkLTRwTWRoS3lYb0w0NURMa3V2RkktR3ZnSk5DZWtIbkRYZWQzaUFsTXNXN0FCNWY2blMxWXYwMnNMLUtrb1dpT2YzMlN3YnV0UWZJMWNyQUg2dV8?oc=5",
+   "ts": 1797588705.0,
+   "id": "d9453152cf425d55",
+   "region": "國外",
+   "category": "社會"
+  },
+  {
+   "title": "Tesla Cybercab 撞上公路護欄，Robotaxi 限縮德州奧斯汀高速路段營運",
+   "source": "INSIDE",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FNnFvOTRZcnVtZ3Q3NE1UTTZOUEF6dktzaXlXNGd1ekYzbDlVTFVwdTVkbHJORC1TLXVhYWtocTFEeXNmV2daenk4Mm1PU1BFR0V5QUJzOVFxbDA2bVM4TEExSkxHa1lDWXhZcQ?oc=5",
+   "ts": 1797587847.0,
+   "id": "b9299646e47b1872",
+   "region": "國外",
+   "category": "科技"
+  },
+  {
+   "title": "不菸不酒還吃素！父子先後得大腸癌 營養師揭「3大地雷」",
+   "source": "三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5PcU9jeXNLc01JNjJnSWZITklQZW95Ukp6dnZFMjdhcS1YT3VnTDRYRkhnZE95aEl1R0ZhWWF5amROR0M1QmUteko4YTU?oc=5",
+   "ts": 1797587829.0,
+   "id": "61f119f861e54410",
+   "region": "國內",
+   "category": "健康"
+  },
+  {
+   "title": "房市管制大鬆綁！網看「拉高豪宅線」暴動 看好1地要井噴了",
+   "source": "中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Wc1oydGlfSU1aZHVycy1YcFZDNW43WHl1N3VRVUFDRjBMM0NCeU1NUHNqMGZRdjVUTmF0V1V2LTRzdjhYNHJRV0NWaUpfSFYtMXN2WFRRcWVYdjFaSEg0?oc=5",
+   "ts": 1797587560.0,
+   "id": "d268775d93c02c2d",
+   "region": "國內",
+   "category": "網路討論"
+  },
+  {
+   "title": "蔡依林大巨蛋災情狂爆！「990強迫升艙6990元」歌迷痛罵變相消費",
+   "source": "Yahoo新聞",
+   "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxOSC1EeUxVNThTMDducURvekpLY2dwbFhUU2ExM0VIc2RpMVA0dVg3WFJFVmJNREx0UHlvMHlVVi1NT25ISmZBemItcHhpY19RWm5fb2NvV0FxQ2RXWE90RWxrYk1ad05kWTdqNVlfSU1QTVVzcVpVU2dqb2d2NVNpVXF0TUo1ZGNqVDZDNThiQUVFQ215VDNvU2xraGhqV3ViS2tlb1drRXloVDQtVTlFUUVyem1BVjhjS2lSeFctSGI3VHRYd21ZVnkwUk0zWk4xa1MyVFJkTHI1SGk3NjNTdGx2cEZ0d3lHQUxvRXQ1cTdPaFEwWlNWZkdselUzeUNzNU5KWVktdmZSVF9XUUhKNXhmeEhWSGN5OGRXR2dDYVgxQ2psbmQ1WE9mZDNxRTM2YU1NbTJTMG40OXloZWVZYjVlUm5xamdRY0ZfeGtVOEpocHlyOVQycVdnRVhFOFRBNXF1LWtZMUtaT3Z6VDNkbS04cw?oc=5",
+   "ts": 1797587183.0,
+   "id": "b66fffb59a1f522d",
+   "region": "國內",
+   "category": "網路討論"
+  },
+  {
+   "title": "等了快 15 年終於要推出了！《星際公民》單人戰役遊戲《分遣隊 42》2027 年 7 月問世 同步支援 VR 功能",
+   "source": "GNN 新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4WTZFcEVfV3NJODRXeUVvTEFNUWt0ZmdBNjRnZ3hrWTgwbTMxaTRkOTNZX0VIN1A1RmNabE1lWDZicVRUNVdUMFdOVHMwTV9WNm9QWFZnUmU?oc=5",
+   "ts": 1797586613.0,
+   "id": "1140076f9855b031",
+   "region": "國外",
+   "category": "科技"
+  },
+  {
+   "title": "高鐵現役700T列車7年後淘汰 後繼車日本「S0系」曝光",
+   "source": "自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aVzRuUmpfWlIyQ0I1eWpwOHExeGprTGhhZWZ5TXhyV1ZUc1RnX20wbEdxTFNnbW8wU2YyU21rMjQtUVY0MEtaNExseUFGM20wUFoxLVB5QXQzR21rZkNQZ01wOGPSAWpBVV95cUxQVUNtM1VBZWE3S3U1ZXpPR0VrTFFVam5La1hvQTBDem52MUVXTFVHdF9GZ2VQWVF4Y3J3V2xaWjdBTlJuSWxHSGZsVDN6UDY4NU8zdGtmQjRRd0F1OVZnNzQtdldkdEZ5cXNn?oc=5",
+   "ts": 1797586501.0,
+   "id": "a3564768fde6f87d",
+   "region": "國內",
+   "category": "社會"
+  },
+  {
+   "title": "普發一萬立院通過 農曆年前有望拿到「AI紅利紅包」藍45席贊成、白8席全反對、綠全棄權",
+   "source": "Yahoo新聞",
+   "link": "https://news.google.com/rss/articles/CBMilwRBVV95cUxPbWdEVFBOTWR4NTEwQU5EdzJZcGhWN3FBdnp5ZGktVmpCVlVaN0RQQlVsLVp4aFpNenZWbmQtenNHUU96bFJhN29BNWl2dW1CdGc0aF8xWWpDVEhjRHpwOGZsM2FJS2t3cUNjbGFydEk5aWJWU1l5OEIxWDNLcmU5eEdQNU50R0YtRS1NSGVHWjZaVTNDeHJoNTJrOHVuRXdPSDdGT1BkWjUxdzU0QVhXZ2h0bG4xci1KMm9tYkJjYjY2SjRtbnEydFoxTUYzd2ZOelVoRnpwaUppWF9LaFhKRVJMdUVXTmQ1aEcxUDJ1bXRhUzVDaW5ndHVJOFdBdHgyRzRPbWxVTWJudkd1aG1xZjhBZE5IZ01zbFRPUzNHcl9wYkNLQS1pNEZnYmxRM24yUXVSb1pYWDd2eTduMjRhMVozN2MzYUlsTVJCUVNsXzVlWVBjc0lYTHJocldvY3RYWVJQN1VaOWF0cUlpbHBUVTVlX1c0THl1cnc0MEltVDQtaTg2R0x1M0RzeC1LeHRnUU9QbzVQTExnUWR4dWRVRW56WklmYWtkS0RIcGxXb1pjTGozRGx1S2RVYXktb1RabmctMElWcWM0a3lHbExKRV9JV0piN1Z2TmVpMERJUjhZME9fTUlVVzA4aDR2R3YtN0swQkhubGJzZjhjNWhrbng3cml4UU43TEp2S29RazRnVUVZZ2R3?oc=5",
+   "ts": 1797586376.0,
+   "id": "0a95acf13d90e142",
+   "region": "國內",
+   "category": "政治"
+  },
+  {
+   "title": "3萬9曇花一現台股爆兆元量守住紅盤！營建股、機器人軍團輪番亮燈萬元紅包拚農曆年前報到｜Yahoo財經掃描",
+   "source": "Yahoo股市",
+   "link": "https://news.google.com/rss/articles/CBMiggVBVV95cUxOM1N5eFFEOHdQZUc4WnBXRnVCc21hRm9ZUjRXQ0w0VUVrY2dvcE9sZ2NkUzlSX0FQLXJZQjdaOWJyUzc2WjhSQWpxSjc1dm93UjY3OUJMTGRreklzU1lBRGRMSDUtbUFjSmI0LS1tU0xfMl93WlFQTldKTTBxbFdEYkg3NnFFc0h3SmNXQlhDSWdYa3U3Yzd3Nnp4aVI2QUx4R3BpLWNlWGV6STMwdzdodnJiNWwzTENzTlhjb2ZYWHFETDlTdWFlZExCQWVNalBZbjMyekx6TzNUeThvNnM0TVhETk9fQkthT1VIYXBRcV9DZ2RJRl9xSzBjYS10MG9adDN1SjNwT1VuY253TFZjQmdLbVBqdzVjNENodkVvcjZlcHIzWFBkNXVHLUFtVUZZd2YtQklRcFpLSGdBRUhOdmlsZU5nQV9SS3g0aEphQy1jUndYMmdVQlhfT0Utc0xyMWxOazB4RFV3RHJoU200V3NJdXA4eDk5OHVfUVd2aUlfSExvMU8yUXVURnRzVklDY0hHc3NIUFN1NU9DdmVaMFduZkRkUmU4VkNUUjAyTVlsR0FVUVVUR09wbndIcWxBR2RTSk5reDQ1clM4YlVibjdIYktDM2dscFo3cW1GZVdibndPelViT3d6Q1hrTWtaMllucHFXMVhLTXBNZU1KZ0RqWEJxa0hIU3YteUVCZS1FNXVJZDVkc2JvUi1oV284VENNRFBHXzVlWHkzMzAyMXZtWV85VHBsUFhoQXE5QTJmR29oZGVjRVRUQkJzclhPb2hHSUUwRy1LVVFMTmpIM1NvZHNESTdmbHdaTndxbGxxallaRVA4bFVpOHRrZ1BURUE?oc=5",
+   "ts": 1797586065.0,
+   "id": "efadea07703ee919",
+   "region": "國內",
+   "category": "財經"
+  },
+  {
+   "title": "桌球》特訓左手打法奏效！葉伊恬連闖兩關「左手將」登頂",
+   "source": "自由體育",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zSkNQbklnTjNEVEVIeGtnbm1QV0VkdmNJNXFvSmI3S2FaMURLZXZCeWxNWXRLSnhJU1UwMXRPSUc5TE1CSFJUV0p2SzdjcFUzQk5aaFhlUEo5dHBVaGVTM9IBZkFVX3lxTE0zMFFrYkkxTlUyQlBLYVJYT1AyaTdzV2RuUXpQeHZVRWZjMnpoZm4wTmVLd21MLVAxcTNISEdQY0pUMzhTelhLeXhjb3dUYzVMbzU0VEQ3dVB2bDVfY2F1RE1XSVVqUQ?oc=5",
+   "ts": 1797586020.0,
+   "id": "d8269800e68db99e",
+   "region": "國內",
+   "category": "體育"
+  },
+  {
+   "title": "台股本益比殺到13.6倍！ 網估「這裡是鐵板」 5買盤伺機出手",
+   "source": "Yahoo股市",
+   "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQLThDSEwwbkVJMlM0TDIyNVZBazV3eUt6RXVPY3NQRkpZOUFMSTEzWW5hMHFWMnlfZDRFYmx5Y1BPNFFYcnh1UVJicS1tY1Jpa05YUVZxV0I3UnNFT3ZrRC1RbTAtMzVYNVR3alE0cHlvWFhJNEtxVkg0ZHJqdzZOa1ExbzhhZW13U2t4Zld3c3NMaFQxczdUMUYyV1JMTEFXa0FFTF9IcUpadFB3S0ZSc0xTWHlaUk15OFZZbDdId21HbThmdmE1emNPWHZJd0c4bEpoa0xFalU0NUI2cUhWby1nTW1kNFJwRHAyaEp1R3V0bzRHcUtBRnBDZldkSHdhZWp3S1lSVHg2WTBsZDJiTWd1YTgwUXFXbmx1RkppeVdqZzM0ZzVUSmJteDdEZnlDTGR5WmZjSEhOeVpzX2gtdkQ5UmtIRXZvR0RjQ0xKd1RhWDVrd0d0WV9SZFRXQWFaX0E?oc=5",
+   "ts": 1797585900.0,
+   "id": "bcbea52168840358",
+   "region": "國內",
+   "category": "財經"
+  },
+  {
+   "title": "立院通過總預算普發1萬先予動支案白投反對綠全數棄權| 政治",
+   "source": "中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZNnBKZE83cWtxaUNMZFRwa0tlVTFrV3l5ZG9YaGNLQTNIRkpMT29jVEpBSTBlQWZVM2ZOWWd5N1hBWHhkVlNWYTlpc2M4WnQ5LWw2UXYzX1ZNUDVUeUZN?oc=5",
+   "ts": 1797585720.0,
+   "id": "8b56bcfd672cd45f",
+   "region": "國內",
+   "category": "政治",
+   "top_date": "2026-12-19",
+   "analyzed": true,
+   "pct": {
+    "pro": 45,
+    "con": 30,
+    "neutral": 25
+   }
+  },
+  {
+   "title": "台日交流賽》台灣隊大戰日本武士隊 3/6門票完售！",
+   "source": "自由體育",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53U2tDZkNXWGZlOW9DamVfVTQwOWpYaVc0aUVnOWtnS2E5WkNoSC1PMmZsY0w5ZUZJaFAtZ19aZDNxZmdFLWlNZkJFeGFtdVlKM3J2VTlCUTVZMUtGOXUzatIBZkFVX3lxTE1Lc1dPczlJVEdQMHNOWHNVSFRTQVU3RVpuU1ZtR1BoMzU1WHdZTy1jcUhOTEtqcXh6em1LdXMwYzZMeGhzRzYzd2RLOXVUY3ljdElkeFU0blNqX1JfOVhqb1NCSzF0UQ?oc=5",
+   "ts": 1797585420.0,
+   "id": "656f5acc5ee260c6",
+   "region": "國內",
+   "category": "體育"
+  },
+  {
+   "title": "手機突然跳「這行字」快斷網！螢幕遭遠端操控 網銀存款恐被秒搬空",
+   "source": "Yahoo新聞",
+   "link": "https://news.google.com/rss/articles/CBMinANBVV95cUxNeFFTNmFKYWVXYW9DQlRlY1hiY0ltdWFYaVgydWU2WWJNbTQxaWJuUThwQmgtOEZRYUdPdEV4b3FfRmxNU01TYk5LcXpJdmlUU1Jxa0RPbEtFMXpYanhjZFZtMVQxV1lscjV0R2NVOUdSYTFUaDhzWHZnU2lvUzJ2WVhoTVVoczZlVHpjcHpIU3EydzltdWsxR0puMmptbU9hZjBuODV1N3prOVhyZDlsTG5LUWVwazhjelhoVWxCV01NcVhtSVR0YW9HVjcybEtpZnpGTDJ0d2JlSlVMM3o2RjIyRDhZc1djSkNNUGNNUXp5eDFhOWdDc01uTlpHTnBxTmU2VmZFVGgyT0YydXFON0F3WUN3Ym1HUnlTRVJneVg0blNlSjR5YUJZeEhLeUZvQzRZUXVhWkk5eHlUZTNHUlZEcXg3MXhrNEpPZ3NJYXVaVXRiTmROdnZqR09oWEdWUXRFNjlpMUlLZTgzNVdwc0hyWThLTEVYOUQ0R0JzOE1wcFZvSFpJS2pMMU10V19yVEFOTGhrekh0dU9B?oc=5",
+   "ts": 1797584160.0,
+   "id": "7c43150f264a5547",
+   "region": "國內",
+   "category": "科技"
+  },
+  {
+   "title": "PTT 賭狗破產 4、5 次，這次「歸零」是出金 1200 萬家裡花",
+   "source": "動區動趨",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM1lYd1MyRnkxV1M5ZUtHT2pESDhXZzVDU3dTd1FncWk0QnBHc2QyVmJoaV9SX19VUG5OenlZbjVRUEg0bDlRWDNVcldSWVRhWVZNV1VzY1c5ckZ3ZnZQRkUxSUpIZXJ0Uld6cTJxR2l4dXFPdVZtV2NFUGVSME56SUFqQ2l2a1djU3hZYlJUWkFGVHp6WkNHYUJBWTFnUQ?oc=5",
+   "ts": 1797583247.0,
+   "id": "7cecdf7301834dff",
+   "region": "國內",
+   "category": "網路討論"
+  },
+  {
+   "title": "離婚藍正龍3年近況公開！周幼婷在松菸擺攤賣包包 手藝不輸精品 | 戲劇 | 娛樂",
+   "source": "NOWnews今日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ad3NFV2dleFlrRHFFY3gwQWQyMGJZdkJKUGJTcU1aNTFWdTZZM2g0R0FJSmpib2JqQmJnb0QyMTBpZHY0TkpkM0hGR2w?oc=5",
+   "ts": 1797583190.0,
+   "id": "e92c2e01c84630e9",
+   "region": "國內",
+   "category": "娛樂"
+  },
+  {
+   "title": "NBA／AD恐成為下個哈登！ 美媒示警綠衫軍總裁別砸錢搶人",
+   "source": "UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBUZS1rTTY3YW40UTVEVzQzVmJxMFF3czk1c25pQjdpZ3FBelBoQ0gxLTF0cDhxR0M2MXhJUTg5cnhoYlZxT3JPWU9BYXJpdXp10gFWQVVfeXFMUERtajR3TEFRYVZtMEhGTG16RjJ0M09tTGxDRXVObHlnNW93WUQ5WTVaU2pmNXg2M2ZYQ2hQZlpMQlY3QWZra0N0OVU0OENwRmlVelRfWVE?oc=5",
+   "ts": 1797582585.0,
+   "id": "3491bdfc61a11faa",
+   "region": "國外",
+   "category": "體育"
+  },
+  {
+   "title": "首例本土茲卡足跡遍及4處 疾管署發布醫界通函",
+   "source": "Yahoo新聞",
+   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPMmo1UmZwTkNRWlVGWEl6WGtxUnZwY2llbWR3cm1LbFdxWmpNeTJYMDNXamdLUE50czlCbnZOSHBmdmFXNGVoN3VmRzloNDEtU3hYTWE3Q0ZtQ0E5aW5UcEx6SnBzeW9wZUp0SURhdjZ1RTkzeEt5V25iNmtpYWRIT0pwYnlwOFNGQVh6RGI5cDZvclNIOUNteXRfbzFzWC1Obnp2SzVyTENEcjRtUmI1UXFvV1pSX0JxbktMZ0Z4dTgySkxPMV8yZmZKRExFR3N1bjc3SFRSRTJfU1h5OEphOUM1bUV6cFV1WXZuN0hOWmNqaGtaWmxnU0dtZnZWSjhjSkhXbk5TalRuQVNETlRUc2RDUnNtdk1tNkdhdG5XUWVQSlVVaFhQREZuSmJGSk9wZlhGeUtEalhxbWQ5RW1KMXhtd29RZw?oc=5",
+   "ts": 1797582206.0,
+   "id": "6f53deb83b5bdfd1",
+   "region": "國內",
+   "category": "健康"
+  },
+  {
+   "title": "陶晶瑩主持雙城論壇遭出征！何戎「揭1關鍵」逆風力挺：還有誰能主持？",
+   "source": "Yahoo新聞",
+   "link": "https://news.google.com/rss/articles/CBMingNBVV95cUxNbVYtcjl1Y0RCeUtuSFdlaGRrc0QwcUctSS1iQndTM2o0NUdlRWdxeUlXT3lkaVVpYlI0ZnBMdWVfdnJoR2RDdFBoY1hVU2hNRVR1TnBuaERkd3ZIOFhaT2RrR0FjejdaSGVTNVpqVFIzQ1ctTFI4SGZCN2NQa3hjVUNqM2pxQ3MtMWxwbERuR2piWkMxWm5vVzBCWk9CUDIxb01PLW9LS0tiNkMxMmNIc1h0dGo2QXItN2dRMEpRYnBaSkNxM1pkeVgzLW5lVldrdU5xZDkwRFRGZ2pBemVFZ1RkM2IyZk92T054ZkNneDZiNGE0QzJvTHV2SUt3dWNHZGd3aG1oVDR0bjJNekN6b0JFRXFmT2FwakpTTi15WUpPNUZZSExSLTlvNjY2VlhMSkhKa0NITVFVMnczYXlFTVRKOGp2SXozTHdwRExHYko0SURXOU1iTHZ2ZlR3U3B2d1Nhazc5dzUxMWpjbHItd3N2WWFmZWlueklydmJoaGFxTmIyMFVtWEhLbXZGN0N4YjQ1TkREeHl0a0FzWGc?oc=5",
+   "ts": 1797581468.0,
+   "id": "26a6ec580a8d6d31",
+   "region": "國內",
+   "category": "網路討論"
+  },
+  {
+   "title": "超級智慧海嘯要來了！馬斯克預言AI改變人類未來10件事",
+   "source": "Yahoo新聞",
+   "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNNWluUHdNX2hkNHFQNktDQVRnR0RyVnZZYy1aYjEwN0haeXJKSzAzSWFfZWxnQlNZRmdoOFN6QlRsSkJ1NUlOUVBMRmpXWDhBNHRuUHRfTllNbEttS0xjUnRKTUw1R0w1elFSazhON2VNNVJ4M0JfTmkwYjFadFJEd1g1V3o4elhKN2N5QmVWN0xsUWdtV0RZbkdoMzNNbEp2dXVTeFplZTlJYkMzcE9TWW1NV0hBLUc2bkdwX0pwaWY1NEZrTEQxTjdidlBFcGsxOXBtVVdHTXp5WHNmQUZ1SElocUNOcFhSV0RkU2Fjb09Fa2NmNzhFQzVVLThPWkZxd0I0dnFGbEotVWN5cERjand3YzJFVWNnYjdlUWJwQkoyT2tpanlzR0FWSkQzLUU0aW1tbEdIYXE4cFJjMUVBNlB2cm5lRUdPMEduRFV4ckxRZHdCQmRSMjRVY29PNk9YNWc?oc=5",
+   "ts": 1797581468.0,
+   "id": "7b4b586fd41e3ef4",
+   "region": "國外",
+   "category": "科技"
+  },
+  {
+   "title": "8席立委補選明年3/13投開票| 政治",
+   "source": "中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wSVNuX0Q2dmM0TEFraksyUTdwN1lSZlBpZ1FNR1lNVlhYSG8tZl9zWkVFMTUya3diNlp0OXdIbTBacE5iS2p1Zk9sNGxwemRzY0hTOXdSWHNzeTZibVo0?oc=5",
+   "ts": 1797581040.0,
+   "id": "bc8c149e5c6043dd",
+   "region": "國內",
+   "category": "政治"
+  },
+  {
+   "title": "收到這簡訊快刪！假冒Apple狂騙780萬 連議員都中",
+   "source": "東森新聞",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MbUlDVXFoX2Vrb2VyWTJocFpaOWI1TVB6R083MmZTYmNEdENnYmFEU1JYLXdhdTNfN05kb2pYLW5QMWxJd2xxTTdKYzg0X1dtNzV0U2Rn?oc=5",
+   "ts": 1797580680.0,
+   "id": "43f784deaebbf143",
+   "region": "國內",
+   "category": "社會"
+  },
+  {
+   "title": "日職／要證明自己選對路！ 田中將大鼓勵織田翔希：改變想法不丟臉",
+   "source": "UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5lUzllY2ptT2o0QUZkXzNLaENvbFdsVmh1aFBINnQ4SzlhNnFSU3hZaE1NUm93T1VfZ1U3MVNRMHFsVG5OZGJQR3F3R01GcW5L0gFWQVVfeXFMTmhZMVl6M1E5NjdodnVIOXhJMEJoMGxxZnFGc0lXOTRsZVJETy1MWnVLb0prb2x1UW1DRG00UkZTa2lCbjRLanRqT2tEUFRWY3FuZjNkMHc?oc=5",
+   "ts": 1797579688.0,
+   "id": "7371371785774f41",
+   "region": "國外",
+   "category": "體育"
+  },
+  {
+   "title": "黃仁勳三重壓力夾擊 復職後再陷去留危機",
+   "source": "Yahoo新聞",
+   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPRFZ0aDdEVmlkT2loeEREUzRWa0ZHWTV2Q0oxUHFWWm1yZEpQTG45d0xDVHY1Tngyam1zMTBndllqZU5TMTVpMVRGVzljNlpVN3V0YTRJSTBhcWJCTzIxZUR3dlJNOXJCaXNJRGdmQUo2YXJib01uNHNocUFyX180M2hQSzJWRjhid1ByOW5CUEhXVVRMbkdqUFVpNkpwMExHYkdvRVh2NXV2LUZ4SGlhQUZlbC1uRzVQSmpuWUc4TWd5UkJGMy1sUlRES3AtSklESVZSckoxcGhwU3NrRUp5R29fai1iNVJNVVdqRnVFa1ZvaWVOQ2xHMTlpOFRvZGlEbWdsRDdpMVNueXQxakJXVS1RQU90ZWxlNlRpZ0k2Qm9LbktBMG9BYnZRaW8?oc=5",
+   "ts": 1797579524.0,
+   "id": "33f3db7f7e7335fa",
+   "region": "國外",
+   "category": "科技"
+  },
+  {
+   "title": "甜茶私下常聽鄧麗君　《沙丘：第三部》爆米花指數達90%",
+   "source": "立報傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBJRnc5dk5QQVcydjBIdzZEM2hpejhJaFdKaHY4cEMwUnFSMlFsdUUwbW9JODRCSTNhWGJZMi1kOFFDY29IM0phWNIBSEFVX3lxTFBJRnc5dk5QQVcydjBIdzZEM2hpejhJaFdKaHY4cEMwUnFSMlFsdUUwbW9JODRCSTNhWGJZMi1kOFFDY29IM0phWA?oc=5",
+   "ts": 1797579139.0,
+   "id": "a5f980f8bf262868",
+   "region": "國外",
+   "category": "娛樂"
+  },
+  {
+   "title": "全球10大IC設計商營收增81%！博通成長超車輝達 3家台廠入榜",
+   "source": "Yahoo新聞",
+   "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOYWVHdElMcFVDd2ZNNjBDYnBMUENYdk16YUhmWENwMWFrdHlncFh4eWtWNWs1dGVpYko5NURyZURiVFlFckVpYzBzOUFaNUg1QkJSd2dicmZvY3JCWTNhN0hNM2V5djRDWUliek9qNzJZdmx3YXl6NFBUR21veHJDa2lZSmdrTVJzeVdDUEVIUldfY2dBanprX1J3NUlyQzdON2xWS2hPZGpsZkJLQXVXeS1kd0FLUlpIaWZucDdTbmVwT0ZoaWtReFVvZFc1aXpaQ3pxMWFLSXZ4RUtKd0cyQV9KeEREYUlQSFlfamJ6TXF0dXNySGdLbGlPOEw3eVloUldNMURrZzBRdUo3c3pMUi1BUGpzaVJPYWxqbm5sck91YjdVQU1EdHUwT0taRUozN21FdWZCck5YRmJ6a0RXTkYyNGdJY2dVZkh3ZnZnRFFsLUxZVzJ3TVE4N0xMekRRTnd2MnBZNA?oc=5",
+   "ts": 1797577860.0,
+   "id": "5f10496920e5f537",
+   "region": "國外",
+   "category": "財經"
+  },
+  {
+   "title": "爸爸股票賠100萬！下秒叫女兒「做八大賺皮肉錢」 網怒轟：真的太噁- 鏡報",
+   "source": "mirrordaily.news",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCRWhtbkVCc3hxckN6TzY3ckYwNUJSU0JnUUdXRC1zTjltTW5vZnhsSUJyWDJ1N3VpeDFPZWF5YXF3ZXBKU25pQmMwSTNqQVpHNmdz?oc=5",
+   "ts": 1797577620.0,
+   "id": "3753282f759f1348",
+   "region": "國內",
+   "category": "網路討論"
+  },
+  {
+   "title": "祭出最強陣容卻換來最慘評價！《復仇者聯盟：末日崛起》上映「爛番茄新鮮度僅42%」網友揭3大敗筆",
+   "source": "udnSTYLE",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtai1LY0hOM19Pc2xLc182b2poTDQ2Nm4zbXp5blVFRUJYOXBpdjRpNmloNHRUc29UNzVMbldkVlpBYUNQVUtDaFVfZ3JkSlJqLXZxeTZfb3BhS25JcmpfUVdB0gFiQVVfeXFMUG1qLUtjSE4zX09zbEtzXzZvamhMNDY2bjNtenluVUVFQlg5cGl2NGk2aWg0dFRzb1Q3NUxuV2RWWkFhQ1BVS0NoVV9ncmRKUmotdnF5Nl9vcGFLbklyal9RV0E?oc=5",
+   "ts": 1797577302.0,
+   "id": "bb250304400b6c23",
+   "region": "國外",
+   "category": "娛樂"
+  },
+  {
+   "title": "55刀殺2警！林信吾逆轉逃死　黃偉哲怒發聲",
+   "source": "三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE05d19aOWQyUENvbDlJVTkya1I0bDdKVWFBLUNNNGZsTXROdllJTjVOa1A4cnM2QU1EdGd3VUxsNnJkcVlCaFhsOdIBTEFVX3lxTE1oWTl3MEFBX09EcENPT0U4Y2F0NXZtVnRJdkRmWDF5djMyVGg0M1M1NVBhaXFBMFBlMUVBaUFUdEV5VW9maUVNd19DWEE?oc=5",
+   "ts": 1797575040.0,
+   "id": "92983d2f4ddc1326",
+   "region": "國內",
+   "category": "社會",
+   "top_date": "2026-12-19",
+   "analyzed": true,
+   "pct": {
+    "pro": 15,
+    "con": 70,
+    "neutral": 15
+   }
+  },
+  {
+   "title": "爸媽炒股賠百萬叫女兒「做八大」！她怒嗆1句反遭罵太過激 | 民視新聞網",
+   "source": "LINE TODAY",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LcmtiSlRfVENrZmFfM3lWTldZaFNYQ3E3X1ZFTzI4bkxya2NieW5BR0daZW5SaDFKSWdaMHpTOTlyR0pHeDJMWks2ZThrRzF6MjJlbjhB?oc=5",
+   "ts": 1797573659.0,
+   "id": "f3300fef6b19e44b",
+   "region": "國內",
+   "category": "網路討論"
+  },
+  {
+   "title": "時代的眼淚！「這2款」青春神機走入歷史 蘋果宣布永久停修",
+   "source": "Yahoo新聞",
+   "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPTzFzVHlmWjVTRTJtYllFc1lXMXdtOTR0c3Zsb0FlenZVUXlyd05HaEVKZGk3QjlpZzRaRldOWVlDVVRUZHcwOUdFZElZTXpIbW5DVGJMOVVVMUdWcE9TSmRJVC11dGJDb3pOZUJnMzNxTEI0Wm5wZHdjWWNFWFZyZWpRUnl5amc4Vk1NZEUxdnZGeWJYa3Y0ajZ2UWExeVdyMWllVWdOZ2VkYVNOQmxuMkhzcVhFSjdJNzhVX2lRWWtCa2E3M253OTVBbUVuZklTR0FIdDZydHRZWVhRLVJ2WXZtUzlETjE4S25tbTJUc0htSGdBZGdaMkgyLW5kSjJBQmNBMlBuX2RzS0pqb3hNM2lVQ2hfOXRNY0phMzlDUjdvdm1fd3NETTFURjFKYjlBNlNDTXMzY0Y3aXMyS3VGU0pQYk5iZEktT1JKVmc1RDB5UEljMUpwMjkwZ1dNUGx1VTVpNzQzMndhQkot?oc=5",
+   "ts": 1797572935.0,
+   "id": "1f3931c13e78225c",
+   "region": "國外",
+   "category": "科技"
+  },
+  {
+   "title": "聽音樂能改變肝臟代謝藥物能力 加拿大研究首度證實",
+   "source": "商傳媒 - SUN MEDIA",
+   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxONkViRV9iUmdTT1d5UnNOWDBobmtmZlJCRDZZSVBxYkJZLW5lbWxKanZuWTl5c3ZRTzY4aE95eV83ZWxnUzk0QS1JOGtLMU1WZUxPMTZnaVBTNDVlRGJ2dkFnemNIUDRkVC1PX2lma0xyYkRObDhpbnNNdHBfbHR2WS1KZWdsSU9CRmZoQk85bGNBNUNlTHV1WUhxaExYS2ZhWGZpdFVJQkRJVGlYaUk0aDlVYnhRc0pWOXpleW5FVV93cVloN1JpdGJuNU5Fb0l2bHM0Y19MeXpLdG9MNDRndVF1RHN1eTJXYzZyTXYxYmpTTXhYOVVkMV8yS3pheHJJbnA3TlE0REEyanhfV0dYVVdRcTFmNWRxb0dUTE9OT29LMEx1V3BkT29aSFFHdw?oc=5",
+   "ts": 1797572346.0,
+   "id": "e8547109029eee2f",
+   "region": "國外",
+   "category": "健康"
+  },
+  {
+   "title": "子宮頸癌早期存活率破八成 醫界籲定期篩檢搭配HPV疫苗防癌",
+   "source": "商傳媒 - SUN MEDIA",
+   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOZjNQVVNfM2JKZnFwazdjQlp2dGJGa2VnOGZtalpJSFNxWTcwOGRycjlOXzE0X3ZLZldYUHV1ZzRRVFpuMU5kcWhiaVZBUkdPa3J6dnkyaVQ3ajRGcjU4ZDR6cmtUSW84WnVtSC1GR01zRjg4N2t1RGJFVmpqUk8yaTdsRFR2YUt5YlVJSmFxazNkLVlZSHVVbm9Mc3g1Ty13dl83eUx2YWZXVmM5eDFnXzloREIyN3lzakJkM1UwbDk1QlBGeWxHTEcwVVZ2Wk5ubnhpZV9POUZDejEwenRQTVNjRGd6S0x1VU4xd2xiLXlOaUZKOUtRbFRqUkVVZE9nVElLUWdNbU1yWHZQOWlsSmkxQ2t3RVZlRDRHalhUSEF1azY5UkFmR1hXWHExLVBHRUN2QmF1LVRUMURwc0E?oc=5",
+   "ts": 1797572254.0,
+   "id": "dd68a1fa85e0d91d",
+   "region": "國內",
+   "category": "健康"
+  },
+  {
+   "title": "19歲割包皮！慘遭「護理師姐姐羞辱」 過20年仍留下陰影",
+   "source": "東森新聞",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oWHBveXVJREtxVkdGVHdfN191d19LeWJsZ0lIU3dqQ0t0UE9YZXZuVnpuZXdaVjhwUnNuaXF6alN3T2EzaTJ6QTB6YUpCN09KVDBGMg?oc=5",
+   "ts": 1797571740.0,
+   "id": "e6feb45b8bcc9d6c",
+   "region": "國內",
+   "category": "網路討論"
+  },
+  {
+   "title": "阿翰拜師李君學做菜　千千《灶腳魔法使》漁港任務玩出戀綜感",
+   "source": "立報傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE85M1F2c2YtcDY5bHB5TDg5azdhX2dRc0dVN0pSczhWWG84TGt0WTFGdFdzbHVRTEd0Z1JSS0pZbmF6c3ZQMG9uYtIBSEFVX3lxTE85M1F2c2YtcDY5bHB5TDg5azdhX2dRc0dVN0pSczhWWG84TGt0WTFGdFdzbHVRTEd0Z1JSS0pZbmF6c3ZQMG9uYg?oc=5",
+   "ts": 1797571269.0,
+   "id": "778fd63ed2100c57",
+   "region": "國內",
+   "category": "娛樂"
+  },
+  {
+   "title": "Tamiflu恐增重症流感死亡率 國際重症試驗促ICU用量大砍逾七成",
+   "source": "商傳媒 - SUN MEDIA",
+   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOcHA0eXZiVEo1Y2JvSEdSUXdMSFVnbzB2V01vZ1pGTzgzSFdYN1lXMTdENVNzYjNIdGdSQzhmTjZ1NE01U3JwclZReXlqS0FJWURyQXlqblV5RTk4V3F1WW5TUFZ5dHhSU0tGd2VJWnpYS0lMbGJ0VDlIdVgyU0RQREk1V09vdDBPWWRfaFVpV1ZYazNNODlab0p3VzJIaW1BS3dCLVF2cDl5YmtDY0NhN1BpRS1UblVDSVQ3dzB1dEF6T0I4Q3JMRi10RlhxeGtabmNmaHozUjgyRjhWbVB3NG1MaXNRSmhFa2g3c1NNNHBJNWZXN0d4T2g2WlNhaGtnbGZCRGdfNjJVdWM1Zk5kMTk0eWlxbkJBSWNhVk1WTGJYYnR1dUh1c1J5SWQzREZsNy0zcnJRS1hyazVtNGZV?oc=5",
+   "ts": 1797570043.0,
+   "id": "eb465a2cbf873e1f",
+   "region": "國外",
+   "category": "健康"
+  },
+  {
+   "title": "骨質疏鬆非長者專利 日本醫師會示警存骨本須趁年輕",
+   "source": "商傳媒 - SUN MEDIA",
+   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOd0JQQlhCMVJJVGtRYThaVGVEbHl0a2tiM3hpS21kQ09uUTJfNkpzVkFaTTY3cE5BVVlVa01abVdnSllUNTRWYjRhUG8waUdrYXozN0FUZXZwQ1BzX1pSZ3NDelg0RXpsQ2VQcUFpcGwza2Z3QzJZTE9mTlM1LTBCTnRTbFNXRjM5eFhYS2ExX2hVdDNiY2RhMm95M0ZKUTZsZk4xY21QRURWZjg0LVd4M1ZKZWtuT0dRM3pJM0NsX0pENG96MWF3Nm01ZDQ2LVZnM0tYZkQydjFpdGNDYkdSa1ZqNUxTTnU4bFdSWk5Oa2EyWGRrT1pHVy1sNG9YUW9NQWhoWkJWdjhGdkVVT1ZlaDJUMmppbWxmbGlZYVdIeVdJNkNsaFVrMUdmb0tpZw?oc=5",
+   "ts": 1797569288.0,
+   "id": "7ca7b6d54b819e3a",
+   "region": "國外",
+   "category": "健康"
+  },
+  {
+   "title": "第三批3架F-16 Block 70 上午抵台東！飛官落地比「21」手勢致敬",
+   "source": "中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JdTNLMjZab0tIMGU0YVNfOUtDdFd4S2I3RzBDM0xhODJ1MFZmY2ZhMnRjUjMyRmNFaTh3M28wZXE1dzdlSWpVaGRCakxWNmJrZ3ltSFdSUm9MUUh5X29veURmRWJ2ZFM1NVQ5UndB?oc=5",
+   "ts": 1797568524.0,
+   "id": "c90ab2204bf805bf",
+   "region": "國內",
+   "category": "政治"
+  },
+  {
+   "title": "年紀輕、身材瘦，床事卻不靈？可能是心血管疾病警訊，醫教3招改善性功能",
+   "source": "Yahoo新聞",
+   "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxPYVNmeTJHU2lDend5amxTSFJDN193TGRxRW9kTzQtaEV2N3VDb2c2R2VPcTZOZ1Vwbm1UOGRHaTlMZEdqcWZNTHVSbzJxcmFOSnVjSG5wcjhnVVdOaXNUTHpCSXNtM1c4ZzBDa3BlSEQwVXlIanNGU01pcXZ1My1YanZqNk12Sk05a0hpQ3FGMU5YZ0drLWhZdHdzSTY5c1dDNEZUQ2tvcFpHaW5vbmhldFhTSlNCRnhnOFpyVE93N2JlNzVuREdmU3ZVaTFSajE4dDJPUHh6d1N2MTUyQ0JkVjJOT2xFOVhjRmhhTU5WSkRNblRpOF92bzlkckItS29QWkxBZUk5TGdLSVJ0aFdteVNsR0lQb0Y5RVhSdGNGQnJCQ1FHbmdVRm9QVV9FLXRFc09QUnFuX3BPdDFmMm1jVkdYTURTWjFjc2swa1g0X0RsdFRpR3JPaElfYkpMNWg4dXdqYjM3X0p3SXZvRHNyQXVyUF90a3pzczdHby0yczRSNUIwLTBsbURkNUJzZXEtQWRlbWVJVzRKdlF1VG52QVR4aEFKTXpPVkJFbElFSGZOTGF1THc?oc=5",
+   "ts": 1797567892.0,
+   "id": "d19150262dd2c088",
+   "region": "國內",
+   "category": "健康"
+  },
+  {
+   "title": "中信兄弟》羅戈與勝騎士有機會回歸！ 雙方溝通很順利",
+   "source": "Yahoo運動",
+   "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPcC1SVGJHTWJQdGxXZ0xKTDY3WnV1aE9TMTBaQU5USUxLWjk5dF90ODdOU0hybnNxaVowY0R4cmlxR1A4R3NKX1FNNVVrNnFoM0RqT1Y5TGhpTlRLTm9EaW1MM0tUX3JJMnpYbW5uazdDbW5Md1FVdVpSSkJ4NS1aQjIydlZDbHExdXpmR0g3X3RHTWljV08xX3prWURhS1cwd0JlQkNaYjc2N0EwV2U1Z2tVOFBOSDdmNmdvUWVHQUk0b3QxWC1jWHVTaGtIemd1aDJLSHp6MVd0SGFBbWZRVUg1RnluWlVrZUd0VTBjNEZTTThiZFA3a1Faczg5aW5qRW1QazNvMFZ4ZmxiOURIejJJbTAyM2tIcTVoYlBZbllfZVZxSGVSVXpsd0YtSEY0M0RWNzc4ZXRiaU5RU01wMW5aSXpTZFpZM3pyUVhEcFBIQ3dCR1dYbHUzQUFMMGoxUmNNMHRDRQ?oc=5",
+   "ts": 1797567680.0,
+   "id": "08646ff12eae8b57",
+   "region": "國內",
+   "category": "體育"
+  },
+  {
+   "title": "บอร์ด PTT เคาะงบลงทุน 5 ปี (70-74) ที่ 86,251 ลบ. พร้อมงบลงทุนในอนาคตอีกกว่า 1.2 แสนลบ.",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9STWRZSUdwMHJTcFVMSVpEWEtkMGI0ajRncXF4MzQwSkx2cmVRRy1aZEgyR0t2WnZzaVc5Wk5sQjlDbTUzVkd5N3R6TC1oXzhydzFRR3NVS2c1SzJHc1VvT0lGcy1xVHlEa2c?oc=5",
+   "ts": 1797567415.0,
+   "id": "994b0e25bb9769d0",
+   "region": "國外",
+   "category": "財經"
+  },
+  {
+   "title": "扯本勞懷孕比照移工「安置生育」！范雲批羅廷瑋造謠：根本不懂婦女政策",
+   "source": "Yahoo新聞",
+   "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxOZjNfTG92cDA4dnJ2X3lLM0tYM1NkcjQwZTgzLXN3T1ZVay1odkt4czVucHJmTERhak95QkFaZU9ud0N0QzBPc2lGUXVNR2JMMndMaXVBdnhjV003TkppcnN0NHhxR0Z5TU5tQzRSQ3JhbjY0VW9TYXN5MTdaM0hMcDFwSi0yZWNLVVdhdE0yMU5Ua3pEYWx1QUZGRUktRTV3V1V0NG1qU05MM1J5a0NzVms2SlpWR21sZWtMcEFvS0ZIZlRQRTZ3SV85MmJsakdKTW9tNFJGU1dyUDhxOEoxYUhPcGNVZE1mZ3ZQMGFEV2F4ZFFPRDVWdUR1dEl6VjNrNUF2SG0tNmQ2VmRlWWN5Y21UMG5sQUR2eUhyR3c4MzNRV2RQYkhmSlB1NmZoc0V3STFLX1RMOUIzYnZ0OEN1LWFkb2g5QTJydVlBU0toRHZzOWc0VklfQ1RQdHVab3ZHcE5CY1N0RmpMVURRWXRXQ1A4Ym9mcEh6ZHA1SmF0eWszS1lINTBIcHBzcVNYaGQ2ZmxZZGNaejJ2ZVhrbkg3OVcwd2ZhYWpyVHpjaGZGY0RrT1E?oc=5",
+   "ts": 1797565609.0,
+   "id": "3f42a83ef9077b14",
+   "region": "國內",
+   "category": "政治"
+  },
+  {
+   "title": "韓職／與王彥程同隊？傳韓華鷹有意網羅費爾柴德、前道奇大物",
+   "source": "UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqSVE2OXRCcDUzUi1PeEZBUDBpM29JdmFPMVBVV3d2VEswX055MXF4VFhoajlmVzJ6N0FrV1ZBMEZ6ZnRMYi1ZV2pkb0YxRWxq0gFWQVVfeXFMTnZEczVzUmNRc1YzM1l4UFdnYWN6cnNiaEt5V01GSGt6RnUyaURRMGpPdUJac18tcUNQMDFEbVlTdkZUU2NnV2lObXdjM1haYkM4VU82YXc?oc=5",
+   "ts": 1797564386.0,
+   "id": "5cb430affc108c05",
+   "region": "國外",
+   "category": "體育"
+  },
+  {
+   "title": "HBL》彰縣成功有野心！ 12強複賽最終戰對衛冕軍松山拚分組一",
+   "source": "自由體育",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83XzdnWi1kcVFVMkwtaFJIMlYzTml3Z1V1SGF3am5NRk5IdUxWVUZDOXhmWG5kOTJxMjVMcWtLWUpRZDVFcEp0TjdtZUxuN2ZhYlA0eUpkQ2EyRTl6Qi1PcdIBZkFVX3lxTE1xUE1hSmJEamx6M2VzMVRlTFJyVUxueS0xNVliMHZ4UG1MTko4X3gxWWg5MzhNS1BVQmFWSHVMNHVSekpnR1Z3S3BNVWNsbjhpdUFXS1ZKZFdTZ1I3Y1l0SnBRYlE0UQ?oc=5",
+   "ts": 1797563940.0,
+   "id": "a31cc6c58a6148f4",
+   "region": "國內",
+   "category": "體育"
+  },
+  {
+   "title": "MLB》大聯盟封館中！ 約60％美國球迷支持薪資上限",
+   "source": "自由體育",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8ydDl5a0phWWRKRmZxVXY0R3RlcTFPbGhaenNBSTNwSjVlaTFHaWtsVU55aWczTmgwZVU1eEFPN2N2VnVaVG9DcE42WURQc2M3VWdocFh3RkgwY0tRcXR6RNIBZkFVX3lxTE5ENmhlLTZkVGVDNzJCM21EVkpSRXBqcUdPMk5tcXpmUGZKdEYyUC0tYzdLSktFYVMyVkUxdzllWlVDc2RtcWs0UFhmZWRGbjg2dEhVY05YZ1g1UjBBVFBjSy1MXzFKQQ?oc=5",
+   "ts": 1797563580.0,
+   "id": "499d2a39bbe348ef",
+   "region": "國外",
+   "category": "體育"
+  },
+  {
+   "title": "霍啟山婚禮「信託買單、禮金自留」？財經專欄推演掀熱議 網驚：豪門連紅包都算得精",
+   "source": "Yahoo新聞",
+   "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxOdEJQeU5SWU82SlhGRFAzblhpZ2htS0tfR1c3cjg5ZV9tZmNvd3BRM295d29XYnpRSXBOZDRNWmYzcWdYejRqRFUwNWpBNG1BZDA0anpPNHZuaGRtcUNyNFdKS3FDbHN1ZDFFY3AzbmpfYXNGUk1Ja01qczJLdVNaOFNVd1kzLTVyTXNKZUJfU0M1OEtKY1psQmJ2UVQwQUtSSmFxRDFPVXhPcW16bGJ3RDdNYnpUTnNzbEtiV09wNmVVU3FnSkNac0Eya1lPdHFsR3F2V0NOREFvZ2xWRmJDc1RmNUdqdzdYWURHeFJTTDBYbC1EamFzeUVfbjZ5M05kNGE4a0xfM3JfT3RmMkpfc0RrYTd1dWo5cUhmb3MzMDA3eUZ2cWtOaUJ4TGc1R1hxREVSeDVSeGlKVWQ0OElDVWdHajdzbnoxa3dKU1FVSXVNN3ZMLV9XTmVLNFpBc3ZYNENCMDYyNVVTMThhYkZFRkZGZkp2UGoy?oc=5",
+   "ts": 1797563151.0,
+   "id": "f541aa0cf4482be2",
+   "region": "國內",
+   "category": "網路討論"
+  },
+  {
+   "title": "Netflix《夢響年代》小東九「李在熙」8件事！曾演《Doctor X》，拍戲竟然不用劇本？",
+   "source": "BEAUTY美人圈",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5NRE9kSDR1UEdzQWdEajExQkJaV09RRFpnLUpsMXdZaGhVaG1OTlptMHd2a215UjZjamN3dHRxUUI2RXVhYjVXMG1nY1LSAVJBVV95cUxQbEZGY0cwejNqVFRXZUgzRTBOQVJPXzA1a3NhSmJkMEJ3Um5pOFFERVlhQlM5REo0QWpvYWVsdEpla1hCOFhKMWswV2pNTDFkbUdn?oc=5",
+   "ts": 1797562800.0,
+   "id": "ef3943c4553928d8",
+   "region": "國外",
+   "category": "娛樂"
+  },
+  {
+   "title": "15票罷黜副總統莎拉．杜特蒂：菲律賓彈劾政治中的忠誠、責任與民主",
+   "source": "轉角國際udn Global",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zNW81Qi1QeXZlTkMwMjk3aGVOYXF4bmpKYV9jclBaU0ZWMnozMjZBUTJoSmZobHNveG9QM2RRQW9aSnZlQ1U5RWtPMGMxeXF5S2MzZlFILUdhM3BySkZpek43VndiQdIBa0FVX3lxTFBram1fU29Ca05pTHUtWGU5ZGVMd3M5aV9fUnJ1dVNhcTF5eDFDR1hoRzVkRW9DRjZxcGdta2EzaFh2Y0FVMXcxV1VIaWZzMDItNGtqNjFwX09mTnByd3hYajk1RTlEdUVSejRn?oc=5",
+   "ts": 1797562351.0,
+   "id": "5089c6c2ade7c69f",
+   "region": "國外",
+   "category": "政治"
+  },
+  {
+   "title": "76人111:108勝獨行俠終止4連敗！馬克西31分 弗拉格吞另類大四喜 | NBA | 運動",
+   "source": "NOWnews今日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBjODlabFlQajNhVU5Fbk9fU0ZmeTVRVzZ0WXBnaGEyVDk1NFMxdGJVb0g4bGhHbGhMVnphQlZSVUJjUnFRSFVZMFpnWnY?oc=5",
+   "ts": 1797562176.0,
+   "id": "86ed4e791584be1b",
+   "region": "國外",
+   "category": "體育"
+  },
+  {
+   "title": "機器人繼續衝！所羅門、大銀微系統25檔漲停亮燈 分析師：提前反映2027年行情",
+   "source": "Yahoo股市",
+   "link": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxPczF6Rmg5Y1dKOE5HMGROQWt4NEpLMzlmSF9QU2R4UVJRTzJ3dVpxNENjYmlLNXY5Q2RYN2xHZmd5OGYyQjgxazRUQkVGbHFnT1FOQWlNYjZFamFRbjNvNURnT1pXeDRkUElyT3UxNG1DZWwwcERqX0xFaUQ5cWs5UVNuYzlwY0JQTmFuMVJ2S1pQandTWGxmZXJXREV1UHR1SDlUSDBXcVZCTFBYR1BXZnpjcDBHN1Yyank1OHdHV2tZU1dWMmdhSlFha0ZqUVBZSkp4RWlHaUVVQWpGdWdhRWtxMkE4SE1Za2N0NkQ5bGtDMmlBNkxiT2RjUEU1UkJvN2tEMWcteTNicWFpUFZhb3lXTERSclBCSlNNa3pmekNzbkw2YzNWdFgxY3pQNDZUVmlKSnZ1NnZzMkRkUkF0ZHU0dTFZY0tOZGhOLU82RlVVM3pyMGJmUE9PVEFfTWo4eU9VMG8tLVFWZXU0VDA5R1dfU3A1YlBZaWhRX25rOXBHYjAwWUlyWHpUREdfU3piRU1tU1Z1VldPMVRrNXVPRHVBLS14eDRGNy1Qb2tlTnlTWkVrMkNTM1hSOXhWQkU1NU90eHViWDUtT0V0aS1SdzNDd0tJY0UxQzFYaDJrc2ZIbDZo?oc=5",
+   "ts": 1797561042.0,
+   "id": "2fb09a34e783f013",
+   "region": "國內",
+   "category": "財經"
+  },
+  {
+   "title": "孟耿如離婚黃子佼攜女移居英國 好友心疼揭現況：從零開始壓力大",
+   "source": "香港01",
+   "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxQZko1RjJMYU5vVG0zY2V1amQ5WkhPMmhYMHRXQTVYR1M2OUwzSEROdmdNc2Y1Unc1LU9oM0FuV2Z4V0pwNVJPXzZmQnlCaGcyeDZrTFMybkYxOE9vdmVibWdxOUVCbURXejMxalBBV3E2QUdwcFJ3ck83bl9kenRLQUxka0MycHV1Nm9Zd1dhanZfc2FWSUJKWnZybmZWckxGSmlFZjhyM0h1OTA2MXp1eXJvdV9NSzRyZEtfN3dWNmZmanFOVHJWbG5QNVJfOWh2UFNaWlhHdzA5X1VON1BseXlqN09aN1d3N2k2b3A5bHl3akFQNG5KTFZvdVB0dWpoYjBldkRwSmVmeGF5bDR0M1ZaMmdKV2JMbmxtUG5ENktMTmJpQmxzdFN1Sks3U0R5TUFhZEtjZnVHYTJRUHV0NWc3TG5CMFhtcERNOHRxR3VHbEItX05tOUI4X1pFUXNIc3QxUS1ydXJfRlJuckNlcTA1N3VOUk9ENmhTZzFqenVqOUQtcHIwOVFSSXFLS08zcVJ5NHhCVHhYckJGZ2xlaVgwZjhWejFQbDFPdlVuSjdKZ2F1S29INlFMTko4Y1Z6UkhRVGxGc0c?oc=5",
+   "ts": 1797561002.0,
+   "id": "ebf72c370e659396",
+   "region": "國內",
+   "category": "娛樂"
+  },
+  {
+   "title": "巴西M痘確診破3000例釀5死專家籲旅客提高警覺| 國際",
+   "source": "中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xQV9zREc5S0NWWFEwUk1JVzhzeFBhcUxTbUZieERZOHE2TXJHTEdmX3FsYi1EQThaeFd2Rld2YVZkQ212d2JNN0ZSZTNqWVY5eDgtZnFEOTB5U2JJV284?oc=5",
+   "ts": 1797559020.0,
+   "id": "f75e549a98178bb9",
+   "region": "國外",
+   "category": "健康"
+  },
+  {
+   "title": "700年上議院走入歷史？英相拋民選取代 白金漢宮罕見發聲",
+   "source": "自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SMVA3ZnViREhPWGdSVlFJNFBBVXRId2NmUkNHRjYyajdkWWdLVkxxaFg4eHVyNC1fRFdaM0J3UlhrOVF6ZnlhZDBxQ1RleUlvMll3SnVwWXBaeVRKdjFzU3NpNk9sZ9IBa0FVX3lxTFBGc2ZLUW5KVUNzX2t2UHVETXNYaDZUTlFSdWo0MXduVE5idDNsM2dReU9aajlNcDJrR3NxSjdZMFlaeWFCeVFJOHN2bHZtTWhrbGViQkhMM1V5amdwTUoxeXlMVnVPZi0zblJv?oc=5",
+   "ts": 1797557672.0,
+   "id": "9fa8babfd00d0217",
+   "region": "國外",
+   "category": "政治"
+  },
+  {
+   "title": "共和黨集體倒戈 POLITICO：川普已失去國會掌控 議員直言厭倦護航",
+   "source": "世界新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JbUdFbHMtdXRJcThYQWNlNlJQXzRDczNFZTJMTk1VaGJGeC14V0JOZ2NIeEZ0QXZLekphZ1VWQi1BdHdHWjBfeGJNNFUxbDFzUEJFSDR6cVEtRE0xYnNoU3h30gFnQVVfeXFMUFQ2bUVlV01xNlJGc3VLdnJVZnh1T0l5aHNYelBiUTFMNFFPZVpmWDJwclQxaG5FcXNEN2JTNGwtZTF1a1JiOFJaSkktOXk4SzdmTEtDRklCaDd3SnI5dnBlZ3pTT2kzdw?oc=5",
+   "ts": 1797556848.0,
+   "id": "7852e7834dd71e9e",
+   "region": "國外",
+   "category": "政治",
+   "top_date": "2026-12-19",
+   "analyzed": true,
+   "pct": {
+    "pro": 55,
+    "con": 30,
+    "neutral": 15
+   }
+  },
+  {
+   "title": "癌症新藥竟能改善阿茲海默症 南卡醫科大學重啟腦部粒線體代謝",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxQYldlYWdRNklkX3RvQWlrcTA0ZVRKYm1hT3RWeXB5Uks2Z0hKQ0ZQb011Q2p4d1JUUVduM2NUTzQ0WEVFUXJ6ZmN6OXR0TmMyUG5oczhFTktTMWJZV2tXTDFMTTVuLW1nUHkxVC1qUFNCT2N4dlBKenZNay1HbDl5aXd2NmkxYVNIQXNMcmxwSWJRRElvN3hmbDZ4c0FjeDZMeEFSTG9fam5Jd3d0aTI2VHpTUVE2RHQ5YXBmZm1DMVM2T183VzY0blV0NzRDYXV4d3RVdW9iTV9IY0VQUWpQY3FWb2tTMWtRX05CYmdrc3pXTG56S3RMNjdYVEk0aVljanJLRVNwXzBoWXc0anNERENhdFp0WGg0SEdMc3p5bE9QaG9jOTJsZkx5c2RwVzlNOW1ZNlhMLTF1NmpLemtIbmRQcUQzcUZ0QlVRNVNlNUpQbFVCeFl0RzVyREViajVleXAtY21PdjNzOVdRa1RmMmpza2E2WFd3cUJfaVg0MDk3VWd2SXhoTlVOX2ZiXzh5dzFEVS1xVVQ?oc=5",
+   "ts": 1797554465.0,
+   "id": "3755a321886249a9",
+   "region": "國外",
+   "category": "健康"
+  },
   {
    "title": "日本數百萬人受長新冠所苦 專家示警過度勉強恐加重病情",
    "source": "LIFE 生活網",
    "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxNaVo0MkVFc2IzOS1IckxwTGR0dmZyM3hRTHVqT1AwWTBrYU90MTBaNkxRYy1FZGw1czdsMDE1NVNfeHdoaVRGekIxLVVsaFVzRTBLMEJNX2J3TVRFRlBUWFNEYzU4SUxBM00tNXJwOHB0bUk4VjNLbG1ocVYydHlfR3RSTVVmd0hPSXAxdzBOZUF0andWdFVmQmtGTFVWNGdjei1wRW1KTzlLWEFUT1NicDBGdGVwWld2WXhBOGhlWW9NMExkSmVLUW1MdGItRFVic3lEQzR3RkZUUHdoZlZjSnpXUjlkMlM1UElfbnZrWFpjTG1RYkxDSFE5dk9OTmVvYUlzenAzckVRcjFwaGtLRUI2X05KY2V6X2hBSnlZSk5uM19ua01qaW1Ka2JLZGRCOEEyQ3JmeEsyVnJUN3FTWU5rR3RQTTN4VXU0YVJBVzJiNmpPb1JpQmlkRUM4SHpDVG9nRXc0d2dINFBkUjZlaExtMHk?oc=5",
    "ts": 1797550717.0,
    "id": "81716fd70a6a33b4",
+   "region": "國外",
+   "category": "健康"
+  },
+  {
+   "title": "日本數百萬人受長新冠所苦 專家示警過度勉強恐加重病情",
+   "source": "商傳媒 - SUN MEDIA",
+   "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQMGhNSzktcTFocE1jSHdfUE9XZTA1aHdhNUMxc3dvcHZUdWRFX3ZTazhsc00xWUI3OEVUZmdsTklYU19YSE1GSUFjcmU4X1dPX3I2VGNZb0U5R0s3ejhMbWJMSnA3VTdZNGduZEtJaTdxWTB1VnlpNGVRbEs4NmlBMm82cXNkYmJGdUFRTkxvYnBWNVRuNFpwVlZvNkF3amJLZml2VlNYcWYtTVp3dzdmYWpJdVFEOWV4RnJPeVdacF9na1RxWHo1Y20wUXlicWVmX1dka3BYR1UxdGZ6a3NNcWFmY1VJVW0zY1BYVWx3aHZRckluT3RNYzZRVjJHZWFVZW52dnlOS3MzbWdfZ1BBN0FONlJ2MGc1b3lUNkhUM0ExVGZXVEtoSWdRUGpPRUd1SGdOSnJka0M?oc=5",
+   "ts": 1797550717.0,
+   "id": "3883edad3f7ef28a",
    "region": "國外",
    "category": "健康"
   },
@@ -81,6 +944,15 @@
    "id": "1bc1cac7a3577862",
    "region": "國外",
    "category": "財經"
+  },
+  {
+   "title": "美國全面管制AI晶片 輝達改採以租代售會影響誰？",
+   "source": "聯合報數位版",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93bG1sanpfQmRGQXpKQ1Zpd0duWHpZeXRMNG81QXQyamVqV25SSTliZEVRY3lGY0QyR2JySUVUc1I5SlF3VTVScXlvREdXOVlLdnlScmk0cw?oc=5",
+   "ts": 1797544800.0,
+   "id": "1a600a9d798c0a52",
+   "region": "國外",
+   "category": "科技"
   },
   {
    "title": "黃仁勳風暴延燒商務部 盧特尼克聽證7大重點一次看",
@@ -241,6 +1113,15 @@
    "category": "網路討論"
   },
   {
+   "title": "法務部長被嗆「你都講謊話」！黃國昌怒批：鄭銘謙「率領」之下，檢調早淪為當權者的鷹犬| 蕭宥宸 | 新聞",
+   "source": "風傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44Ujl1N3JqOWNXXzRxVll3Z3o2NjBRSVlZNUo1aTN6LVF3OWRTTEg2dVRwR0lMMVgyTFZ5VmlQd1J6aG5oTWliODRRWnNyQQ?oc=5",
+   "ts": 1797514560.0,
+   "id": "be26b3f5186dd25c",
+   "region": "國內",
+   "category": "政治"
+  },
+  {
    "title": "台股大漲1400點明恐大跌？陳嘉偉點出「今晚最大變數」：盧特尼克赴參院",
    "source": "Yahoo新聞",
    "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxQcTJWUG1LalZYMS1STnhDVEI3bnZYNV83T3NtZk5BcF9iNHNWRFVkLXptQWsya2ZfQlcwVy05NG1IRVVNSHEyaHp6YVh4bHdDNTE5M29lTzZOZV9JcVJqcEhzSHI5WnJSOTBELUloaTFEZXJZRHBmUDNlNjQ2YnNnRWZDU2NKc2c5VnotSEstTExTTGJXTkZHNXloNkFnZXVzRkZVbm1xXzBsajRGTzFDS1RIajl4cF9Fem5yc0N1T2l5ZWctdHhfclZsamJEanA3cUg1ZTdONmE3bXFxbzZOYkhDc3JhMi1CNEZiaEZHSVZVdmVpWG1oNmo5VUlITXVMOEZFSVRNVHlwcUNSclBYRG9NV3hRSXNhUV9NT196OEVEVmhRV1FLWTZFbkdPMGh4NGh5NDR0UzBWWVQ5MXRyQlZVYmt0Q0ExQTk2cVFEdGJIRFVSaUVMdVpWMlhKVmJwbjdTOGdxNVFpck1fM0NFUVowNFByVzRhdHdtMWxua083N29UNGs4d2l0R0hKQ2VpaUxLYnd3TUxHSG9paHh3VA?oc=5",
@@ -248,6 +1129,15 @@
    "id": "31e8143999108882",
    "region": "國內",
    "category": "財經"
+  },
+  {
+   "title": "加拿大農田土壤發現新抗生素從現有藥物未曾攻擊的位點殺死結核菌– 馬丁西德雜誌",
+   "source": "Martin Cid Magazine",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbjJtMXBaSE5ER2hNWEZFcDA2MzY3REwybDFRa1NoZm1TTlZHOVI5cVpORGZIMGNubW1nQmdGNDhReWNnRUhvNnhJUWlJZTBjMmswcU1hNmFiUGVhcDVZRFJYQnFwMlNTRjZsT3RPVi1TQm9IU1pUdjBEbVRoM0ZnT2RQNzEwUlEyQjk4b19FUkxLU1A3WjRTUHMzajFUZ3N1OFcwLUpuYjEtUjV5Y1dKSGNqdTV6ZVg0c3gzR2dWWTFDUWd3em9XcGdiRkRwVkxSN1M0eTJsai02UktmZzVwV3NRUHBGRWxXWW1hc0tROWZ0UUhJbmgw?oc=5",
+   "ts": 1797513117.0,
+   "id": "f568db251b277c8f",
+   "region": "國外",
+   "category": "健康"
   },
   {
    "title": "20歲男星榮梓杉被控性侵案！律師：「最重恐判死刑」 警方證實已逮捕",
@@ -739,6 +1629,15 @@
    "category": "體育"
   },
   {
+   "title": "中國甘肅5.8地震釀62死、損6千房屋 分析：已「脫貧」仍有大片土坯房、經濟發展落後 | 太報",
+   "source": "LINE TODAY",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aZXpQNzZ5TmhfaWVpOE1DZlB2LU9pS2FNSEYxRXNiZm9CZWRqRTBURTM0MVZteEtjRk9OaWJNOUp2NzdlLW9rTFpZRWxaUk1Kd0Z3UkVn?oc=5",
+   "ts": 1797476709.0,
+   "id": "f0ebe3ed1479980b",
+   "region": "國外",
+   "category": "社會"
+  },
+  {
    "title": "中國甘肅5.8地震釀62死、損6千房屋 分析：已「脫貧」仍有大片土坯房、經濟發展落後",
    "source": "Yahoo新聞",
    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQcnNIcUtOcndEWWRleC0zRWtOOUNwdnZZdmRfVGJTbzl3N09sREYyOHhrWG9oX2lxd2xXelFJT1FFMXh0VmEteFE1SVRpd21iN0lWSzdfNDVFV19VVHc3UDF0T3dGREVmeDhxM3o5TEdicDV0dzJkNzRnLU5XN0xfT25NRHg1d2JDTVpTUWl3RlVOWHdTZlY1Z2dWUHh5VkJrRzl0cE1DczNIOGZka2I2SElpdUJHa0VsT2h2ZXduQmVfRTZRckhsbDFYSEFidjdXYmp1YmJpWmk4SS00azV6cTVWLXdKYjNITElpVU50X01IMXo5OW82S2prY0lrRDBGb0ZQS0N1QWxreDdrWHY5MmZkZw?oc=5",
@@ -746,6 +1645,15 @@
    "id": "808f0f3192867e1d",
    "region": "國外",
    "category": "社會"
+  },
+  {
+   "title": "中方稱川普不支持台灣領導人！美官員反駁",
+   "source": "Yahoo新聞",
+   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQNWY4bTNJTU51MFhqaTBiTU0ydS1WRVNZaTlhN2pUb1BaUVBvc0JMVDlkYlpFUk4xWnEyMVpLMzMzNHdibS1nY3h1V1J5SzVtODNwTk1uZEhldFJYa1NUV09RbWQ3TTd2RFI2V1dKQ1BUT0Q4U2N2WVJfbVF4cEhadDN5TUdna0hPVDQzaDBHQVZMN3ctR1hOclZtSzdrR2xvOFNGSXp3U0h3X1VQd0NPeTB6NU1US3pEUnQxU2VWNnl2Z1FTbjQyb0pJWG50VHJRamN2em1fTEw1NGIwZEdGbEFQWUo4Uk9NY0ItOW94enhUSnBaNi13QTJnOGhwQXd2MUhtU25Ha2JJRkRYZkRuSmJwaE5vQWJGdFA3eU9ZWEhKcFhTOVpDUXpKazY?oc=5",
+   "ts": 1797476163.0,
+   "id": "17cf41656445c6cb",
+   "region": "國外",
+   "category": "國際關係"
   },
   {
    "title": "差238票落敗！不滿選務違失 張峻提當選無效之訴「給社會交代」",
@@ -829,42 +1737,6 @@
    "category": "健康"
   },
   {
-   "title": "護盤銀彈要加碼了！台股市值飆143兆 國安基金表態：規模應增至1兆元",
-   "source": "Yahoo股市",
-   "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxQczllMXdsU3VYbGFKM2xDQ3hWN2FuUVAyc1I2aXNoYnNqVHNDeVowTDVIdzNWQTJLVHJMWXNiMVNjWDZkTkx5NkU3ZkxLTTU2NmhnXzRocWJuMW5aZTB0ejhMVEl6UDNoaFFFdGVod1hnSS1ucVBHalJ5YkhJVUlNZmxHWl9mbmgwSmk0UGNBZDJPaWRLNUFwalJqQ01DM0FoUVVDcFZiQkRkaS01RldWQmVwdWppNlVYaTR4QXpxeEdrQzhodk9EdDJRTUlpRnVVLVotbkxjQWVWUXREeUY4M0w3RUVyc0x3NW5BMHdCZ1hFNkhkeTlQeW0xdFVaYUg3Mkg0ZW1GRDBGazA2REkxYXFPMGF4WUZFTHFoUHhLR3AtM0hVYUZBYWY3czRwU2FFdV9XOU12bzNKS1ZmWFRTTTRldnotWXRBeFNpX0JxbXZqdG1vZXYyMDBKaldBc1NqLTU3RUVuVU5hMnRQYkNjV1duU3EtS3ZFTFJiLVVtQUxnZHNQSHBhQl9aOUd5N0d0UkxnWUNDc2hzVjgxX0dESllMSGlnVTBO?oc=5",
-   "ts": 1797468050.0,
-   "id": "ab6de8f2962de5cd",
-   "region": "國內",
-   "category": "財經"
-  },
-  {
-   "title": "熱門減重針「猛健樂」不只能瘦身，研究：嚴重感染死亡風險銳減 60%",
-   "source": "TechNews 科技新報",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcDlUWDdId2tXanFGdkc0QkxYY0d6SElzdUgzd1BldkhNaUdvS3pYNkxtVkgySm4wVzNfUU4yTHEzV1oydW1pTVhjcTNtazUyN195bnYwVjhVRXpMelU0ZjJCR0ZMdlVxa1RlZHJyUEhIbTUwNWpaY0FnYXlUV3E3b0ttNkxYQWRuRHFwRElmR2Q?oc=5",
-   "ts": 1797467891.0,
-   "id": "45be1443ae4dbf34",
-   "region": "國外",
-   "category": "健康"
-  },
-  {
-   "title": "印度年逾5萬人死於口腔癌 逾七成確診已晚期",
-   "source": "商傳媒 - SUN MEDIA",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOY0dkcU1hRjlmQzVURWJfUVRXSmFHTmk2cFBRZkhMNHFxUTBKcnJXd0VlaHdtdlY2UlcxWGwyZUF3MS0zdkpVSFlLRF9heXRwbnFNRy0xdVVzSGFDUERiMTdicHNnQmxHSk10cXhjNTVKaFU0X094NjNydW43TEtXY1JYOE9BS2k4SjZjc3Z2NlE3ZEpTUzgtd180bG1BcWZDemI0SHRUdFluMzZnZnRlS1FQanBxakhsRXZUNkpOSUIyNl9FQ1FJSHRrZF9pbUVrajhBbjRUQWNtZXBnTWx6d1BCNGNtV2FJVDBIbTJETzlsQjVaOVp4MzQ4UEdIcV9yTV9GTHpwWmtLZHlzSVQ2Q2p6MkpmZjVMX3c?oc=5",
-   "ts": 1797467777.0,
-   "id": "549e67b41eedd7b8",
-   "region": "國外",
-   "category": "健康"
-  },
-  {
-   "title": "印度年逾5萬人死於口腔癌 逾七成確診已晚期",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNbndKRlliUnUxNzdhUVUteXZFYmpGTXNhOVA2Y2xfeG5TNXZpaFRUbjk5YWM4cWpGZk1COTIyVHgxbm5HRU5tSTF5TkFXMldZMEdZY1JnY2NqZHYtd2IwY01lNURjVE8xR1lFcUg1WHVuN1MyOENYbFFrTzdUa2xERFNiZ0JaYWhIemVvV3kxWVpuQWh4V3EzMU5yOW1PaGJFdEZtRk4yX296eXdRUlRDLXJLMFZaaGVpT09MdVZYM0doQzRYcmM1c1VxM3ZFVi13MFpnUE1Xd3pfbndDenBQb1pvMmpoNUdHMlkteldUQlBDZi1PRWNIbzlTa3F4cE1UNFNqX21GTTFvS2VnQXR2V2k5TUQ5WC0xUDRVRGpFNDQ1QjUxNDNxbnZ5QVVsdw?oc=5",
-   "ts": 1797467777.0,
-   "id": "97ac30a4ab1f1440",
-   "region": "國外",
-   "category": "健康"
-  },
-  {
    "title": "川習四會內幕！美官員：迄今未考慮讓賴清德訪美川普只是重申現狀| 國際焦點| 全球",
    "source": "UDN",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1FeGNuSVh4ZFBMeVZ4eERqTTRDSnVqZnJENWdKSktiRjJLTlFqWV9ORXg1VmlRcExzMFdhRTN2bUROUVRTNnlJXzl4TUFxbC1E?oc=5",
@@ -879,24 +1751,6 @@
     "con": 45,
     "neutral": 25
    }
-  },
-  {
-   "title": "年化配息率飆21%！00918重倉長榮、緯穎「季配1.55元今最後買進日」 暴增10萬股民搶息",
-   "source": "Yahoo股市",
-   "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNbDVnNlpGLXZ5M3RzeUpMZ3I1R2ZzLTliQ3g3VDJjTkI3d0U1YlZtZEIwS3pFa1NzeU5acnNRdGM1NkhOS3Q3eWctQ3BRN0d5dkdiYWQ5YXlrRUM1MllVMXFjZWdlMjRHbEw3d2pvX3hUR0U1Qi0tMjNOWHd6YktQMDd6SUVSQ0FhRzloUTlOR1VHM3JjbVI1TGVKdTR1ZXoyUXRrcTdVMmhheUpXXzl3a3p3SkpRTk5pNzg5VXRuUEw3c0V0N2x6SXR6SkcyMUt1NDZhb3dOTWZ4Y1N1T1I2NmhxaDJuWExQb3p3dWwzZ3NCb2V6b1E3OW9KNVRocmh5LTFlUzJ1YW8wNVFsdU5hb3RReElySlM3cVROd29uOGtJN1JJWTc4Tk5wdER6bGhpM1VfTU4wUi1XekVpY0xxRGtQWVItQlNZZWhwZ1pMUFU1RFJRdVpqV2FjUGFDUGJrRTNfM3kzQ0owdw?oc=5",
-   "ts": 1797466161.0,
-   "id": "4c0e2685f9560f0d",
-   "region": "國內",
-   "category": "財經"
-  },
-  {
-   "title": "台日交流賽》日本大聯盟球員表態了！35歲2屆明星強投願來台灣獻技",
-   "source": "自由體育",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZQWstWlcyZnZ6MjdlYzFsODcyaW9PRk1BY3hrUlM2WjFlRE9fZ19TQ2pEcWdlcXRyWHNUVjl4UFZfRzh4NjQtS3pWallsMzZwRmVkcUsxUURWYk1nTjFkaNIBZkFVX3lxTFBTcWdTUDdzQ1Vuc1I4LVFacVJlcFVDeFpnYjQteElIY0QzUkJiMTZ3OEwwR3lsNkMwTGU5ZkY1ZzZEQmo1SlQ5eXdGZjk3M2tZbWtSY25WTGJ1bEx3NXpaaW81TlVOQQ?oc=5",
-   "ts": 1797465660.0,
-   "id": "3da328e3fc2ed0ce",
-   "region": "國內",
-   "category": "體育"
   },
   {
    "title": "輝達晶片疑流入中國！美參議員喊調查台灣、南韓等10國",
@@ -915,141 +1769,6 @@
    }
   },
   {
-   "title": "NBA震撼彈！聯盟重大宣布",
-   "source": "東森新聞",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lRjhlUTJXZnBxQ2g1NVBlQm52TER4NW5ELUItd1k3cHBEblNhWWR2VlBLYm9PdE52bE9KRzhXOWI0Y0xwTkhkLTVQQm8tN3pPTk5j?oc=5",
-   "ts": 1797465360.0,
-   "id": "83aac04d4a32e4cb",
-   "region": "國外",
-   "category": "體育"
-  },
-  {
-   "title": "費半狂飆近6%，台積電ADR大漲逾5%，台指期夜盤勁揚逾2%",
-   "source": "Yahoo股市",
-   "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQSVhDQndhME1CRXBlcDFYODItX1ZNUWR6N1duNm5oMEVlYTFaT3hIakQzcDNlYlhocklRLTFaYXkzbnhtWnV2WHcyRzRYVF83RDFzWXBkajduRzJibEd2cjhpTy01TEVJdW1pUlVxRVJNYmlqOV9YRmVzSi1jNUhhMlFOX3hjTWxqWmxTTFl4YTdRRm9QQXRrb05kWnl0dlBGWHl1RUdnZXZKcTIwcFk1d2I1eXFMMXBTazNfR2thT01BQmpnbEdDaDRFT2toTXhGR1pfV3JLV1BnWFhnQ054VkhxVGprTFNDdm95ZEJkTFpHcEFJTmVfWVBNR0dBOHpFV05fd2JHZWVKeTFuYmdQNEx1LXFkMGNQQ2Q5ODRFbnBHVGZaWHdZSnlPbWRwQ1dvYnNIY3N5eXBnSzlmdVdMbW5IZmZjMFpOS2c?oc=5",
-   "ts": 1797464995.0,
-   "id": "548cf33f859e6191",
-   "region": "國外",
-   "category": "財經"
-  },
-  {
-   "title": "要不是他「中共介選」將猛攻「2縣市」？沈伯洋親回1字吸5萬讚",
-   "source": "自由時報",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CanI4XzVEeHJpZjlsdlJiVzNQQU5iX0JhMUpWMS1lcktCNVRoTGRtd21RMU1kaEpsZHlVcUNqSzBkYWEzS3dJUm9XbVg0blJTNTMwWnBRRVRWSWNfOTRvb2N3RVFUQlB6WkHSAW9BVV95cUxNYzN1blF4NXZTZlg3emRBZFVJTVRIbElSVHMxWlRpNmdGeFh2RmV3eXhSX2t3XzQzSDZjMGQzaVJpYjI5ektYemVwY1pGMlZodGZ1cF9fVVpEV0hDWWxLQlVyaG0weWRHZV9XZHZNMWc?oc=5",
-   "ts": 1797464519.0,
-   "id": "abe156b7f6b79dfb",
-   "region": "國內",
-   "category": "網路討論"
-  },
-  {
-   "title": "日職》道奇、洋基等大聯盟10隊都輸了！日本18歲火球男加盟讀賣巨人",
-   "source": "自由體育",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUTV9aTlhOc1h5VDlpMTI5ZWVCVEU2bV9JTFlLckhoZ3V3ZzNtYlo2QmZUN1NKMWVuU1FjOVZuX3FnMTE1eDJxRGR2M0dkU2VFMkNnZ0pCelQ5OHJodmkxOdIBZkFVX3lxTFBGOGZfeEZjWENxWVBRWGhBZFpRZjVqU3VQQnBKYTdYaHdnbGRaSEdMWDlkd1BSSmxUcUh4SXVGZjdTMUVrZkctaHl3VTJLT2hka3BUcVBnZWxBbUtRdFRKQU01aEV1QQ?oc=5",
-   "ts": 1797464220.0,
-   "id": "d50ffda9b9e3a468",
-   "region": "國外",
-   "category": "體育"
-  },
-  {
-   "title": "12／17盤前｜台股破底翻電源雙雄等12檔外資放口袋這檔航空股也飛進名單- 證券",
-   "source": "工商時報",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2TzJUbW1Cb0lWUEhEUEhtbFN1LTY5MlRiajBub2lmN0ZUTWhydTdubzFTYldTcWJwU3NvbGxxV1l5Qmh0MkxJZjE3WEtibTl4d1dkV2hkcFAwS1BLVzBV?oc=5",
-   "ts": 1797463680.0,
-   "id": "69922caf10b8b6ab",
-   "region": "國內",
-   "category": "財經"
-  },
-  {
-   "title": "搶到蔡依林門票卻付款失敗！遠大售票認了交易異常 補償方案曝光",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOcDdnOFFkT0FHRmtXNHAzVURKRnhUaFNmNlZlbU1mY1g4OGpwRkRaTGYxWktZZkJQdlpmSVk5d29oUFRuUHBBYnVZY29fbV9vU0pIN3B4dGt0TFBQVmQ4ZzQxdnAwYzlpQTV4UVBVS1JoRWJZeHZSSHlxR0FkTVY3SE1ZS09obkdBdXlhSmxlZ0VuV3RaaXVSbmVpUnljVzVVWjlpV3c5bWluQ3huUnJCTlh0cFEyS2ZUcHBid0FjYUVnZHJVQzVZaUtqdklLVXFBMlZ3Y3RZLWlxYVZEdTd3RGxwa2pfSWdJQy11UFBIRTlmQUY0NHNjaWpIQ2VjZVNiVDNDNlFUZ0RKSm9jRnU0N3FSWmpqdXFJT1E2bVUzTVhiby1kRHhPYldjVTdUTnp3QVVCTFZVb05MZ0JFV2dpbVNyY3NzVmJ1T3JmSjVuMjhqSEctREFvQ1dfOEwzclQzdXBQcjNwS0tHTHM4OEtjdmE0alpRSjZHSUdVTFdCRmxiWXhwOTZTR3VWQWthQUZFVGZjbzlIT0ttelN4ODZzZ3F2ckYyQQ?oc=5",
-   "ts": 1797463453.0,
-   "id": "e1f8b4161dbda20e",
-   "region": "國內",
-   "category": "娛樂"
-  },
-  {
-   "title": "川普曝川習晚宴內幕！美願售中國非頂規晶片 習近平相當敬重黃仁勳",
-   "source": "鉅亨網",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QUENfSEtlN1VDMmxOTDE0MlJPMGpvTklMTU16cjB6NjdkWmFxR1kwVGVjc3RaQjBEaVYzREtPY3l3VXl0N3ZIN3RLRko4X1E?oc=5",
-   "ts": 1797463195.0,
-   "id": "a78d897e3913930e",
-   "region": "國外",
-   "category": "國際關係"
-  },
-  {
-   "title": "赴中國拍藏服寫真遭轟文化挪用！台灣網紅深夜二度道歉「捐款無法抵銷傷害」",
-   "source": "自由娛樂",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiZHdnQU5IU3VjWEN2U0x4b0RmcGs2Yk1tQVpkSnE3cDhkTXBHdmhqajRYRUM1WDdwTXdzbWpkOWlFWWoweHZRNUs5ODctckVtLUpDaVdnM2ZkQU1U0gFiQVVfeXFMUDkzdUtvUHpJaUx4dmpPSXV4eWtEaU1saVl3ZjljbXFadldIazhqVUtCX3cyMEFhemlqV1BWbXdfdzZXd19FbXVsRk9DX0dhY1ktekpaTnBvZW40LThHNFV1b1E?oc=5",
-   "ts": 1797463079.0,
-   "id": "967134c7c88f3cdd",
-   "region": "國內",
-   "category": "網路討論"
-  },
-  {
-   "title": "今、周六水氣增 吳德榮：首波大陸冷氣團下周日報到低溫8度以下",
-   "source": "UDN",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05U2tXOFZfajRsdEJpeDVWQTR1Q0NvWmFVMDJvQ0ZFM2wxUU1BSlpGMWl1RmlUcHpENXlvdWFKT1Y3eGZDV0NDQVV6ckZkMlZs0gFWQVVfeXFMTWRlU2pvQmplLTNjZE5SRXBueW5sV2NTVUtzM1lSTlNvUC1kREhlSTZaeHUwb0ZpWXZjWGdrcVFJekdSd1p6QnMwaGg1SU9JQ0ZCenhVM1E?oc=5",
-   "ts": 1797462973.0,
-   "id": "97a1e2d48b6841e0",
-   "region": "國內",
-   "category": "社會"
-  },
-  {
-   "title": "沈伯洋書單秒殺卻挨轟？網紅曝「1暗黑原因」酸：難怪島上有一群巨嬰",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNbGZIeVVKTkx3YzY3TXpzeFI1aUJPS1pvMU1FdEJlRFB3RVBBdlBRYVF0RzY2RWp0Q0NnUU9leWZaWEdVcG9hSDhSN1dhaE1XS3Z2T0JfbTFmRVhlNXdjNExab2d1bC1yY0l6M3hUY3hiMTlXM3Y5cTB5MHhhV3c2ZGtHdHNfTzYzRVhTVmMyMGxUMW5faGxQU2l0TTRvNkYyWmdXWi1fMXFRVjlyd3V4T2QzQkZZT0N5cE1WQmI5cTBYNHhha1hSQl9tMUpZS0JJZG1UemtKb3oyeVFiV19PRm96M3lRZVRPR2VYS1ROSUR1ZzA3UE9uVmlQQTE1T1JsR3c3aWFKT3NYU0paYXF2SVF1OTQ0ZWRPMnd5NVhJUmc5clZFNmxITS13Z0VVX21kMHJDNkJLUEFGNjJOQ21ScHpOQnJ6MU9xekRGU2VQc0xlYVZwYlowMVlTTVRuODdrQmF5cWZEempsWGJmNFE?oc=5",
-   "ts": 1797462600.0,
-   "id": "f90d3b9870d7db76",
-   "region": "國內",
-   "category": "網路討論"
-  },
-  {
-   "title": "黃仁勳身家蒸發逾3兆！輝達股價腰斬 全球富豪排名跌至第18",
-   "source": "自由財經",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90QlRCVE83OFVWZ0JueUJSVXgwenFJVFhBTXBWbW5qSXNGZzctLTRNbktsUEJ2Yk9DU05QQjNHTGsxWEFnbmczVjRiU0lIYnppWFJjand1TU9sVXR5OEVV0gFkQVVfeXFMTWg5R1M1WFdyMksyS19PTlV1eDhuMGxhbjNFbkNZTWY3MGFEZ2ZrZHNaSzVEaEd3OHVoSVd1QW9CaXM2YWtheXA4NU9HYlhRYXBxazE5UXg4SzB2Y2d3UWdKVWdpdw?oc=5",
-   "ts": 1797462495.0,
-   "id": "6f0df5daa65ee64a",
-   "region": "國外",
-   "category": "財經"
-  },
-  {
-   "title": "打臉李博翔6點聲明！王欣晨密友爆「3大謊言」 逼用手機傳假訊息內幕曝",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxPdWx4Q3BpZlFQR0FfOTBCaUNyQ3ZNcmVyZzc2TEJhd3d6VG1lWmdqNl9hUExTTHc5WWVrWlZqTUtFMXJMU0hIT1ZBTE9sVWFwT21mMVRXMjFwekdhMjdhOEZ1c1JQMFJZTGYwdlVTVkpJanRmbkV4M2Vza09oUl9uaXhMTGh4OG9KNnNvUEpub0g1TjFCVGM1YmhaVDF2NUlRUklsWFk0NjVwdlFUV3FOemtGTWNDOWhVTW9yNGNiaUFfMmwyN2VHaGVuaC1henZtR21ycjNNd0x2bmhGS21GMU1QVHlnSXZzU0E0UEhNSGsxdjczak12QVhoZWpVYUZkM3c1cno1X1FCZkVXT0FBZDVsVldkUGR5VHBjS3ZlMGVBNS1IcEZZUU5NbF94ODVITFowZ05vV3l0c0c1T1pJbGlPa3dRU3A4QmtDbEhqbFNYRVBvb21oOUtYbjRFODQ1YUEyMGZ0VTAyUm1fZUItZF9CQkh5U2tNUkNzbmhfLUhRNGxSbGNzYXo4QmVDYUY0M3NyTFR6NlpXQnpudFc0MlEtN1R4ZzktY2c?oc=5",
-   "ts": 1797462240.0,
-   "id": "a73a785874c4b926",
-   "region": "國內",
-   "category": "網路討論"
-  },
-  {
-   "title": "「瘋狂的天賦」日本15歲天才震撼韓媒　左右手都能飆破140公里",
-   "source": "ETtoday運動雲",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nOHcybnBZZFE2OTI3anZ4U0tsSWNVa195VnFPSnVtY2pQMXdYUHgySmlBdTBWajZtYm9uUHRvdlJhSlZvSFhmVTUtVWhYenlu0gFPQVVfeXFMT2FrOUZYZGVLYlZLSHA0OFU0V1VYdm1jRGlRVjNPaC1xbExNTXdtQ2ZBeGFFT2I0bGpPaU5mS1BDNW9ZVWJBLTR5S1VtTW5Rbw?oc=5",
-   "ts": 1797461580.0,
-   "id": "c18761a356b1dca4",
-   "region": "國外",
-   "category": "體育"
-  },
-  {
-   "title": "輝達晶片流入中國！盧特尼克聽證會前密集反擊 12月已發16則貼文",
-   "source": "鉅亨網",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDeE5KQVY3aFlHNmgxa25QMzhlaFJDWHJHOThxcDFoZEhnZ0s3ME15c2NaUjJpeUVFWndoQXJZS1VFZ0VZVW5IZ29iZXJvNmc?oc=5",
-   "ts": 1797461402.0,
-   "id": "e1d05ea65cb04d77",
-   "region": "國外",
-   "category": "國際關係"
-  },
-  {
-   "title": "2縣市大雨特報！中南部上看29度 冷氣團週末報到",
-   "source": "自由時報",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fUi1telFlNVYyeHhLX3pnVTQ5b2Z2R2RRS2JLQUc4MjVtRGdQR1Z2Y1pNdTNQNHdOMktrdV9pMDlBRUpIaHR4QThOa1NmQUxHVzhNaGxkLVRjSTZsa2s3eVFiMTLSAWpBVV95cUxQN3BXQ2NzV1hCUENkcTZzMXVKZWMzX0NuMC1TZ29XR3NQMGVyaVBpbVFkdXl6cHotUkZXZlpVV3RWWTR4MWUtbkJ0UC1xSkxlT29vY3MyZU1PYnYxS28zOXhrdDN6SGU2bW1n?oc=5",
-   "ts": 1797460785.0,
-   "id": "54ff8f526bb20464",
-   "region": "國內",
-   "category": "社會"
-  },
-  {
    "title": "北市議長風雲變／獨家！汪志冰遭羈押！藍搶北市議長過半缺關鍵1票 國民黨排除藍白搭檔",
    "source": "Yahoo新聞",
    "link": "https://news.google.com/rss/articles/CBMiigRBVV95cUxPRlEzNzV1MW1DU19YOXhwZ1VmM29BTHVWRXF2Umd6dkx4NzlPdlhrX0EzQ2FVMnFwaGlkcjU5UEltYTlKcTBRUzJBbzNoTE9PUjNTcUs3YmVIdEdlQjA4Tk9vWXM3cEswNHE1dW5GRERlMjVTblRSUmJCWWRsZFVWWjZROEk3UW1RbVpxMVlUTlJ2aThPZHY4LVpwQVY5aEIyMjJncEN3N0VoY1ZubTJUYnBqY3QxUURqS05xcEIwOEtsdmNlX2g5SkJoRGZ1b2NlZ0F6N2taNGFSR3pxUS1YSFhzUVd3dUVzTEZPNkdpcmJmQ1VQdzAza0lQdm9yRUdOQ2l3N1l3dUF1VmZWUFVydjVKWTVqWjRpREF2S1dkRGlJMDFReG9uN1FVV3o3ZnRhZWwxYWlRd1Vjamdtbk5CUkRJS0RzNF84azdnY1ZuNHFmMThrNzEyRzVwRWpXM0lOLWphSDRiMUJoUzFLYkh1S3pvRHh4c05HWVp6eGhaNjExT2VMV2lYVmVsMnBMU1pRLWk4V3lRaUV1UjRHMnVWdHEzLVdfb0NnbmFjS0w1S0VFUEhXSy1nanZQN3hvRkxHN0NQZTZ2OGY1NkR2Mm1ISlE0OVdNenNHRmNRZENXUlRMNXpFVXpibzVGZWlXWVMwMHUxalZBNDNOZU96MUJweDQxQTVvdHl5RXc?oc=5",
@@ -1064,591 +1783,6 @@
     "con": 40,
     "neutral": 25
    }
-  },
-  {
-   "title": "【盤前】AI股大反攻費半飆近6%！台指夜盤漲935點 台股今有戲拚續攻",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxQU0pjR1VQVExpQnVLTTRoMnJqWHhaTmdpT19nbXA5QnU2cTBvNVUwZm02NzNxbk9lN3B6YTRNRzNjVVpyZUxRRC0zV3ZlcmlxQjJUaGd5RmdXYzBhUWN2S000QUNWRnBnZkVqWk14UDJOVkdKYVBSajdWM25MTGNtaUZuV2RFZFkwd3dxZklJa25jdXRieTFpdEl6RUcySFNNVzd2eVltRXBmaDVaUHdLSi1XdWlhamc4aTlmUUNzaFpzY1hlQlE0ZURnWEtqSDZnSkd5bDFiRVB3WnhQTXREaVJLbU1ITVdLaTFKTGpmRVlpbmxWQlRhMzUwWmhNVzlVV1owUmgxUk1DR0t6dUhtMllvZnZxb1FtaE9jUEVIa3VaMFFLN3BhTmNuZnBGNXZZYUhKcW12enFFeDd1NGJoVkM1d1J3Q1VOczVDM0hzQ3pRbklRM3RiWVhuVVFBQXptQ00wcXlqbmIycHNkOWdCd0tQa3FEdHl3WFlxN1Z1Yw?oc=5",
-   "ts": 1797459900.0,
-   "id": "c25271415f005b71",
-   "region": "國內",
-   "category": "財經"
-  },
-  {
-   "title": "《路透》：SpaceX攜手博通自研AI晶片！擬交台積電代工",
-   "source": "Yahoo股市",
-   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOREFwcV9lSlVJM2pJVlJJc2pRZGJ2V3FtNnUzb0FiZlZPeVRtd3FBaWRPdzgxZEl6U3g1UTZkeWRuTVpvbDhIdkxXc1dxUFFtSGNlX2tMM1psRVVDY2FpaHdtb3d0bEhUcS1oektRY1hPdEVDQjZZdERDNzkyT1lITF9Xbjd2RGF2dUJEbF82YkhMekJiVkV6Mkg5WTlCejR4OU52bXEyNGxiZko1QjlkdEtFcndCYzlNR2R3bUlHamotc19YeGd1QkR2SlAxdnkwcTBIUE1qT1ZPQkVReGQwWnI3bUpDZVZYZ1dqcHlYSTd6bnk3dUh3OVZZb0xIZ0hrbldBdDE0QkhhRVJJOGlkbVlXTnVQZzM4dWI1OHhPZUxpZ3BYYVhIVS1Fdkh5YlZ0d2xfbA?oc=5",
-   "ts": 1797459661.0,
-   "id": "e2fefc148589e30e",
-   "region": "國外",
-   "category": "科技"
-  },
-  {
-   "title": "輝達64億元晶片遭竊！美警高速公路攔車追回 2名印度籍男落網",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQeTZDcUVDVGQ2R1BobmJyVFVybFdPT0tOVmlMN1VEektSMDdJaUl3R2R2QTRSckxyNmFjMXFxb2lZNU5vRjBZamRNSFpwTlJNSndFVnh2Z3NHZk1lbkhOcDJLeWZhNWN2cXRENW4wZ2dKUGtFZ0RGc0U4WW12U1NKeVVtdEh2SUZQMFZya3BleURDV0RsX0pzSnl6NkF5SVpIWEZrSUZrRmlPSlBRTjVHSUEwT1QzNmgyTEY1ZzVBXzVVVnZfWnJSNTdWSVhZd3dpWnkxMGdCMXdwbmptUDRLYTEtbFQ1RkY4dFA2VldPWGFiLW9ndjZkeGFqM3ZGak53QVM0bTg1TzJETnVDTkgzNVVIckxsWHRBUDg1Umc3Y0treS1Jd2VmWE1ITHZHRzlpdjdfcXhZSUtzU2hCNFVSM3dlb3o4N21tUkV5Y3dKMExHby1hNWxfTFliNGlkYkVuc3VoR3pRMkFBQjBzMlNsRS1GalUwZHV5QmpOenB2R2sxTjM0ckE?oc=5",
-   "ts": 1797458854.0,
-   "id": "6a3b4a6da8254ff8",
-   "region": "國外",
-   "category": "社會"
-  },
-  {
-   "title": "大樓吊鋼索技師竟是金曲歌王！疫情失業斜槓考照 私下愛挑戰極限運動",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxNdWgyLTdzNFFXYzdqeTBXOEt6N1pSYm9MUEVkeTh5YU43TnZLNmt6MVoxOE9QZW5HWlh4X3FWdVBGNDFna0laekJiR3BHLWRQTEdad3RtaG5maEkyTEVLRkRZZHBSYTUyYno4aUR3TUh5WElYaFZPb0NpY0lwRFBleHBuMnhaZjV4TW1URjc0MG4zOUVFbzdGOGN6S3plbUw0a1ZpZEg4T3NYOC1NV0N1UmJHdWxvTFlJWVpyMkFPbjBtMUVJQ2t1U0tKTHdjYy14dG9GTjNjVHFFSFFBSHUxVzdUNWFMVlRDZnZIalY1ek1FZzdxdElhVkhraU1NTjZBSWExYl92UkhHaUhSdHhrY29pQlZmRjVoa0lQRW1CcUVycGpIY1RZNlVwQjNfdWZha094VUd6RTVpOExDN1FOWjdiWlIwNk9nUjVhVkNFTThCWHBxODFyZE41NjA5ZkJCLTcyZDAyeHd6TjVnOTY2MUdPQU5pZjJGUUpnRUlQLVNRNnFua0pXLTBHaFJ3TlhzaEY2NGpqUkQxUVYzQUFYTzVfdDAwZ1RUQ3ctLXRCSG9zWWFwN2x4WEVMblRiQQ?oc=5",
-   "ts": 1797458700.0,
-   "id": "5e947a34aaf40a16",
-   "region": "國內",
-   "category": "娛樂"
-  },
-  {
-   "title": "〈美股盤後〉AI股回神！費半飆近6% 台積ADR漲超5% 美光、SanDisk齊噴",
-   "source": "鉅亨網",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kMjdpaEZqV0Z0d2Noc2l3NWh2ckJ5UEVZSUFsZEhOQkNyX2ZSX3hUQ0hxWDQzR2huNlhERlNHUFF2T3NZUi1Zd3JrU05KWmM?oc=5",
-   "ts": 1797458577.0,
-   "id": "d9332711ee95db18",
-   "region": "國外",
-   "category": "財經"
-  },
-  {
-   "title": "民眾黨索資北大查沈伯洋！林智群神比喻狠酸「法盲」：難怪一堆人被抓",
-   "source": "三立新聞",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5TSFQtcW1lVnhtdEpFZTBnOHhWTWgyd3F0NFRIakxiaVNGYlo2UjJwUm44dm1CU1c2VUhaR1dtNHNVVXVrMnhwStIBTEFVX3lxTE0zUHNMRklpR09SRFd2ZnZuMWh5RkNpTy1qeVZIZ1dKa09EdGJwSGxTYjZucGFxTWM4VVpuSnZ6QjdOa2xEQXV5cVZTUW4?oc=5",
-   "ts": 1797458280.0,
-   "id": "9622f0d8116100f9",
-   "region": "國內",
-   "category": "政治"
-  },
-  {
-   "title": "曾峻岳接班人 悍將即將開「張」",
-   "source": "自由體育",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9SN3dsb205d2VCNy1FVTNVWTNxdEhiU2liTTg4eU80N2x6SnpadDlaZXZieEFpRXotRXVoM2R0Z1ROd3RKX1FLa0lOT1gyWU1xbmFmandfQdIBXEFVX3lxTE1rallaUDlCT3htMVJ1U3h2d01xRUVQSmdFUThrSXp0SndPWFFBVEVBY0lpOGlGZFRfQ1d2QzFHX1VaOGk0YnRpVW5vRExkNjV2VHVHNHpYRVR5ZmM0?oc=5",
-   "ts": 1797456600.0,
-   "id": "85b8b8d1a1171673",
-   "region": "國內",
-   "category": "體育"
-  },
-  {
-   "title": "DRAM價格超車HBM！南亞科、華邦電2027產能賣光 2028恐反轉？",
-   "source": "Yahoo股市",
-   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOYUFvOWJvSS1RVWcxY3VycGZMNlotTlZRZTA0X1dZVmN0dDlFWWZld0hqcVIza2ZBTm5kSzUtOW14VThsR1kwbXptQmJYS1NCREgwNDY2OXdDbVFIb201QWpFYTQwbEFEekktSjVObl9PdmtwaV9pMzB1QTRtZHYxX0tuTTFtaGFPZF9aZ1g4b1FULVhTWUQ2VUpqRXVSVUJsTGY3OHhoZVdnQlBaVVJYa0NRaVdDbkZNc1c0SU9KQ3JSbXpxd2VWX3ZPQmNsYXlGTzVfWmdoQnlQUlhERjlOT3lHWFF2cDh6WHpjVEwzQ2pIUzFoOG9XUTBlM29XYTZJNXdEQWl0V19qMWdsR2RPbjhGbmdsLWlrcHNpeTVlWkpuZUxLUkZ5VnFNNnJmT2ZncS0wOTdEREdPX3RyemMw?oc=5",
-   "ts": 1797455130.0,
-   "id": "9201a48ba005915e",
-   "region": "國內",
-   "category": "財經"
-  },
-  {
-   "title": "盧秀燕：卸任後為中華民國奉獻",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWTNORE56LTAyRjFfYlRoalZfeW9GZ2VGR3V0R0hMUFVXMWRQYy1weDBIS1RycFpsOV9Fc01lSTZhd3JST0FsWGx1YURkbUp1X2J6ZDlTVXB4Q3dKNFBmZFoyTllnNUpsMndqUmIyRUNRbjN5VTlNcDFYZUxnSVlrWWFxR1lzbkhQdGJQbjZBWXhwdTVQcmxRczJwU2UtYmFFaGJ1alpZNk5mT1FhOU9EZFpVUXdqaWV4OTdxQVAtSm5yTWgyWDVtQmVRWTFOdTFCS05NVjlzcUtrX2d5U1FDTHlwdkctMzJBNy1PTlpFalI?oc=5",
-   "ts": 1797451800.0,
-   "id": "e21f35a77679674a",
-   "region": "國內",
-   "category": "政治"
-  },
-  {
-   "title": "鴻海、廣達、緯穎、技嘉、英業達5大伺服器股獲利比一比 法人看好這2檔",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNSGVWdWhxRVc0VTZ0UEs1NVFrWXQ1U0JZN3dscmIxcUU2VnJhYUY5SlNnUmxhMHBWWktnNnd2Q2N3YzNjb3EzWm5QQ1VfcFZsaWtncjM1S3NoRjhNMGFrOTk1d3AyWHp4U3JaWTRCMjhLYk1oWG1tZ3JWLWswS2FwUDRfSVFxejJMYWNtU0ZqWUZKb2U3ZDZjYjAxOWtJOXl0a0VzSXRWQ0Q0enNPeUdaeVpQb1Z6dWNiNTd5aG1fOC01MTBqZUVXaEdLYU5VTl9aMEF3MnNMbVAzQzl3LWpWdVRvYnk2QTNTcGVQY292X3d0MUROV1QxTUlnNHcyVE5MR1Nyb2o5SzVhbHJSZ0hlczJSVjFhenhvR0otTFBCelJ3eUJhbXJreW0tNWxwWVpXMnNscndyU1dtcktQSlE?oc=5",
-   "ts": 1797447900.0,
-   "id": "24f1a5ffc3640665",
-   "region": "國內",
-   "category": "財經"
-  },
-  {
-   "title": "黃仁勳回鍋11天又陷5案！輝達財報爆雷 巴菲特名言戳破致命傷",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQRU5yQ21mZnNTUVliczJ6WWdseWZiWE5yemdNbVFfZ2xVVm1mbFhhNlNRdGFnOVZIN3NqOEtCVFBDYW9FVkIzemJzeWFBNkZPc0x0X3kzU2pYT01CQ05ZS0dldzV4azlSc3pjb2dnMmNIYzRQV04xWlZCZHpNSVNEeklxbXYyZEppWWF0R0JNWjNRc21iOW5sTDdfODNqSGVwZ01kNTYxV1Fvbnl4Z1pqd216azJjMXAwUkNEUmNLanRlNnEtUjVUSGxtS0Yxa0xoX0h2b2ZlYkhpZjZFNDVWdG1LQTZrZkNkY21nRDEzb2QzQXlfc2dsbXNZUTd6c1ZWbnQ4Y251OE5GNXhYd25CcWNPVmlLaXQ5SElib1VNeng3Qk5NbGxQdGlSUkVoQ0RMb05SU0MxZGxLWUpFZFdWcjI0aV8yTDRMQVJBUlI4Z2hWR2tUV19mVm91b01NM082aXU4QVp5TW5WTGxFSnV1T21maEFoVkNOblJSazhseDFiTEQ0T1E?oc=5",
-   "ts": 1797441420.0,
-   "id": "edb019989c3e173b",
-   "region": "國外",
-   "category": "財經"
-  },
-  {
-   "title": "家族性高膽固醇也能調整飲食？掌握植物性飲食 2 關鍵",
-   "source": "PChome Online 新聞",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNczRkcFBMVFc3UjVWOHRsZkt4VGdrM3NSeDdLN3NQVm9pSVlzSGp5dVFvOTEwS0Jxd2h6aFB6X3VPVFZaN21qOE1DeW1FY0l3MTlSVEp4RF9ETnJMUXJ5LXgwR2lQWHc3Mkt3Q1hRM0s2bTNUOVhmM2FRT3h1eVJfSVl4M2E1Zw?oc=5",
-   "ts": 1797438912.0,
-   "id": "443437bcffe4c78f",
-   "region": "國內",
-   "category": "健康"
-  },
-  {
-   "title": "PLG》在TPBL場均0.7分！李家瑞被下放PLG就暴走砍13+5還爆扣 賽後攤牌在2聯盟真實差異",
-   "source": "Basketball top5",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tY2pRSV9fOXY1bUxLSXhIREN2bnBmNUdOclJOT3RDUkItSlhNNkR1dWIyRW5rX3JZSmxndjg3LS1XUkN6eDlXRzE1MG1mT25STWpVbzFLUQ?oc=5",
-   "ts": 1797437540.0,
-   "id": "bd12c5fb182f0569",
-   "region": "國內",
-   "category": "體育"
-  },
-  {
-   "title": "鄭盧定調 立委補選後再談總統選舉",
-   "source": "UDN",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0MDJSNWE5OEhUVmtaQXdxSldKVlVwczEwN2RoRTF0eElVOERzYXBpU2VpSmNhY01UYTRGcUQ0MWJlajJwM0Y5dm52NmkwNXY5bzNv0gFYQVVfeXFMTWVOTUhoZWhTYndERk9zUzVTQTM0Q1pWMXBCR3I3TmhZNnJjNDk3OVR0MGpNM09mY3lyeGFqNmRlYmNWbmRDVjNtX3o3WGt2a2owUmFLTC1Oag?oc=5",
-   "ts": 1797436800.0,
-   "id": "b5688d9083bea298",
-   "region": "國內",
-   "category": "政治"
-  },
-  {
-   "title": "【台南街頭竟藏「台版富士山」！阿北驚呼：住60年第一次看到】\n（#大表哥）",
-   "source": "Facebook",
-   "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxPSUR2dm1fRFR2OVhTMlBfZ2dEMVR0YnVjLVl2TmNTaUdDcDh6LXJVZ3FyOUJWOXR5b1ZJdXlGSmFzemRISFlwYTdTZVpUZ1NwVl9kbVo4X2c0c3hBeHFILVJJNUlpc3lUOHZ5YjlPUktmc2V2YlEtRm54ck96NmNZU1RnbkRSSXpvNGF2YkNCUzdJRm9JNnppYWJ0NG9XSDVHUGlTcUVmSVZQcWdlMFVadHJiNXpST3ZqVG1ZamE2bUtFRS1zUFQ2TlhicnVyUk9qWkJmTW1ONDlYUDhUWjNNUGhZZ0drMFhhSmFQc2tlTWNGOWRTQ2l6UmlyYXd0ekt3MjB4UTdjT1dWOVpTNHhhbjU2ZmdKdWRrVGxzOUgtSjFnaXZnQVJmVFZUanpoSlV5d2RDYWRpT2hydXdLUkhqZTZVdFcwX3hDcTAwNkFFNUMxSl9uWVpyYW5HRk5tbjg2Vm5kUFJMNExLQVE2Ymt5ZTlSdUFSdTROMGdONHg5ZW45d0JPQUVQX0s5MXhXODR4MkhZYU5KaWk?oc=5",
-   "ts": 1797435505.0,
-   "id": "9a978654fc24e75e",
-   "region": "國內",
-   "category": "網路討論"
-  },
-  {
-   "title": "真相大白！胡錦濤被架離場「習近平說了啥」 最強AI讀唇還原全過程",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPai1EZDEycGhzYkZsLTJQSjlhWDAwTE5GakJpUERacFRZNTlyQ3BkZ3dxRGU1VzVMUE5CLXg5aVB1MWRNQ3JHbWZJQmRkbXlsUUhsWk96X3ZQZVVIM1JRMHVWU0FOZ2N0OUwxZXVmRk9fa21PcTJJM0hHYmxWSFNkazFLQklaYVhIcFRUVkxvQXVGN28tSlY1Z3hGTWpsU3hLeUlhV3JkM2o0MUhXT1UwQnVDRUZxT1NvMnB0RkdLRXFCR1A5bnR0UExLM1phZmFJZEpRcTRZWDFLSDF1aEVRdWYxVXdUOXlrdGxOWVEzc0lLdWpYcEs5aFB6S3pRdTJ6V1BJcjY3QkZqZVd3QmVwSWJkWXRWZVRVUDRMNnZMUFpOdk0wc0NEaGJ3bkM2WTVXVy0yUG1iaFNQU1dsSVJweHBnb0pNTUhNSlE0YkJEcTQwSXppb2xDd1hPYjh6a3dodVhMQnZ0M0dMR05LSDFCdjdBU1JKc3hyd3hSa2l1VnFwNDB2YjNyeHpURFNrdGlJRFE?oc=5",
-   "ts": 1797431220.0,
-   "id": "51342bed21b66ab4",
-   "region": "國外",
-   "category": "國際關係"
-  },
-  {
-   "title": "HBL》複賽首戰吞敗花2小時檢討 松山主帥：重新面對問題的機會",
-   "source": "自由體育",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXZVlXdllxZDR2QzJuXzIzdmVhOHpGdVBQcmtNczhTM2hUSF9Lck5MZmFMWTQ5VHlwU2k1VU0xUnphTFM3U01WWTRMcGNCN0ROZlZudzZsNGJOeG0zenc3adIBZkFVX3lxTE9yMzVmeG9fNDJKT3lIcjdCVVdCNzhfTFFKY3FiWEdZRHZwc3l5LTRSdUxBSlhvb0cwY2JScUtsUTB1Y2FSakY4TFlkTzBkcGNhelFzWUt6SHVzN0c0RG9MZGlnclVxQQ?oc=5",
-   "ts": 1797430020.0,
-   "id": "d780831576faa4f0",
-   "region": "國內",
-   "category": "體育"
-  },
-  {
-   "title": "高材生實測GPT-6.3 Astra 碾碎資料竟復原",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNam9HTFVyNjdQRklCZkd5N2NILVVRdmRwZXdzaW85dldtTFlHcmkzOFB3empQODI2V2d3VVBENXNLcUNsNTZ3VDBYenRmLW55UDhmUzVyRVBPeFZkdzVhZEllTEZtTGtKMEpsN09GZTRGOXlMM1ZqYUxaY0VPQXBINzVpRXlpM1JCeHNMLVVaMXlrOGhzU1JXQzBwSEFjeFg0VnozYXNoYkY4THBuTzE1ZWZaQWdBYmwzZ0cwUmtTMXl5TWRkeDhJMWZvRkROTHc3TWJYVlRWcWlPX1pTamRZZEUwUVNKT0o1Smpqb2RwZG81aG1ZSHc?oc=5",
-   "ts": 1797429309.0,
-   "id": "077e1baa0e272627",
-   "region": "國外",
-   "category": "科技"
-  },
-  {
-   "title": "李四川小內閣19日揭曉 副市長不是「他」白營推人選組閣",
-   "source": "中時新聞網",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hSzREQ010LWU2OHptVzB3Q09oYTJzdHE3UEo0UFJyQS10a282SjJOU19jV19jMHZSYzBRYUZUU2NoZ2tQdVpDZ2k5a05LamM5MmpPQkI1S1VCNVdEa0xYbjJxaXJ4M1lnQ3RraTln?oc=5",
-   "ts": 1797426101.0,
-   "id": "3e61a769b48e9271",
-   "region": "國內",
-   "category": "政治"
-  },
-  {
-   "title": "📊 2026-12-16 台股社群輿情海巡日報｜理柴知道:法說最速報! - 方格子",
-   "source": "vocus.cc",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90bU90YXZ0SEZOcDVzTjRTLTZKdF9vcUNpQzVyT0xxT05FTFJiMmw2ODhTVjd2aWl3T3ItOFpqWEN6Y01YaXlzMk92NDBubEhyT1lPamk4M1VJQWxvWlHSAWNBVV95cUxOWTUxcDhNVGpraGtrdlBCc3VJN3doYm96WElWNUhJaW1IRDFqQWUxeUNPZTlMS0lEOS1jY2VJVG5IREkxLUJBY2xZMkJ0NTVSQnA1TW42WXNGVXBkdGVEWkx3eXM?oc=5",
-   "ts": 1797425667.0,
-   "id": "44d348071142adba",
-   "region": "國內",
-   "category": "財經"
-  },
-  {
-   "title": "為結婚突閃離！盧彥澤：現實一定更drama 蔡祥曝司法改革重要性",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPSEU2UFZVb1ZBSFgyZi12YzgxUUJFN2VaQkowaXBMWjRqY0RlaXhpTGdtYnIwTGZpNDlnVHF6N1FyRGtRWjF5ZTZYX2o2LS1MekFFUlJvcjNmRTZCVHItSzZVV2dkUER2amxfUlFhNWZ0MHFaSndValRMWGQ0OFczTVBZR1ptejBXSjc3OXE3SGNFeEpVMV83YVctaTRoR2p3b2JnX21XQkMyc0pqZmlnbERmQjNVdWZFaXprb1R1SEVEWkJKdmQxTDlEY1RCSnFDdm81RzFaZW1LM3FaTmpvX2VYck9GMElqZ0tvVjdIQUJySHE2M2RsbjFuX1k5RjE5RTNUYmNmUWVZYVJSRnB4dkJoRnRKMUYzNGdqR2dFTlhNMHBWSzV0aXVnZ01yMzU4UTN0bUVfa0QzXzRJSjdvejJScVBYU3diNFpOckFKbW1mRDZTT1dkck9TcUo5RWVRTEduZXZmVjhWbXdnNEpUbVJhWQ?oc=5",
-   "ts": 1797425520.0,
-   "id": "18ca39ec0e3cfd3c",
-   "region": "國內",
-   "category": "娛樂"
-  },
-  {
-   "title": "美中俄峰會後 台灣何處去？民調44.2％挺主動與對岸談判",
-   "source": "中時新聞網",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYOWs1ZDVnTy1IUHlKeUh6NU90NlBaSFNvSFlLS3BoWnhxZjJNZjFtaGpPUUY5QkRvMGx0Y0htMUdxaDAwRTZ2Z2dBbzdUVU1mdG9vTjZpc0pQZXU1My1XTkZOZmhMQkx5eEJFLWhB?oc=5",
-   "ts": 1797424857.0,
-   "id": "1dd58645a119670b",
-   "region": "國內",
-   "category": "政治"
-  },
-  {
-   "title": "中國演藝圈明日之星爆多P淫亂！傳遭刑拘半年 3大線索全指向他",
-   "source": "自由娛樂",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJM2U1WloxTG9ldm9ZeTJySDc0Zk1iSUVBc3ZCaXRtUDhnSU5WNU9kUk43TjRoV2F2cHhEaHlRcGJoM19HRExGVU11bDY1bWx4MGt4RDAtQUdWTWZx0gFiQVVfeXFMTU5XTEhxUW5ncWs2blpjSW9xZWl5dUZTTHdIanYycllVRkZzR05DSHFZV1VRZ3o1ZWNRVFJxWG5HdlktVFdlTDdKYXV0eXFiVDlxeDljVUU0V2FmOWg0MXREOFE?oc=5",
-   "ts": 1797424008.0,
-   "id": "23b6dbd074e94061",
-   "region": "國外",
-   "category": "娛樂"
-  },
-  {
-   "title": "72歲阿嬤每月掏錢幫忙養愛孫 1次拒絕「女兒態度大變」下場太淒涼",
-   "source": "自由財經",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ick00U05KV3RVMF91Yzd3Y2pYaEVtWHkza1RxQVNMR1pnMWZEaDAtQzgwOWFwTE9sLWpNZklXUEs4MldUdFRvUGdkcVhmX2o3dGNnZGFiWkE4dHZnbjJR0gFkQVVfeXFMT0NXbjhIV1cxV1R1bVZIYkJJTnFvVXdhLVVlVDl4YS1STHpTMUwweHJPbEduWnl1MEZqM00xU3ViOVZRaF9laEJIMUlmOUpqdmlUSHVxcXJsYnB6VzQtUF9WY2V4bA?oc=5",
-   "ts": 1797423008.0,
-   "id": "adb46b1cdafc3334",
-   "region": "國內",
-   "category": "社會"
-  },
-  {
-   "title": "台積電傍晚發重訊！亞利桑那廠完成董事改選　董事名單不變",
-   "source": "ETtoday財經雲",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43Mm5kbk9hODhrTks5U09FeldLb3VnT0JmUENEWFdYZ3h3VVBDZmxWbzA3Zi10dkhVMWtKV2dwcjF2bVc1ajBHSVJTRGRldmdxYnfSAVBBVV95cUxNS3RENGFRcWx6Q1FQZE5GLWhEQkttLW5JMERiY19PSnVjelo2aVRCNlZrc1R1SGJDMlZLUFBpWmFvQklNeTl6WlFzbjNwbWduLQ?oc=5",
-   "ts": 1797422700.0,
-   "id": "a3af649e11d0c3f3",
-   "region": "國內",
-   "category": "財經"
-  },
-  {
-   "title": "中信金砸310億元收購安泰銀 每股20.6元、溢價2成現金拍板",
-   "source": "自由財經",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XYU5fTHFIelZDVHMwajdyakgyR0RUdmdOYzl1a3ZlMmpQS01TbUROdjVsNlB3V0dYNVYwanFOUk0tTFNLSTZwNDRDR1FQaFQ3aExWZGRMS1JCSUtqbFFN0gFkQVVfeXFMT1pLWnllU2xQZGRrSjdtcnpSUmtHT0NyWncweDRfZ2dWay1iRmpDUVpTeXFXVWstOFRSWGlOcDNLYVEyZHZwb2hhQjJFbVZZaFFqRDI4T0RVUW1LTURKYmp6U0tTRw?oc=5",
-   "ts": 1797422527.0,
-   "id": "97d7ef401bdab876",
-   "region": "國內",
-   "category": "財經"
-  },
-  {
-   "title": "她砸162萬重壓0050、0056「全套在高點」賠掉半桶金！網見對帳單傻了：這難",
-   "source": "民視財經網",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10U1kwV3NtcHAxYWJ3amM2LV9RbERtbG9qRURRcWFsUm5zU2tsUWl2YnJ6NHU0RnFfMExLZ0EyOWQ3TkcwZDIzVER5R0NjOEhGYmpvNmhEeFhCMlJWdHkxS3hFOHN3Zw?oc=5",
-   "ts": 1797421108.0,
-   "id": "28a133d0e537644a",
-   "region": "國內",
-   "category": "網路討論"
-  },
-  {
-   "title": "《沙丘 3》搶先場吸 2.5 萬影迷進場 辛蒂亞「沙蟲舞」嚇翻導演、摩莫亞自爆偷道具做紀念",
-   "source": "GNN 新聞網",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JS1VTRFNtUUliUmg2aHRVMUhSbmpoaGkxYXhScjlIVmJqSnNVZTQ1SVExdXNZWUN5YXFUajVHZjhNN2N5SWkyMV9HZ3ZRRVB0ZWx3VFRJQl8?oc=5",
-   "ts": 1797417133.0,
-   "id": "bd9f7efaaad082c0",
-   "region": "國外",
-   "category": "娛樂"
-  },
-  {
-   "title": "金城武唯一承認舊愛近況曝光58歲零老態 從歌手轉行到年賺1.5億",
-   "source": "香港01",
-   "link": "https://news.google.com/rss/articles/CBMisANBVV95cUxQV29qeHdhVldrZnZlVnEtNzdoWk9KUWJJMmRRcTZfT1RDczloOW1rc0FhUTRFZnFWcVowSzFLd3R2d1BKcVFlRWhSZmE4a3M0RWhqamZGUVFyWXNVUjNZaDh2aENnLXlSeDUzUVA4OXJlZXJkQ29PMVpYN3k4QU9vNnlkSkNtZnhVZk81OGQxZk5mQlRyay1XNkpMdkRaT2VOTzhEUzMyTnlqLXo1TW5oTG14aXRTVTVnMEtibm9QWjZjV0VudHpFMk1YQUt4SGgteEdQcnYteW5hd1ZkSC03dmxIYm9HV1ZFWW1scTl2M21kR2g0QkRINjBwcmM0TUNWSHFNSDh2TXJ4RWVtcFlGLWU3eXhqSXlsQnpyMVl1VGlTbDM2YVo3NC14ZHZiMU5UczBpa2ZoTWdVcHMwUG1fVzZNaThiSnhjLUVnNnRRS05HTWpXZGJIel9RLXJ0OEhkYnlmWWJ2MTQ4RFZQX3c4by02czFsNW5hVHlpR0czVHRITG9fTkwzZUVZTlh0c1dfMTdzU1RNaC0zMmxxMklvWlc4YzlucjBFRUR1alFkZEY?oc=5",
-   "ts": 1797416157.0,
-   "id": "7217c5b7db8c34f9",
-   "region": "國外",
-   "category": "娛樂"
-  },
-  {
-   "title": "國民黨北市正副議長人選底定 陳炳甫、葉林傳出線",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOYXFvUXRHbElmTXFlVnh2RDVCYlFyVjUwM0E5NEZzY1p1djhrRWNDb3BVNnRYdER4R0U3N1ROTVp4MjlOMHhYY3JMUWl0X0J2eG1DMjZ5eXZ4QnlSQ2lJYUxMbjFLX2FndW5BeFZoMVRURjMxeXkzc0ZVVjB1Y19wWWl4cHMxdmk3WUt4QVNSeWtoWGRwOFdnYnppSk9wX1phR3FLTmNfTll5Z0R0WXZ2TkpLN0RNc1ZtUncyMGxwUjVjUW45Q3lpNEpOcjF2TE1fdmt2ZElEblNiTTA0YWlGWlFCWVczOUI4Q2dkSHF4cHBxc0pJN1c2UUJOcGVMS29kQWc4X29peXd4ZGg5dDVtcmdMSmxweDRrMk1hLW9VOVJwM3VZTGJQaEhQVmswQTNCZXN5SnNLY0dKX09tcGd0TFpLZ1hGQUhJQnBMUDYzb01iVzRyUkcwMTNvbm4?oc=5",
-   "ts": 1797414781.0,
-   "id": "1633305abfae8d70",
-   "region": "國內",
-   "category": "政治"
-  },
-  {
-   "title": "華裔廚師遭毆死竟稱「也沒打多久」美饒舌歌手：我不信任何孩子生來邪惡",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMivwNBVV95cUxPb1dMUzB5Q0RNS1RTQmc3bUl6TXY0czZBOG1Fc2hPNnVzY1JQX2xUeW42eU8tSXM4b2pkVzNiSUx6dm91ek4zMzNyaG1uWDVNdnVJZ1NVUkc0by1ERUN2RWJ3T2FBU1M5WEZWZ09rdy1IcGVFMjNVNU0zRktxc0F4dnZvT2FrWkNuVGRZQmNjNWpweEhmVWg2Qkl6Y0ZkOUhlRHNlT0VYdHktNjg1RDhoU1FRN0FaSm1Bci1kcmFQb1pXa1NrM1lTUlRWWFlPNURjNmhkSWI4NDlvd1FaLWRQa0liVmdGemJTQnotSHZTTl9wX1RESWdNNEdZT1IxYnA3eU5pamJ4Sl9ZMl82SjRIdjdzVVp5cWFDbkJHV2ZCLXBIOVJqZ3NDVl9aOExmOF8xYjF4T21CQ3gzWnJRWVhTY2ExU19xaUF3UElQZlpFUUFmZUkyb0tRNzJJaXFOMVJmYVZZaFl3aDUxbUZRT2kyRnVfWHF6Zm4zZGpKd1dGUmY2UlQ4YVdrampXTUVqc3czWUszZEZoMGVhWHJ5RGpRV2VtYXJORUgyT1BJSlFCOUF4R2hxWFliM3dsSThrY1k?oc=5",
-   "ts": 1797413220.0,
-   "id": "e7719e5c9dcac0ee",
-   "region": "國外",
-   "category": "社會"
-  },
-  {
-   "title": "煞到言承旭！19歲劉恩君「母胎單身」 陳建寧出手逼脫單",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPN0FxeHU0RGlDTzFGNGh6YklYLXhrWEpZeXJpVEQ2TjB1NzZGZnc0b1RocFA2YUpLZXd5dDVxdkJjcjhpOVpuVXdaeHZtX1F1anE4WTBwSVlVLVdhM3Q3SGpDTEFYV2RZTklkTnVkbnVRYUhiZFNaM0xmMXJWZGVNYTdsNmFTbV9pUmpYQS00anAtbEZNYU1jZnNQam1XdkRXaU5YTk9FUlI1Z0RjSTlRbFIwLXlQdjhKWHIySGV4ZUFzY09VWkRQOXA0M3ZOS3BkUkNWay1DTEZ4clp3ekk5Z1UxSWpDbjQ4clpIVVgzWTVnNGlEQlp4dnBobERHdHpKaVhBZ2RvR3JzYkVNd0RMVm84NmJDVmwyT1dkTl9heTE4VmtPRkh3TmxFVUlPa05hSF9RR3phRmptSjZuemNJT3NkT2dCSEgya3Y5SlROcEVxRmR2bVE?oc=5",
-   "ts": 1797411753.0,
-   "id": "8478ac1900da7a08",
-   "region": "國內",
-   "category": "娛樂"
-  },
-  {
-   "title": "涉詐領助理費 北市議員汪志冰及特助謝秀鈴遭裁定羈押禁見",
-   "source": "UDN",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1GRl9fV2d4UlFiZjJhd25sV1NpTV8xZmgyMnRJVUQxdU9SRmVBOGlzd3QtLWZGNzBibktpVk4wckY1NjNIS2NCZHU3M3BOcmZW0gFWQVVfeXFMTVVwODJndnhhMDFUZ2N0UGtGZEZvYVdfVkItci1WOEFCVTVMLTMzcFdNMk1Majh4cjBBRjVTc3E1VGZuS0lCdjE3Y3c5cG5jd01zenBZbXc?oc=5",
-   "ts": 1797411062.0,
-   "id": "f1958ee369806603",
-   "region": "國內",
-   "category": "社會"
-  },
-  {
-   "title": "沈伯洋稱「遊戲時長對發展影響甚微」掀熱議！專家揭文獻證實：動機才是關鍵",
-   "source": "Newtalk新聞",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPeXc1ZFVYT3lSaktXRXRJZlViZVQ2SjVnNURqMWtzd3FhWWJsS2FTNGVzeVYxaDdPbHEzYS03Q3d5ODJ3dXd5NzBGRTVPOXpvekxpOVpkVUNyOWc?oc=5",
-   "ts": 1797410571.0,
-   "id": "55aa0e16698f1ec1",
-   "region": "國內",
-   "category": "網路討論"
-  },
-  {
-   "title": "家族性高膽固醇也能調整飲食？掌握植物性飲食 2 關鍵",
-   "source": "樂聯網",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE16bTVGUUpxclAxM0pHUFVoNUp1aFc3SzhlUVAxTWRrbjQ2ZmpVWUl6Q0hyTF9BS25nR01PZDVVUjRvMGpzSlQtb01pVQ?oc=5",
-   "ts": 1797409636.0,
-   "id": "add208da575a6292",
-   "region": "國內",
-   "category": "健康"
-  },
-  {
-   "title": "雲林斗六市長選舉驗票結果出爐 藍綠從27票差距拉近只剩個位數",
-   "source": "UDN",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84WktReEttdGRuTGdVdzBDd3hIdkNXNkVqaVNhTDI1cHhZOHNpSFMwSXBRRnZ1NXhRNFh6ZWJXZHlubzBVR2pqeDk5SGI5REtlY1Vv0gFYQVVfeXFMT0dWdXJSR0o2VG1nNWQwdEZxSkNVYUhUcC15eE1HZjFSMm15S0cwemdxRnV1X1RKckxOVGZCdG9XTW1pMTlZcHdfYU8tZnRiZlk1MzVKRVFzaA?oc=5",
-   "ts": 1797409524.0,
-   "id": "345040b2f34e4d8e",
-   "region": "國內",
-   "category": "政治"
-  },
-  {
-   "title": "陶晶瑩主持雙城論壇挨轟！沈玉琳力挺「主持是她的工作」：錢到位婚喪喜慶都接 | 蕭宥宸 | 新聞",
-   "source": "風傳媒",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xNUtRQkFqbE4zUzdGbmhsbzFnNVBfZExYYmItdnQybmxHaXIzaktlQzFtX0JWMXJkRG1ndTY0QjNpUEJwVTZjT05vQXdBdw?oc=5",
-   "ts": 1797409440.0,
-   "id": "2709cb92b9bdb23f",
-   "region": "國內",
-   "category": "網路討論"
-  },
-  {
-   "title": "0050股價見82元、0056剩41元…底底低何時買？施昇輝出手0056：再跌改買它！揭66歲退休配置「最壞劇本」",
-   "source": "今周刊",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbXVwajY5ZGdrWnM3RFBYV0h1MzVKZDNYYlUyU1hsUzczT25NdGFiWHdsTlQtWDlVaVpnUFlLM1ZhQjBaekVUd0NxbWNfdmlaMFVMcWF2MUtqdmhwZ0JjVkJOZ3NoX3NLdVpVS0FJNS12cDNkM09jMzI1a25mREVSdg?oc=5",
-   "ts": 1797408740.0,
-   "id": "0e0e36a7ccf23684",
-   "region": "國內",
-   "category": "財經"
-  },
-  {
-   "title": "摩斯漢堡紙巾難用爆！內行揭真正用途",
-   "source": "鏡週刊Mirror Media",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9teWRjdGQ5MkNPdjdQMGdteDNDcnhyT0s0Q3JyTnpESzN6UHpfRVFPYzVqa0RuUHBiRG4xdU0yN0hNZzhDZnR4OFR2blJGd3dXb1RPdkZPdnBuQm5F?oc=5",
-   "ts": 1797408180.0,
-   "id": "8e529bdf04ff0009",
-   "region": "國內",
-   "category": "網路討論"
-  },
-  {
-   "title": "國安基金護航台股！台積電炸718億成交額守2千元「載板龍頭」盤中剛跌停就飆5%…聯發科、世芯也上攻",
-   "source": "Yahoo股市",
-   "link": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxQM2huLVlBN1hlTkJKTTd3S2wwOS1OY2d5T3ZVWkp6Z1A0d2xrS0xTV3RXX3FMNHhaeDRYX21aUl9zV0RQU0pkaDU2LU9PQVBpWXRENDRjbkVmbTNPcTFlMzA4QUd2Tm1CX183dTJaT0E0RTBsckJwSExUZFhLakhCWkJRSUhySTlidER3X0E0QWdjSkc0SHdTTVBydVRXOEY0VVpFaWljc2hkb2hyY2ZMeEFidFdDTk1ZWXFGRS1GWmhfRUxkTTdHb1J5TlhpeUdUYy01V3lNZFZ2dHFadzZ1RGZMV19rZm12VU81dDl3eDBIZTA2c2JwNjBpY0lkVTY1X1RfRHZTa3NQc3JndmpIcnJiR0tFUnZLYTVMWHlQbFE4WjZDWGpTLUgwdlNKX2Z4MXVaSE1PM3pRUkl6MmhZWEVmSTUyMXhURmYwVE1tQUJUbE1JVG5ReTdDMU4xemdESzVXMG9BUTlTYWxYeXpkbk1yVGl5ejA4Y3NVc2hDM3N1SnJLcm9UWjhNcEx4V3BUT2dQWWJwRFRjOVVNZ25yZU9vclQ3X3lGdFhlX2dERHBDOFMwOTRtNmxiZklzZkpJMWx1alNTTmJYNDBVY3BqeXA4UlFjeFNfSmtnakhiNlMyYndhTGFFZFZmbmd2NlI5ODdz?oc=5",
-   "ts": 1797408106.0,
-   "id": "beef10abd296330a",
-   "region": "國內",
-   "category": "財經"
-  },
-  {
-   "title": "醜聞後首度高調亮相？黃仁勳傳現身CES",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOVm04TG05QnJVc25tRlZnbFBMeEdOcVlTTUR0UkxIRV9BVEhSYXVISVNaRWhzSkdBZEdJNXI3WExQSWl6XzVBbkNjOEhhOVRxVXVPOG1ZY3Eta01UVGVYWE84SkU0VU1BVlJFNWdTV0RoRHlJajgwaURzQThQTE5KNm1STVhFYW1RTktiQkt0ZU43Zk40TE0xTUltWktmZElQTkVMNXNSUUFvc2ZDV2NIa2dYeVlaS1dJVV9qRlZKRlhvSC1LWmpMOHJab0VLWnM5dWM5QjFKLXBNRkYxZVFTMGxUNXlQUUh3VXRBMFpUWUZucE1ybVNDV2FkT0NLejU0NXVaYVNrWmpXYXZF?oc=5",
-   "ts": 1797407470.0,
-   "id": "05e9b1521be523db",
-   "region": "國外",
-   "category": "科技"
-  },
-  {
-   "title": "偷襲我下面還裝無辜？莫蘭特遭約基奇「踢蛋」不忍了、場面對峙超火爆",
-   "source": "Yahoo運動",
-   "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNSnRNdkJ4NlBrdGZ2TjJSQUM1MFNMOHhzZDh3NTlUR3JwLURnbk1oTXg3SUNNb1NWLXdmaEpQQjhTNksza1pDQXlLUVJSNkZ6Nk1YTDZqN2x1Si0yeVdLdlN0VXppMzluanJ4RVA4STR2LWxydmM3eWFQV05tam8wODN6clhoT0hNcy1pWjJCdmZoeU5HamwtaTN4MkdvN0MydVBwaTY2dVRycXgwODhQS0x1YnMzMnUxUmtNX0RObThnaFNFcUN1MXpQS0p2UDdvUHp3SzhEcUprRjhZYjdubkgxbWpvWUNhWTVNVkc3ZkVuRjZ4OGoxdHZueC1iZHBOYlcyQXBfdGU2cEN4eDR4TTljUnNwMllrdHJCUUp4UVNjNG5mcWVrVGJDbktpU2hUTW9oVHhQeURKN3BZUmhXWElaOTlIejRaUi04SGxjeG05bmpJYkFsN1JIVkFPQ3RnMFpzR1hkYXhGdGp2Z3g5UzRDUmFwYkVXVlItbzN0cHhMdnNSX0M1S0lyRWVZXy1sUnVLUURQbnNKZldYR08xa2VLalBuMkFRd0VaeU9xanBNUQ?oc=5",
-   "ts": 1797407392.0,
-   "id": "26fd5ff409ea8304",
-   "region": "國外",
-   "category": "體育"
-  },
-  {
-   "title": "逆轉！抖音女大生炫耀「台灣護照＋中國身分證」！ 國安局證實是中國人：動機可議也可疑",
-   "source": "鏡週刊Mirror Media",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CbDlrUTA0cmpUa0pNS2Y1Tm1HZEVpSndzZ1VZMHhtY3g3V1JvQWZLXzNIV05yNkJETHVkT0ladWVxMkM5WDlRd0Q0a0RXeTBjTEtqUll4VmRrUkE?oc=5",
-   "ts": 1797407340.0,
-   "id": "6546e8913cb85bab",
-   "region": "國內",
-   "category": "網路討論"
-  },
-  {
-   "title": "游泳》國光獎金破3億！王冠閎660萬榮登獎金王 卻只想著明天口試",
-   "source": "自由體育",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0ya08yTkQ5dURhZEdlWVktbjAzRVhTdkQtN2lhUGFhaGlJaHEtcnhONW9iSlpSVlV4el9PdlBLNDZTZmtVWHlBSGtuOGZvb1BTSFU5dGJQdktmWURVc3NUaNIBZkFVX3lxTE45YnhIVU5HWkhEZTJ0WmZmb3pjRTYyOWtCUEhkb3VsbklPRVFtakJMNTlvSmxoYnRpNThGb2lwUXIyTjJpd0wzS1RsMENlSGE0MDFmd3o1QVlIOHo4N3dCWW5OUW1Ddw?oc=5",
-   "ts": 1797407280.0,
-   "id": "5a215d6f49becad8",
-   "region": "國內",
-   "category": "體育"
-  },
-  {
-   "title": "台股暴力V轉狂飆764點！ 網見三大法人買賣驚：有埋伏",
-   "source": "東森電視",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UaXY4bHhvcG0ySGJiZk1CSFhVM1FIZkhDLWxRS3lJUHlDWW1vWTB0U29RdHMxUEFyVmMyMV83N2ZCUWR2UlpMNW5xYzhxaEZCX0xscUlodldIQQ?oc=5",
-   "ts": 1797407220.0,
-   "id": "136debf590bbf4d7",
-   "region": "國內",
-   "category": "財經"
-  },
-  {
-   "title": "預售屋解約潮讓建商違約收入暴增！興富發前三季賺8.79億 網嘆禁轉規則建商得利",
-   "source": "udn房地產",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uZlBuUlNFWkpuMWRDRzBidGE5RW5tOXp4VTVyN1VvM0Mtb3I3VDdtOUZ1WU9KNFo3cURVdjdnVS1fYldxdWw0dkw0M05sUWh4OWlGRS1RUFZoRTZDVWNmUFBBVERoVVpQMHFWb2JXT056Q05lbnJYQmt3dU5HUFHSAWJBVV95cUxOTnFzbEJ6SXlJSnp1UTJmODVYNDNxSHdGejM4a0VDZ1VHZVlaUjFKNmRkOU0tdkhuVktzRVBpYnBSdzFGdVJ6ZlQ1RTEyUkpOaUIxRWlEWjBHaFgwMGxDd3NHUQ?oc=5",
-   "ts": 1797406437.0,
-   "id": "5161f5becb0de42b",
-   "region": "國內",
-   "category": "網路討論"
-  },
-  {
-   "title": "預售屋解約潮讓建商違約收入暴增！興富發前三季賺8.79億 網嘆禁轉規則建商得利",
-   "source": "udn房地產",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uVDNqZ0pjTkZjNjF6X2Y1dUJFbjRXUl9uaGtlV3dYTlp2SE1yVm9aOXk5NldyNGwtQXlxS2pWU1NFODBxUjZLeWpIWlpwLTBxcS12LTRBSmpWTVc50gFiQVVfeXFMTk5xc2xCekl5SUp6dVEyZjg1WDQzcUh3RnozOGtFQ2dVR2VZWlIxSjZkZDlNLXZIblZLc0VQaWJwUncxRnVSemZUNUUxMlJKTmlCMUVpRFowR2hYMDBsQ3dzR1E?oc=5",
-   "ts": 1797406437.0,
-   "id": "2ac10f9004bfb703",
-   "region": "國內",
-   "category": "財經"
-  },
-  {
-   "title": "國民黨參加金門縣立委補選 鄭麗文宣布徵召楊鎮浯",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQWFBqN0x4LTM5RlVJUEh2d0lBVUt5UmZ4X2hBeWVMMzE5SHRFUTlPN25xM2VVeU9EYkgtNEF3THNpU2dBV1kxRUpjN2lRMGN6ZXJnc2RybUF4aTMyQUpGWENFaTFIT0x3LWFHS1laYU5FMjZ4MEp5UlNoR3VmVVMtZ3pHYUNNTXo1aVlnRWVKUDFFOWlNNkl4SW94ellNV3ZmZnc4X2d4OFg0MVd0ZFNuN2QxbDFZbHlLekVjRk9DMzRKdkhpbGJ0VnN6MkUwME1zSlBKVlgzT0FuVmNqN1NXdDJjOTBGLUM2SUtzWWZpclB3UmpSTHMxMlJRWHNhY1lYMFJ5WmxjWmYxdjRUNkRKQ2pfNG1NSWoxOC1UX29jZ2ktcC1Jcmc1VHhzYWlaOEFaX3NiaTN4Q1kxbE1SZVd0S0hfYWw0ZFk3UWpnN3p5RjhLaU9fSlM5SF9QaVE?oc=5",
-   "ts": 1797406171.0,
-   "id": "4390a92df384cee8",
-   "region": "國內",
-   "category": "政治"
-  },
-  {
-   "title": "手扶梯穿長裙女星下場慘！網友熱議：先做「這件事」才安全，這幾種鞋款也要小心",
-   "source": "女人我最大",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9GNWtEVjlBdFgtampSTGNzRzA1Yjk2LTl6NDhPNVBoM2lWZ1p5WlctTUFXeUNQY0t5U3FSeDgxbXFjUk9qRUMzUktTbGxhNUFw?oc=5",
-   "ts": 1797405660.0,
-   "id": "5872db4f3d0c6c47",
-   "region": "國內",
-   "category": "網路討論"
-  },
-  {
-   "title": "央行明升息終結連10凍？三三會林伯豐喊「不宜」：現在AI獨強、傳產辛苦",
-   "source": "Yahoo股市",
-   "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPUy1HWEw2NVpWcWcwUU9xUTFEUFpCOGdId21xaUlMdTB0c0p4SHpCNjMtOEtoXzNISkNJUE1zb21USDI5LS0yLW9ta3I0SGZQa21odkJJMUZQQ2RRMFpIZGxOZV96V1cyQzNaQldoU3dyNE80TUphSmRldW5jQUNwN1c4anB4a0tacTFLbnd6T3dLQW1ERk4wNkxrbWtMNEI0dWdIakdPc2tvWndhY2plV0NYTE9kNnVOVGNEYUpzak4td1JkMUNfbkxlY1VwNzQxQUxTcXk4VkRRTC1NMnpaR1BOX3ZfM2xfVkhnLXhPNUhDYTZaOThwZHJEY2thYXdwbWk2UjZWSTdSelg3Nm5IQzJVcXZjbGdFZGRiODVYZURVSXZSZGZRa2lfY2o2OVlvYmxiLUU0dkdiVm9KOU00NWtIeW1UaHJLZExLWXB4NGNoMzlFeGNHVm90OUo4NTQxUzEzWjA5ZkprTW1FcXZZWWRkRE02bWVQY25UUUxNamdqR05KQlV0TXg1b2FwYnhxa1BhM0h5UDJOcFVMbUpXeWpucmZ2aWlOVllUTUZyWTZLajhGMlU2WGFBOE04VjBiNnM2OWxJVm5KY1djLUFHNVM0d3c?oc=5",
-   "ts": 1797405548.0,
-   "id": "d0ee29fd2e99075f",
-   "region": "國內",
-   "category": "財經"
-  },
-  {
-   "title": "10億流量短劇女神離世！今舉辦告別式「死因成謎」 死前3天最後發文曝光",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxQQjhWOERtYnVPWmZpUF91U2ZJMG00ZFd1emtnc1g0SmZweUNjajV2aE4yYmdkX3FfUXVkSjJoMmlidGJxcjI3akFnQ2t0eEV1dVV4QkJvV24tNzZQQVdUX0ZKcUF5cnd0c3NrVmxUWS1nZUxleDRmYlR2STljZ3RnMWxTNGZTMXJSZzJadUQ0LXFyR1NDeC05NnZGRWdXQ083TlRKaHZHNmdHVDNfWTZPUGljem5zNzR4enZ0alFDbmNIRlY4NnZKTnRJTE0zVkY0bW5OdURiM1h6MTVBT2VxbFRIRG5McnBYak44WTR0VVliSVYwdW94UU5fRDZJUVUzT0ZDTnpFRzhRZXJKUlE5by1rZE5pT3hFMmxQVDdKXzI5QTNSMURJX1pZQjhoWEtJNUNGaDg0WGFVOWlCSFBuU2VGZ3ZPVlpEVnBrTHB1OWg2b2tRS2ZGaFBEalQ4UXNBX3N6WjBtVG1VZ2tUZllMX0R1SEpfSTQwazVLdTJRanNZWFZGVTBfdGtwdnNKSzcxS1RyN19VMGZpcWxPRzJPWWNxVFFpVzVzWjkw?oc=5",
-   "ts": 1797404726.0,
-   "id": "89a881e1164e7237",
-   "region": "國外",
-   "category": "娛樂"
-  },
-  {
-   "title": "郭哲榮要ChatGPT猜字驚見「台股五萬點」！嚇喊AI才剛開始：誰說會泡沫化",
-   "source": "Yahoo股市",
-   "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxQOXplZi0tanFxbkpOejd0aUJNSDZVUGRicmFsai1UZWdrb3JmZnlwZDllaXEyQ2pQbm1YOFFrQlNqenE2M3piMXhvd2xqb0V1M00yTU4xbjhrRk5GMm10SDI5UzdPOHItSjR4WFFSdUZKc1VOWG5yY29WQnI3UVFodkZnTlBMUll6QXE2XzUzQzRPNElTWTR2V1NESmZSdmV2UFRWNlFDR2FNZE9PbThKME8tUTIxNDU0Z0dld19LLTlaS0ZDQ0k2ZnVQbkRiOWwzQ09ucUFtcnJHRjRGa1gwZE5hUGJ2YlNGclhTR2E4dkZLNmV1UThyamRfblVlajZnSjVlSUZUTE8yZ1Y0NW1DUkZoSzhDNmttMnF2T0Z0S3BXMFNHZnhseEpDS3NjakV4YlJzRXduMXVIWHRIQzg1eGlTZHYtVi1fV1BXeVhUdXJLSTNjcWpMNVZnN0NZcGJkSHVTR1hZT1NYZlctdmxvNkpMejcyb3l2SEtkOTROOHlhOGVSaWhuOEdPcUllTTE1QWo1UlYxaw?oc=5",
-   "ts": 1797404460.0,
-   "id": "e83030a695d30fab",
-   "region": "國內",
-   "category": "財經"
-  },
-  {
-   "title": "美國AI晶片股夜盤回神！Anthropic新模型傳言助陣 輝達翻紅、超微漲逾2%",
-   "source": "鉅亨網",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9seEZuTEdwQTdFa0s3dEFsQy1Vb1RfZTVmMnlkZl9GQ1RRTGVIY1RSaHBHVDNfSFRBNkhaVWM1eTJsdDU0WHB6bjA0bTlod2s?oc=5",
-   "ts": 1797404405.0,
-   "id": "088f180499558893",
-   "region": "國外",
-   "category": "財經"
-  },
-  {
-   "title": "初次約會吃掉1.2萬！男方結帳突喊AA「1人付6千」 她當場愣了：算扣分嗎",
-   "source": "緯來新聞網",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQTdabGVsUG54MEQ5M1A4dHFoUjVjNWI1ZnlucGY4aUNtWGNYa3pMY0ZfdFBmcHQ0MElJVDBDR0lwQWVBRzVjWVQzTnVBQnZuQTAxNmJ5ZWFLMDJUS0xTa2dKdmlHa28yTlNGOVdYeGk5bTF3NGc0c0NYOW9iYzdUY0RpbDE5UQ?oc=5",
-   "ts": 1797403920.0,
-   "id": "3e68f82b2d1a5a2d",
-   "region": "國內",
-   "category": "網路討論"
-  },
-  {
-   "title": "吳克群赴中喊「罰再多都願意」！台南手搖飲店宣布抵制：不再播他的歌",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMipwNBVV95cUxQZkdWb1RKVzhaM1lMWjNnT0l6UmM0UU9wZEJSS0RDVXh0aWJydHhmQW9Rb0FYUmxXN0YzVUZmN29TNlZKa3hUTkdRdER2TUtZQ2U1Y1NhYTJndG9wVUtsYV90bWJpSzVhYURzakhNbkMzejVxc3hsUnhtVkNGMF8wSngwMUc4VlZSQWk4RmdEM0Q2UFpURGFfYmtNUEVWa0R4UlZfRUExaUNIekpNa05EUHBkVmVlWjJqNHNvd0c0bXdsYVNvQmU5eHVaTWQzVzUwZU9uRUtlWUZtNkNBOHNDN1JKOEFNYW83ZkI3ZWtWTXJiY2ZvektUaVIwYWNBa080M19URGpkcjd0UkFVWkV3eEdwUmhmeHhmaUNHOUFyclVHQ2p5c0J0S2dMQkQ3eUFmbWZOcERSYWUyNEJDSm1OM3RRNWFod1lZa05LQXVDMGl5QXRiLWRjTnhGd1VEYXY5dnJuZFAwSnhtSlYtdWp1bjJ4cGRzd2NfVmdXM1BRS3N3RURXV2k0SElnVVhaX05CVjhScklZeHRmN3ZGVHM2aGhmbTMyZVE?oc=5",
-   "ts": 1797402456.0,
-   "id": "5f5e25fbd0310a1d",
-   "region": "國內",
-   "category": "網路討論"
-  },
-  {
-   "title": "G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點",
-   "source": "BBC",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2VXpjUmcwSW9hbnk4S1JFZGZhaHpHRExIODloYVlERlFuemdGNkZKRzVpSzNLSWdScEtWTmtuT0pmd1ltX3lwYUQyVWx1RHRvTnkwaDJDS3RkN0dsVnRRVVk4N1VxWVXSAWxBVV95cUxQdXduMHZSbGtpQVlMaDNPcTU5ekhGUzBjdERENjhCU01sUkVJNWdRUEVONTBDcFZYN3o3bVhMTjY1c05JNHFtUk5GdW5vSkpnQWlZX0c5clJEMFF1bDlUMjZUaGVkZXRSMGYza3U?oc=5",
-   "ts": 1797402205.0,
-   "id": "93d4f9b91d07be13",
-   "region": "國外",
-   "category": "國際關係"
-  },
-  {
-   "title": "沒有獨厚移工！　勞動部強硬表態了",
-   "source": "三立新聞",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBJdm9VSEpJalptVlpPcWVFOTBHYl9pZDhpcjk2R2xQck5BSHQtMDlFOHhncmhKMGdPWHF1WHJYNEZITTNvNnhqMNIBTEFVX3lxTFAwQmlJZy1DODJJeDV4djhQeUx1ZGdXUWQwaDdHcVNoSmpuXzB2ZWRVNXhwdW10NzN4dk1GQ25RUTgwSWhweDljQ3piUFk?oc=5",
-   "ts": 1797401760.0,
-   "id": "cba6d09925116397",
-   "region": "國內",
-   "category": "社會"
-  },
-  {
-   "title": "2000元名牌風衣 好市多「搭配」10元棉褲？ 網友熱議",
-   "source": "世界新聞網",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSWHB6Z05XVzFCakRkU0lOX2NvZHFlV2xMTzN3NlRKeDFlcnNzREdRSmFJM3oybGFYdWp2M0VBS1YxQUpFUHFRWjhGYThhYzBacW9NN0lyNVRlOVR2WkUtc1lqVnNKaXfSAWdBVV95cUxQUlhwemdOV1cxQmpEZFNJTl9jb2RxZVdsTE8zdzZUSngxZXJzc0RHUUphSTN6MmxhWHVqdjNFQUtWMUFKRVBxUVo4RmE4YWMwWnFvTTdJcjVUZTlUdlpFLXNZalZzSml3?oc=5",
-   "ts": 1797401700.0,
-   "id": "c14d6496e5baecd5",
-   "region": "國內",
-   "category": "網路討論"
-  },
-  {
-   "title": "2000元名牌風衣 好市多「搭配」10元棉褲？ 網友熱議",
-   "source": "世界新聞網",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50RWtyMGdoYnFJcW1ZdjBIckRIVno1UE1vV3ZLT194b0dGM0s1YXh3cFVJWmtxM2tKZllvN05SbGs5WHptWk84d1RpdFpZLUdLRFNkSDdnc0ROdkZnVXhOc0d30gFnQVVfeXFMUFJYcHpnTldXMUJqRGRTSU5fY29kcWVXbExPM3c2VEp4MWVyc3NER1FKYUkzejJsYVh1anYzRUFLVjFBSkVQcVFaOEZhOGFjMFpxb003SXI1VGU5VHZaRS1zWWpWc0ppdw?oc=5",
-   "ts": 1797401700.0,
-   "id": "d8ad4d3175242a86",
-   "region": "國內",
-   "category": "網路討論"
-  },
-  {
-   "title": "獨／五月天瑪莎愛妻宣布離開台灣！接棒石頭移民英國 內幕曝光",
-   "source": "噓！星聞",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkWlN1V29Sb3RfZWY5b1RxWFlSa0lUNGJlNmRwNzFmbXVMa1lUWHhkTVlFNlZRcEhzaG9FSmo5b1d1b0RjUFZncjFfNFlTaVBMZUZBRTMtaUhpQdIBX0FVX3lxTE9mMVpPc3hFZFpDUzNQYzlPOFVmT0k4LUlUWDVtNk41Wm5BTS1sX3dYXzZWZlpMcDBHdVhBUGtxWFdocU9YZkh5TzNOMjFROVotMS1FckJjSnBuYmdlazdB?oc=5",
-   "ts": 1797401619.0,
-   "id": "d5cf9e114e0b4e59",
-   "region": "國內",
-   "category": "娛樂"
-  },
-  {
-   "title": "境外業者年給500美元「誘架屋頂定位站」 NCC：屬非法射頻器材",
-   "source": "自由時報",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OdWpnMXc4MHpHS0NDQkMxV0tNOERreFVsZUQ1ZFV3aG9WOUlOZmMwMTd3Q2VVYjFPc2ZXcUFISE8xaTJaMUdtc2ZQWW9RUHlJbDRjM2RPcm5HU1c3S1RSbnNZam5ITXN6eEHSAW9BVV95cUxQSXlydncxa1JMeEdFVW9rTkZNajJsM0MxVWpQSFBfa0V3WnlpM1Z5N283bDNkdk9UYnVpb2VmcGlOYno0MkVuanVWNkdZQTdVQlBGcURLZnViYUE5ZVRJQ3ExZkpEQ1NucVNhV2lmMnM?oc=5",
-   "ts": 1797401570.0,
-   "id": "cab4f506142a8854",
-   "region": "國內",
-   "category": "科技"
-  },
-  {
-   "title": "MLB／原和洋基談好了！18歲火球男轉投道奇 下步瞄準日本新秀織田翔希",
-   "source": "Yahoo運動",
-   "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxNU054SzFjdDctbHBfbzVDN29iTnR6emJGMDExMVdHdlhpYm5iYjhfZks3WnFFWndGMUV1cUQzNm1CUFlsNGhVZ19uVEZzaklQcW5iRHJxQmRMaWE0UUxNWlZWX2hqTHJCMGNiSDlRWlE1Y0VDOG8tMUFHZ0F1dk5uTVY1aWVmUjlZaERhX3RaU1lXLVNrWlJ4eWs5QkNPYk1RUXExdmthOEkxdldBNm43XzMzUkQzNlBJTXRxUV9CR3lWZFVGaFI5Z1E5QnJ3a2hHSEZrVDBZcnJIVTZ4UzgySFpEMmtMc3Vld1VRR2ZhYmwzVFd2YzB6dTk1eEJpRnJScm92TEUtb0haRFhpNFBpNUY0czY5WUVXVnVvdkJCZGpLb2ptR21NMnJxeWxRZ3VSeXRIUmFEQ0p4QjM1bXUwUzJtMUZpMlFUVjNFRmtrbDBQdFVmN19QeFB2UTE2WWVNd0RrdnNzUllJRGlack1yRC1WZEYzV3dyMzNUTGhsb05sYUtYdUJvQkp3YVlZaENXY2YyMUxBbHAzTS1zbDhvSTNmeXVjcDlhbXVn?oc=5",
-   "ts": 1797401277.0,
-   "id": "d9cc9f8003136138",
-   "region": "國外",
-   "category": "體育"
-  },
-  {
-   "title": "梁傑財遭3未成年痛毆慘死！地鐵監視器首度曝光 17歲主嫌先揮拳挑釁",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxQVUtxMUxCc3pPbGIxRWVOUDY2VWxRSko3YVY4OExiR0todGxGSlpKcGZ1MzVTcVFXQjN6YWQzV2lhcXlVVzlrR2JvWjY1aHVzbmdIaUwybUJ4aFJyRmZKVlRQRXZRXzQ3YnNVMTBBanBqSUNSb25qMjhYbF9PU2Y2TmtIaFN5S1lFZXo5OHlod1VuZm5ONzBRNlJMMzFNVGs0RVgwenc4aXJoMmhlRm5hbVBFbmZMLU1zQTIyUWp1RF84Qmd3RTgwM0x6Tm02U1plbFZzQUZyMHhpd2dsUlVUczlmLWU3QUdOQ2NaM1d0NmI1c1JvengyZWJzWGwtd2hxdnZieVNFZlltMDhxTHZlSHhhcVQ3dlBGYVZLdVlJbnV5dzhLM2p5VnJXY3Z2Mm00ZEZqSG43MFFGRzJyV1hIU1drWm9UcTlndS1nc1RTYUl1UDdvMk5uSnpXUVJuRGNWeWlBVFNVZV9rWWk3NXR4MkZnOFhCNTVrM3U2UW1pNDZtZ2tkU25YV2x0dTVHcldmUEN4aVNsNFZvSDZhbUNhcUZXbEdrbFdOREE?oc=5",
-   "ts": 1797401171.0,
-   "id": "4929499cdfe3c5a1",
-   "region": "國外",
-   "category": "社會"
-  },
-  {
-   "title": "加拿大研究追蹤15萬人 中風首年失智風險翻倍且威脅長達5年",
-   "source": "商傳媒 - SUN MEDIA",
-   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQSHJHeGM2ZnNnODhpSTZpcWJDcnh6U193c2hHNDFmeVpaZnZQcHFVV3lsQy1sSjNka2xHX3JYN0JDeGlTcW1WZ1dnb3N5ZWktemF4Y010cWhpemtobWozUEhOWnUyTGtNbjl5NkVUWXVsZTJ6aFVZTF9HdEZJbmxJOVVtT3VJazZxeFZHRGZNX3BqOFd3cjM1a2VZQThKNktYSWJweURod0VjVWFPQktfS0dHYVFBOFhQOHkwVkdDZUxfS0YzOVZoMXNNQTJsUFJEcWt0UWZCb1BuTnRjeGNpWWdnODRCSjlZNnVkbFlTV2VEWlBPTS1KU3h6dnA2RFZYb21tYTRRemtuZWFuRkJtUlZNQ3ZhWk0yUHJIaHpzbkV3b1psMmF0UWRMdWFRbXE3VTJMZF9Lb0Jhem1manc?oc=5",
-   "ts": 1797400917.0,
-   "id": "5bb0db215b339e41",
-   "region": "國外",
-   "category": "健康"
-  },
-  {
-   "title": "開親子樂園遇淡季「賣便當求生」！白家綺鬆口員工年終 真實現況曝",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxNNk5PNXduQzJmM3J5ODZkWnNtVEdoZlo3NFJ4RTVyRXJnZ0x3YnZlSFliRGNsX2NNMnN6dEc5T1h5NXM4MGJoYWtyRUhPbkFPQzdkOXIzMThacjItei13cVVNbk9GeXlmV2E4MEZiLU0zQnRNQ3R6UmdoZDZOZXVRTUE4ZE1ydTU2NjIyT3g4bHIwOTBJZkVLWWthNUVPb3ZGbU10RlBVT0lyTEJQQm0tVVZyQlFCcnhWenEwQzlsS0E3RW1xczVOT3hVQ2RUY0UwTU5jU3NCeXpEalhYcmx1MlMxRmlfbWFvOXBwN1QtWkFodmZWelAzX21PRTlqc1Z2WDhrakV2MGsxQjVVSzVsdGRjMk44SE80N0xZd3l0WGczSU1SUkJaVG43dHpmajB0aHhmQ0xXc2U3bks3WURoVTNxaTBpMlNBLUtRY2NFUXQtc2JqSHpSVmhOT08yYUU0U2tHNzVONlV0eFFTUlpyWkhXdGFoNTBXT1NHSEJLckthYnBlTEc1RFRUbHFLM2NNTW9JcVlhRFdCWTQ?oc=5",
-   "ts": 1797400860.0,
-   "id": "3ac11cc8ee968e10",
-   "region": "國內",
-   "category": "娛樂"
   },
   {
    "title": "賴總統批台中捷運藍線1公分都沒有 盧秀燕稱中央審查7年才核定",
@@ -1667,15 +1801,6 @@
    }
   },
   {
-   "title": "英偉達醜聞和AI競賽破壞川普推動對華緩和的努力- 紐約時報中文網",
-   "source": "纽约时报中文网",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVExaN3hSWFBObkpKRFhZdkZQODJMYU1COURmYWZFWVJHNnZwM0Ezc3psbkE4MXMxS25Jd1dzbmpQb2swQ3hVMzc4MmViNjhBNndLUmRoUzlYX3JLenNDQWVZRkZnTzlXMUFteUp3d0NnZEtwSVY5SDdvSmhRWGEyb1Z6V2lsR3BUd0RUc2E0N3ZpaVFSdnc?oc=5",
-   "ts": 1797400144.0,
-   "id": "914852fde2961a26",
-   "region": "國外",
-   "category": "國際關係"
-  },
-  {
    "title": "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國",
    "source": "鉅亨網",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CSVIyMmF6Z2NaVWdVem9GMXZFVFpNSVJaQ2RwVHkwUGpuUjlINGN0Z1E5RGp1U3kzQnBLdXhIcmF4TGV0RW1hUUlQVV9sYlE?oc=5",
@@ -1690,276 +1815,6 @@
     "neutral": 30
    },
    "top_date": "2026-12-17"
-  },
-  {
-   "title": "張惠妹愛徒斜槓當「蜘蛛人」！ 掛高樓外牆 葛西瓦坦言：非常害怕",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNZ0hlc1pqakJ6SmozYzd2aFZYbWwzNHh3M1VSQXZFMkV5cG5ucjZiTVpEdGlkNktHU0V4ZjJXWWlqQU5ZVFU1eC1xVmV5MnFNc1BJaGdNNUtoam9BTEF4LW9YZnRySVlQdnNlY09USXJwRVBDS3g1cUxLbWczNHRIY2R1ZXFfcUJFRWxuQVhNRmJ4VkFuNmhvSU9NZlllOGlIVFJPN0VNbnc4Y05vOGpaQWRjb2hJWTJhYncxQWpxSnJtcmJkVlpUbnZtR2tCR1RYOUpxODFpS2p4Rjlnc2d6d2JEMnhYZ2xXRzZEWFpuSmo5WThQWmNJUlJPTThjMFhtdzRBYk9udFhOLVdUS29UOFZJZkJsaWxvbTFOZHBndGdmM0g5WHNyTG81SkhHdWgyWjcyQmVvWWN2RUdEcElXNHhhWUhtOGpSWm0xQ2NpX21BN21zc0tQV3N3dThsTkNlYzJqYjZKYVNHRm9NU3c2Z2NOTjFObG44SE14WHFRYmMwWE5L?oc=5",
-   "ts": 1797400125.0,
-   "id": "193744e34ff78f13",
-   "region": "國內",
-   "category": "娛樂"
-  },
-  {
-   "title": "陶晶瑩主持雙城論壇挨轟！ 沈玉琳挺同行：錢到位我們就去了",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNWnZxSFRyZUl3Y09CUzdDOXBrSFBhSWFJX0U3NG40dUV6cDJUT0RNcm8zdGJWY3d4RFNMbWRGU2dwSTRHRmNoU05jd1hva2FTZ0NHWE12WU1wM2VBdmNSTkFTS0ZaOFNEbzI5eFczRDlmOVRrU21oSU5SUXcydlpxVlk4bjBySG41Mi1lMmJMMkczLXRDYjEzVEE4QTJWZmdjblpEcjJrWk1fUmNFS0I2T2tNNzRnekFkTmlVUWxEV1pNVDFzcVZBajZJTkpvY0FPR3U0bVQ4dV9qWUpNcHBzZGZoZlpZMWtVZlJLRnpNMEJEZzJrVzZaZTFKcWJ0X1UxTGQ1dFZvclg3RGo2dl90dl9pVmlKbnY2REhmcFlRVUpyUWFIczI4WUtnQ253d1NScDN4dC01MGJpOVdaeU11R040YmYwN3B1WFV5bFllMmlGczd3UHBvMzBjaDJHVFpVYy1fRTd0bnlQX1FxczI3ZkRXX0VtMHdaLVhMWVptWXJ4QQ?oc=5",
-   "ts": 1797400031.0,
-   "id": "db1f4dcfcaeaa6e5",
-   "region": "國內",
-   "category": "網路討論"
-  },
-  {
-   "title": "【61歲生日露營】讓相差16歲變幸福｜開箱DARCHE蝙蝠帳車頂帳｜艷陽夕陽日出一次滿足｜罷工的生日蠟燭#洗水山露營區",
-   "source": "Mobile01",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5panBQbHNxMXdNMXVLTU1ET3VmdnFQUHFOYXlzUkR2ckdHMlU1QkRXcEdoVko2UllNWEZxb280UkJnelhyVE5LMW5HWHhwWkJLN3Z6bzZMYU5pdWc5akVsTkNzXzVlSUU?oc=5",
-   "ts": 1797398970.0,
-   "id": "9d39d9fcef650fe6",
-   "region": "國內",
-   "category": "其他"
-  },
-  {
-   "title": "備戰2028攤開來談！鄭麗文今中常會後奔台中會盧秀燕",
-   "source": "UDN",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TRjlLZzBDTEM1aEpCZVJJNjRKZ3JyVWpIVDFabXQ4NVhZU0hhV1BnMm9xem1RMnJVZzZ4YVdkRHRoZkpIUVZsOXpzQTdLNzFsdFBB0gFYQVVfeXFMUDI4QTVQWjlLRjNNNFNITjk0dE1zZ01RN2FYeGp4OUI3RWk5QlVXNVRUelRidzY3UHJfT0RHb1lpbnNYLVlMeXV4RUVzajhza1JXV2lFYWNPRA?oc=5",
-   "ts": 1797398888.0,
-   "id": "d2cdb9a402f1f1af",
-   "region": "國內",
-   "category": "政治"
-  },
-  {
-   "title": "多數人攝取不足！營養師揭「膽鹼」顧腦護肝吃法 盲補恐飄魚腥味",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxPeU5wWmVZUnlza3pDMzRfazhBeklXclo4cVBNR1duemhOZEdqdHM1UURHbDYzWGdkZXk4TjZKbUNGd0hVX0dFalJJWTM5LTdyOC1xZHlwc0RfUlZFZjc2ai0tcWM2MkdaSk9rY0Q0bUJtc1VfZzlaOUVLeUtXbTh2M1lNa0RMNVF6TkFuc29lcldxV0E5WVl1V1R6VC1fWEJXMXl6SnRYTlN1dWRvTWV5bm1pMmxCM3ppbElWUzFMRkFCdWFPd0p6ZHV4OENrbWlaemtHSG5rNmg1RnFsUWYwQWtselRZSHZTMnZrWjNhTFdMOC1JcUp4cWpEWWdXaW95SklfcHpBUjNWX0NvMW1zRVgyaXlyNVZ4cVFxOWduZ2FjdjI0U0NJdFo4TWRPS0tXaUx2NG40dnJjUUFSLXVSaWNhenk3aDBBcFpRRTR1YTBUc2FSR3Z5b0xHckZiTDhHLUYzWGRZa3ZxcWdPZ0k2OEFnSDVudGMzR2FwMXZEUFlfd29x?oc=5",
-   "ts": 1797398865.0,
-   "id": "78450f2e88221cbf",
-   "region": "國內",
-   "category": "健康"
-  },
-  {
-   "title": "文班亞馬一戰刷新5項NBA紀錄！末節19分打臉T-Mac 生涯首勝騎士 | NBA | 運動",
-   "source": "NOWnews今日新聞",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1DVWFldlpwMkcxNk1YVFljdkRrMjBCTGpndFByWmluOGxtUk00UnlxaFFKS21LaU5vdVVxaGx6V3E4cHA4bGxpZVNHVjQ?oc=5",
-   "ts": 1797398256.0,
-   "id": "fdc7a4ad20b1751a",
-   "region": "國外",
-   "category": "體育"
-  },
-  {
-   "title": "英13歲少女遭「50男輪流性侵」！噁男無人被起訴　她反遭脫衣搜身　",
-   "source": "ETtoday新聞雲",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmX200ckZUS29qa1gxLTcwbVZxWDlYMUlhYmVkeFVfR1lPcTJFeEwtMFQyYVkzYVc4cmptZ2FCVnQya2VWVjZPZ2NGQVdpcm0yYU8wR0xnWnlOblowU1HSAUtBVV95cUxQZFlWQk9kSGZBM0NjdVZDVDRIU1VaVFlqaERSWUNUMFdXQTJQdmxEblVyb29iWm5aTjkzT29qMi01bUJhRXNINmhhRTg?oc=5",
-   "ts": 1797398160.0,
-   "id": "99690d6e58662e3b",
-   "region": "國外",
-   "category": "社會"
-  },
-  {
-   "title": "走私？警追回加州失竊卡車竟藏大秘寶 內有價值66億輝達晶片",
-   "source": "自由時報",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83aHJiZTFTa3VXekRUWlhEWHdFZHNuVmhNcEc3VXVORXRTN1N2V0lNSXBLNGVQOE8tMEpfdmZIYm5CT3pydWlzZ1JPVjVHRjB5MU4zSk8taU8wak1KYjJ0MmNfLVFsUdIBa0FVX3lxTE9RTVRET0R5djhzdzlMeUJMSzRycF9BclZHNmQxLVZzd2g5WHpmQkRxUllmNzdGeEM5Zzd2OEpKbzZKTkZRejRzQS1RTHFXUXNOWF83WFVxZ3lGaWR2YmJ5Uk1XRVpGQlcxTlNZ?oc=5",
-   "ts": 1797397526.0,
-   "id": "2261e6ebf33e2431",
-   "region": "國外",
-   "category": "社會"
-  },
-  {
-   "title": "眾議員大轉彎籲支持輝達、讚黃仁勳是貝比魯斯- 新聞",
-   "source": "MoneyDJ",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcU1yak93N3p4ak05RlVPemN5Vi02eUZvenZMTmVUOGlyOFdJNjJzV08tNW9XZUZCSC1vQTh4cWFpQ0htMmhSQmdXWTNTS0xiZi03bUxWbzRaNm5kTm5PUVNnVEpuZUdEQnFxeWVsREZCaGVXRVJxYzJBZWZmY0NYd2QxSlhvNEozTGVxcUlRZDZEUQ?oc=5",
-   "ts": 1797397260.0,
-   "id": "9cdd9626d1214063",
-   "region": "國外",
-   "category": "政治"
-  },
-  {
-   "title": "Atila BioSystems憑藉ScreenFire® HPV RS檢測推進全球子宮頸癌篩查，相關成果發表於《刺胳針》針對逾4.9萬名女性的研究論文",
-   "source": "CMoney",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBdnRENGRxbXRjTkd3MGYyVU52Ni0ySTVSQkRvS1hDUzBEdVMwX2lkcXlMYjFXeWtPb2Q3RjlRcnI0NG1XdUZLRGFmRGlKcm9JcW1KTjVkZVA?oc=5",
-   "ts": 1797396645.0,
-   "id": "0b77cbf5775b8a9f",
-   "region": "國外",
-   "category": "健康"
-  },
-  {
-   "title": "【快訊】紐時：黃仁勳坦承與台灣女子有婚外情",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQRkY0VHVseDNTQldhRGxUV3RwU2JlYTFBNlR6dTdBQ0NIc2pIRFJ6bjdFMm9UZzNtdkU4LThmTGlSX0ZBSV9mdGhfNVlaSG9UX1A0UFpHeWFVVlU5QjZwZXA2NGFkRklqS0FpU1pYdDBNdEFycVFvUWRtQ1pid0VxZng2MnNYM190V3pwMlI5OVNjNDNNNGZnVzIwWjVQZ0tfMmUzeEU1cGI3Mk1DVU40MGJiYl9LZEZWLVBtWlBIZGl3a0RfRDRRMllrUEd0X1RiMG1rako1cjFtZnhiSWRSYlFOUUloS2s5OFNEb3ltbzZEZFNOVi0yQXVXLVJUWTlZWkRXT2FQQzV0UG9KdnJkVjlQNEtOQnM2VGNPQkpuSzBzcUh3TUV5cGhJQjFndw?oc=5",
-   "ts": 1797395339.0,
-   "id": "1407212b96398d7c",
-   "region": "國外",
-   "category": "社會"
-  },
-  {
-   "title": "HBL》71分差痛宰三重商工 東泰高中複賽豪取3連勝",
-   "source": "自由體育",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5akdXc2RHWVBCcV8xMF9hYTlRS0M2bjBMNGkwSjNRaXgwY0pQT3pNM05GTDUxcFBDTmZEZDUwTXhIcmhyWmVEMEpfdlZWeFBCcUlCNzVud3hiblRzTmZHUdIBZkFVX3lxTE54c2JnMFFmMVVjbFprS05wdjNfVnlGZUx1OGZCUzI3VmwyWHpLaXJFdXFGV050RUg2RlNTY1pWYW5pRXZLdGV5dmtRR3FxUTRMenVqTVBUWngxdGNBOXNfcVNPclNSQQ?oc=5",
-   "ts": 1797394680.0,
-   "id": "b7fda92e9c911eea",
-   "region": "國內",
-   "category": "體育"
-  },
-  {
-   "title": "任天堂將加強 Nintendo eShop 內容管理 針對低品質遊戲制定新規範",
-   "source": "GNN 新聞網",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTV1h5M0pkckRoeGtKVkNkUm56UWpFVnlWOFJ5bXVvWXphS3hYZy04dzZTTGxaNG5ENGRVWm1hZVkyUkZiQ0FUb2w2T0MyVlZwMHNjTG8zekU?oc=5",
-   "ts": 1797394156.0,
-   "id": "8f7fe50b8a9b0204",
-   "region": "國外",
-   "category": "科技"
-  },
-  {
-   "title": "日職》「哥吉拉」松井秀喜出馬果然有用！ 織田翔希坦言「有點打動我了」",
-   "source": "Yahoo運動",
-   "link": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOZ0lxSEFWUmlQaW92c095R1Q2ZTF4ekgyS05LREEwWXltRnc1QVkyX3JwcXhsdHptOU8tdXR5Nm5YS3NoanM0RVcwV244SlZkdFpSVV9ZLV9WUTNINEJJdFlnX01WYXF4RTRjUnc0R1YyanRqVW5JdVlIeXhjMjJVbWdTTlREbGtWWGh4d3gxbnhpb1Y5ZmtvTF9HNTJ4TF9JUlJTaHo4WmlvU0FIbDhjMVczZndHQ2xhOGhtVTVkVlZWd01sVmxUVGpIM1R3TGNPY1NUVXE1eno0bEwyOW90WFFCeU14TXRDUnMzeGxhLWVvS0tvajlWMEN2YlU2Nzdpb2lrTVcxRjIzT0x4ODRxTExPYWVYOG9zalY2VWl6dm9FT0IyWUo3U1NtWHB3OFV5eV81dWllWGhoc283NGJEY3F5Qm1iZ0wxNkh2bWh6U2ZEdXRrYjMwTEFQTE9nZV9zUS1XU2JlVFY3enZ3djRMRFVWbWtnZ2JBb1NScExKU2pnTHdwZVFQRTNHZDZoOWdpSWVZNGpXSVBCbjZmMWg4RC01VEFrUQ?oc=5",
-   "ts": 1797394026.0,
-   "id": "3eccd631b916acb3",
-   "region": "國外",
-   "category": "體育"
-  },
-  {
-   "title": "「台灣有事」答辯後首次站立交談！高市揭與習近平1分半鐘談話內容",
-   "source": "UDN",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FSnEtZjRkb0Q5ekoxem42SGtaTDlZcnRLNkNvQXdiYk5YcVM1c3JIejF6UENpbkVDLVJ2bURTcHFfS21zZVM3Vkx5QW51WTIt0gFWQVVfeXFMTmIzV2pWc3Y2S2t1UGgzbUl3d185bnlXQkdZUlJtOW9rNWFoeGwtd09qYWUzSTJqRGt5Zi1hc0J6M056dWdRbUdrc2p4UVdCWHJJVGdPZlE?oc=5",
-   "ts": 1797393717.0,
-   "id": "ce6f5e816964d03d",
-   "region": "國外",
-   "category": "國際關係"
-  },
-  {
-   "title": "登記票數顛倒？尹令瑛陣營曝選務疏失　斗六市長選舉今重新計票",
-   "source": "三立新聞",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1PNVFTY2tFeXdHZmlWS2R0Xy15TExyWmtiRkZ6WTNVX2p3ZDVVODVfc1lSMVExdHRFZUphbXBGTG5hOGFDZWl6UdIBTEFVX3lxTE15dmU2ZzBkMG9oRzFpLS1mOFd6b0FxS2ZYeGQ1SXdhM1p1WkpXRXBxalRIbTZ5dE5kMHUwMVlJeHdPRWJKVTlDa2R3ZDM?oc=5",
-   "ts": 1797393540.0,
-   "id": "2a0371e26380172d",
-   "region": "國內",
-   "category": "政治"
-  },
-  {
-   "title": "台股跌跌不休！他發現摔回3萬6「畢業文」卻不多 網曝現況：一堆還在套牢",
-   "source": "FTNN 新聞網",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE41NWFGY3liZHZvUjF2dlZwWG5EZlU2TjJweVV4dVNySnItd0kwTk5tRmVoRXZBbFFZcXE0cDlhbURYbXVQM2JOTkFRSQ?oc=5",
-   "ts": 1797393060.0,
-   "id": "bf0d50f0ffc45c75",
-   "region": "國內",
-   "category": "網路討論"
-  },
-  {
-   "title": "國安基金進場護盤「踢鐵板」？財長莊翠雲喊話：台灣經濟基本面良好",
-   "source": "Yahoo股市",
-   "link": "https://news.google.com/rss/articles/CBMizwNBVV95cUxPcl8yMVdzS3VEWGZMQU94TWp0MEttSTU4MEFJSWx2WllkcF9MRW9oODNOV2Q4ZkdSd1dXY1Naa0FaRHJLYzVtOVRsWTJyNUstTElKM2swOWNZbTkyV0hVYk9WR3pwLTVfb2FKVFJQWF9ib2l6NHJaYlYzY3BqOG5mZ1dyUFkxNjgtTFB2bUFmMXRvb1ZXTV8xRVlSRGRrM0ZjTFVkdjB0UUpGbFdkWmV3YldqNFJMRDN5MllHYlR3M1J2QVlPdjIzX2ZJRUk3Q0JOUHZPSUQwY1pWckNtU1hnc05zOWsycXFXeUt3S3NpTm9NRWhORmFCSkd3SjV3d3hybEhCT2RVbFdFOFIwaGdhRWRtT1E5TGYwSzVfU0M4Z2RyQUdfZnVmMHRuV3NwN3pWbEpLaFY2R1QtaTNuZ0taYVFfU0JHSEVhMlBneHRhQTJFN0pBZE9ZVHJTUllSWEFrQWpfTlFvNmN0MFl6QnNrUmd6ZVlFNHVBTEV4NzdFdDlZdFBjVE5tSklKVnpLZk53Q2d5aW00YkZELWVXV0NqSkFweV9uMU1IdHNFZmxINDdhU29QYko5T21Nd2ptS0MyNUVSQllnMU1BM0k0U084?oc=5",
-   "ts": 1797392809.0,
-   "id": "06cbc5ae412d5630",
-   "region": "國內",
-   "category": "財經"
-  },
-  {
-   "title": "澤倫斯基表態「願為和平下台」 川普順勢逼宮：他不是好總統",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPVzJJS0Nkd2hnNGlYaXdqc2hRaldwRHQ1OVV2dzY2aVBEQUhVZDVkeHZ5OHJPUk5obHNkaFlLSEx1dlJsM3lNcDV2bUtVVEhtN0FtMlktYkFXLUR6RW9VWDdHRngtV3FUNHFFZjZfZDN1MmtjR2tiVHpvcDJ2bW1NQkI0NHdWZERMSjhxZ2NfMkxHbl84eXk2cERnSW5RdklreWUxV3ljVlJTenZXT3dRb215dzRTYjU5RUNWMXBhVEhZRGFIcTZRWnZuRTczeWZEVFItM0w4WUJ4bHJYLTBBdnFGWmNDcUNTcnd0bU5ZMUNfaTIxNGJYbW5qc2FLYXVxajVLTldSMURYdXc2bGkxVUFfbGVSbmFyanYwVkN1a0dxa0hzVVRMb1djSE5sZXFFVVBJcjJ1eDVEa0E3LWctSnhfbk92TGE0eU8tZS1HNkVsRDRxR2tuUnNBVjhsaXQ2NDJ3NXpTeHp3NmM4V2FmUHJTTXB2R1E?oc=5",
-   "ts": 1797392476.0,
-   "id": "0baefcf233eafeea",
-   "region": "國外",
-   "category": "國際關係"
-  },
-  {
-   "title": "川普與習近平談黃仁勳爭議 挺輝達CEO「再創5兆美元價值」",
-   "source": "中央社 CNA",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaNk8wX2hWM1pDQTBQWXpYbkI0MkUtQjliR043YUhiNkJwRHE2U0NkVTF4VW1OWGR6Znk3dUNoelVQZXJ0cDdNVFk2WE9NQjB3c0RqTndUSU04cUJIak9V?oc=5",
-   "ts": 1797392220.0,
-   "id": "ec77c21bc10c1d3e",
-   "region": "國外",
-   "category": "國際關係"
-  },
-  {
-   "title": "蔣萬安、蔡英文輸了！政治人物誰聲望最高？最新民調曝：他滿意度66% 贏過所有人選",
-   "source": "風傳媒",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82VzNBd19ZLWFlRWUwQnJtdE9pdWpwdnNOZmRyOVY4Tk9IU1V2ZnJBa2pOTDc1cVJXazRzcWF2VFF0YVZYYUVtZWlBazNXOFV4?oc=5",
-   "ts": 1797391800.0,
-   "id": "e4341714a706ad0f",
-   "region": "國內",
-   "category": "政治"
-  },
-  {
-   "title": "泰國為詩麗吉王太后舉行皇家火葬 數千民眾送別",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNVEl3SVFsX1FVZmU3RGhZZ1h5ZUV4UHJwT0VfWFB0ZEtlcHNhUU5iY0FCTlhaSHphZTJwRFVRSmN3eHRNQTUyY09ySkRtYnprckJxRzhpMHFESEN1c1l1V2VtWUFNbXY4YVUza1ZPX1lWX1BhMVlOMi1MeXNmeUN6ZkpCOXRHS3hnUkJrQmxTSEdZeWJjczRISEFVckJCMFl3SVl0aDBrdGVQd1p1Wl9mbTBGUVZCVXhiakRKSWpCQ01hUTJXeFRTcUpzMU81a0EyNHdZWDNzSTQtYmtzajk0NzV4UFllUWQzUUdDVUI5UnUwM3QxQ0N6ZW9aZXc3TnJwTjR3NzJST2tBRFhIdFlQX1JhVXVNQV80a0QzRGV0TjcwSzZKSkU0R08yY0paSFRaUF94c2N6cGtHUWowaW5UR0FQOThyTFVfbWh0dFdoQjQ?oc=5",
-   "ts": 1797391176.0,
-   "id": "1e585aeeab3b9238",
-   "region": "國外",
-   "category": "其他"
-  },
-  {
-   "title": "璃來龍結婚了！冰上搭檔變夫妻新婚放閃玩「信賴大風車」 | 綜合 | 運動",
-   "source": "UDN",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Za19YZFdDSTlPd1pPd3UtZDhPVVpxTW5tNnVZZ2pZbms1STU5Y3N0MXZoaUd4ekhDQXM3dm9GaWNqTmtpYm1WQlBXUUNFUHYw?oc=5",
-   "ts": 1797391021.0,
-   "id": "28122e3060ba21be",
-   "region": "國外",
-   "category": "體育"
-  },
-  {
-   "title": "主持雙城論壇被出征？蔣萬安挺陶晶瑩：非常不認同網路攻擊與出征",
-   "source": "三立新聞",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9qbk0wXzlIUGU4eFpzYVRjVlE3WnVCdnNoN254Q01GU2o4dW9hdjNBZWZmR1EzSEFxTlRlRXFQZzFDM2JycVdFMNIBTEFVX3lxTE82Uzd0bm44M2Vod25DTUttR0o2bld1ZExRaGVCS3hMSko0S1owcHB2M01OVnZrM19jeFB5bjlaUkJSelVQTllLVnRGcmI?oc=5",
-   "ts": 1797390780.0,
-   "id": "3270f60196d3a497",
-   "region": "國內",
-   "category": "網路討論"
-  },
-  {
-   "title": "台版《藍調時光》好看嗎？周渝民、張鈞甯演出台灣味，與韓版6大差異",
-   "source": "造咖",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01TmJVc1hMNDFhMXVVRll3WFdybEhEU3ZPUVF4WHVqeWg1OTJYVW01TnR5Wms4aVZheXI5WDRnWGM2aHUxc0w2cmdIMEpQVFE1WUJKVVE3SEY?oc=5",
-   "ts": 1797389760.0,
-   "id": "1dc4616ac269ea60",
-   "region": "國內",
-   "category": "娛樂"
-  },
-  {
-   "title": "預售屋「解約金還到哭 」？網友「1句點破」曝購屋族現況...開酸：當初太無腦",
-   "source": "民視財經網",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51TTFCUzl4R2NYZ2k0R2RpcVRTRl9JMFhkcXd4b1lRTm5uQUtzREJRT2k4MkQwcUU2UWZaVXlSSnlFOW5QNnZhSkMtY0FYTGMxaFJYdk5nRjJHX0hUWTBkZlZpaTJvZw?oc=5",
-   "ts": 1797389323.0,
-   "id": "289b40699dd8350b",
-   "region": "國內",
-   "category": "網路討論"
-  },
-  {
-   "title": "北市中正高中營養午餐橘子驚見疑似蟲卵 教育局回應了",
-   "source": "自由時報",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44alh2V2t5UlRKN2RJQUhpc3diamFpM1RReUlJR09Ya2hzNUpuTXFVNmE0MnpZYU5JdmgzNXYyQ3VBa1p1TEZ0cWdUdU5YR0N0VVc3ZXpzVVE3MTk1QmJPajBPaEp0LURqcnNNWNIBbEFVX3lxTE44alh2V2t5UlRKN2RJQUhpc3diamFpM1RReUlJR09Ya2hzNUpuTXFVNmE0MnpZYU5JdmgzNXYyQ3VBa1p1TEZ0cWdUdU5YR0N0VVc3ZXpzVVE3MTk1QmJPajBPaEp0LURqcnNNWA?oc=5",
-   "ts": 1797388748.0,
-   "id": "f77b3878ccb75bce",
-   "region": "國內",
-   "category": "社會"
-  },
-  {
-   "title": "台灣之光！孔劉上節目送牛軋餅　網一眼認出「排隊名店」",
-   "source": "噓！星聞",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrMFFXOHlrU0dNWEhpTi1pVnUwMWtwaTVmei00TlZodWtUSV90S2lCQWF1WGhaY3dEbV91Smc1eUl2ZEU0aFVKbnJrb3pyN05iSEJBLWRyX3ZId9IBX0FVX3lxTE9aSTd6YTBmM1NUN2lBMHNwWmFuQlZfN21NZlhLVUdLR3RIVWtkWUpVNEt1d0w2SmVLQV9vZDBpWkpjUERPa0VFMFFCY0hGVE1rZHNvb0ZNSVJLQWZ0SmRv?oc=5",
-   "ts": 1797388530.0,
-   "id": "98266dd3b7699c79",
-   "region": "國外",
-   "category": "娛樂"
-  },
-  {
-   "title": "九合一延長賽》綠營立委補選拚7守5 四大變數左右戰局",
-   "source": "自由時報",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9icVFoZmU5MnAxaW0yUkpzMW40Z2ZPTnJHYXJoU09idmdybFJuV3dZOGt4bW43bkRta3JiVUw3bFRscmE5ZXBjdkNxNUZ1dVFmS2MtRDRTYTdUVDZfT3BBX3dUajducnA2c1HSAW9BVV95cUxQaFVwVTNyWUFsUUN6cmFMX0MzUExYOE1UbkhlTUo4YVdYVkVvb0R5a2Vpbmd1WW10ZGowSW1tallXdUNCdW1aRmNDSV9zU3p3QnRvN0luR3Qyb0NwYUl6d3BFVGp2UU5GOXFCLXUwT1U?oc=5",
-   "ts": 1797388512.0,
-   "id": "8f7a2182fa53a357",
-   "region": "國內",
-   "category": "政治"
-  },
-  {
-   "title": "Yahoo十大娛樂事件｜BIGBANG、BTS來台開唱 天后回歸！藝人離世與網紅話題掀熱潮",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxPWk12V0wtQXhwbFVUOGxMczY0cVdXX1VtbmtobERrUlhmLTAzZEJUZENSbUJOZFVyblVRQkN0X0x0ZWhZWm5EaFhTaGdlZUJfdEhqeDUwdmcwbW5sdFMzLTNtenF0Wm9EWEV1Ym1xYUQ4UmphNzF3Q2o2cDgtbjd3LWVzeVllVlJ3eUZzVlY2ME9oYlV1LVNSTXkzVTNmTDIyNjlCVGk2S0VkVnEzM1I1ZFJDV0l4NHduenV0R1NRWHJYNGktVHVoRzdnWkZuRWVtY2VQVmFLeF9Qb0dUNlNHYmVZTmtzNVB0bkR4MXM3TFRwa3hJVFV2cWRIdktVNjVvYll2RklDX2xBRU9MMXlIYlctTlFMQnZ3cnllWHlKeWNNUDZGaTRGa3M5VzJJaHlWUnlORFJpa0ZtZzdCN25WY3FCODJsWURSQlRxaE5vOXlKQi1CSjUwVDdaSjdOaEdSS0xEMWJkUGdyMzhudnU1bXAzdGdRaWNlM3JEQ2h1M25wZmstQlhJNmRZbHc3cDctb2xsWWFBSW50UzBGY0dMVUNubU8ybW5JTDQ4Zkw1cUpHMjhMTjNDVlp0QXB4US12Y2pF?oc=5",
-   "ts": 1797388273.0,
-   "id": "d0182687d479f5fb",
-   "region": "國內",
-   "category": "娛樂"
   },
   {
    "title": "全國普發一萬來了！行政院宣布最快入帳時間「郵局ATM領現時程曝」，5地區加碼最高多領10000元",
@@ -1978,78 +1833,6 @@
    }
   },
   {
-   "title": "高市早苗與習近平交談90秒「台灣有事」發言後最長對話| 國際",
-   "source": "中央社 CNA",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTczlPV2FlLVdiUEg5SEwtS3E4c0UxMk5FOGNXZ3hoZTR4UEJDQXJUZWhDOWRYY0xzb0dOOFJtdXUyb25LMnBEOGxjWFR6bjFfRFdVcXk1bmZFM3hkOXdB?oc=5",
-   "ts": 1797388080.0,
-   "id": "6f7dc0d40fb6f7b1",
-   "region": "國外",
-   "category": "國際關係"
-  },
-  {
-   "title": "水的瞬間「躍、滴、綻、漾」變成玻璃小物　北美館日12/19現場開賣",
-   "source": "立報傳媒",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1wTWlHTENPVzA2ek1iT2pmeHhrTURhTHNvMHZEbG9ONktLOUtqQk5VdlJ6TGg3UlVZX3QwZ2tVM1lkTE1WYWVOVNIBSEFVX3lxTE1wTWlHTENPVzA2ek1iT2pmeHhrTURhTHNvMHZEbG9ONktLOUtqQk5VdlJ6TGg3UlVZX3QwZ2tVM1lkTE1WYWVOVA?oc=5",
-   "ts": 1797387727.0,
-   "id": "dcefe63ddf9c59b4",
-   "region": "國內",
-   "category": "其他"
-  },
-  {
-   "title": "NBA》金塊準備大改組！約基奇唯一非賣品 穆雷等4大主力都可交易",
-   "source": "自由體育",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kOGpLUzI3eV91bU1BUzVidTJlVkc0QlRjQ3FONmxab0M1cUZhTXU3Qnd6Y0llS2h3N3dMLW1ScVNXYXBUZE9qVWVicVQ5d2ZmRmtfVmRvLXRpaGhGZUFDaNIBZkFVX3lxTE16UWZRMTdSQjd2dF9UM3RlS2Jyc1Y0ZmR3SWlsampPRE9lQjE0MkpNN016MUV4Zy1YNkF3aDNHcHJnNUdTVmlXQmlDcmRvYWo5NmRNM3BLemJUZW5hSlZrVFFUNm4zQQ?oc=5",
-   "ts": 1797386760.0,
-   "id": "0759e8e9b5ff25b5",
-   "region": "國外",
-   "category": "體育"
-  },
-  {
-   "title": "力挺黃仁勳重掌輝達｢押錯寶｣？川普：他可能轉投中國 不希望雷曼風暴重演",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMiwANBVV95cUxOYV9iSzVsMVZaWTJUZ1FOelRDcE9waF8wdXR6c1JIWEF4dnZMSXdZQkNFTkZBQmtzeGtrYjRTbWtuVWJQOThpUk1YQm5lUW5YU1BucWdBLTctei1kekVPWFpuY29uV2JJNWhtOE40MXRKeVFKbTIwdXBMbGhxdlpVcmdKbGw1RXFpbjMxNmtHMVBpb0tyRVNmSzhCVDZ2ejh5bk1oeDRhbTU1cnlmRG1zUWxzckYyTzNKcGp6TmhxcEE5QV81THJ1aHY2TTBDZ3dLWTVrc1hDSmcwNEpPbnFjR0xHUVBha3ExX3dHWlVyOS1OSHZTWVdqaUhhbExSU2ozZ3JvX040UHl0Vl96MWxFRURRWHVBdUVMNE5BWlZhLTltbXVXNFNkRDBsSnpjS0F2Unk5TVBVVndmcTlMUTdZX3RNOWY5VVRnSEpSSktMZXlNYU5ZenpwY3NwSzQyUlBTa1Uwb1l4eTVmQkRjbkpRNWdPTzBKSTN1eXN5UW1DZkF5aWFnYVFuMW8yQnZYZDBGV0llZ1h0ZWl6WFNyYWZwRXBxNldFd056cUpvTkw3bGN4M05iUGVEZ0ZJclZsWm43?oc=5",
-   "ts": 1797386362.0,
-   "id": "3a318d70382970e6",
-   "region": "國外",
-   "category": "財經"
-  },
-  {
-   "title": "NBA》勇士、暴龍、老鷹爭奪Anthony Davis 76人也有想法嗎？【林建煌專欄】",
-   "source": "Yahoo運動",
-   "link": "https://news.google.com/rss/articles/CBMiogNBVV95cUxOZEF3dWZKT3paRlBxeTI2U1ktQlVMV1dzdFlDaFktYnViNVJzcC1ycVBEMTE3TElIdDV3dU1oRkp6clM0M3AwTE8tVlhreHM5c21tRm50RTU0cXJMb3lVR0xmV3FVdFRJeVFTQWVKLWg5VkZDekN2UDMzaXFreHJCTnlPb2hVV01UTWtYOVAwcDlJRUhfRGVhTExJTmpZWDdqWTJQbkhLZlFLRWxDdFg5VjNaZG50ZEduWVNudk5wa3MwQTc0Q1hYZDJMOUdxVVZjTUdKazdjdUdscXItNGZraGJrLTg2OWpwTEFNMzdRUHpQb1RGc001U096THNGektLOW56MWFYRndMOVRQdGxZVHFwcmJGQUlzdHQ2OWRnREpxcFpEN3U0U29JQ2JDeGtTT2xFRVc2VjNUR3FrQ1RGNXBIdlZaX21qS2hneWY4eEw3eWhHVS15a2VHbE5YM0hJNktlTFZCajU0OUhTbFZOSDJSNmN5WHpZSlZRYjY4VlJJOEw0N3c4aUVjNV9JRDZKckdPQnFZay0zRXJQWkp6MU5R?oc=5",
-   "ts": 1797386230.0,
-   "id": "03af4e3dc38fec6d",
-   "region": "國外",
-   "category": "體育"
-  },
-  {
-   "title": "雙北高屋齡老公寓還有保值空間嗎？汐止44年4樓無電梯引熱議　網曝3大價值關鍵",
-   "source": "好房網News",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKY3NCWmR0T29jaWx5YVBEWmpBWS0xMlNyNjd4RENxNHk4RVNfZEJ1cHowMTVmSkFILWp0Y0p0OU4xLVFYd2l2LXhHaldxdDRvbWMwbGxmbEZ2bm1nUGwyYWR5eUR0elNudDgw0gFwQVVfeXFMTnZQWWxoWmQtS0ZqSGduTEtIRXE1aVh4SEJCZXREb05fUHZSRktkdEFWMXBFVWtkdkNKcDFUWTBIUUJtb3dMZ1lwQmNQV3hjSlBLd3NMNTU2cG5IR0s0QkpZbGdNb2lWYTFhdy1uZDlkSg?oc=5",
-   "ts": 1797385560.0,
-   "id": "79c44f463f920e25",
-   "region": "國內",
-   "category": "網路討論"
-  },
-  {
-   "title": "MLB》海盜不進季後賽免談續約 王牌史基斯：我想要贏球",
-   "source": "Yahoo運動",
-   "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNdWs4d0wwQk93QUVtTmpEaHE4bjFBQXRRak9oeUhUT3E1SGN5VmtOaEVpVUN4VmdNbE53bzNlUlEzdmQ2RFZIekMzVTRQOGlwWk10eVpIOVpBdHprNE52Xzh3Y3hPek5wdVR4SUJ5OFZaaUVRM01rcThJaXItM18xY2VsckxDMFhoUHkwQWw5TkVFbE4wQllLWERWZENnOG1TZFZiN09TOWJJOGNzcEZ3dWt1RU9tWll4SVBnWExENFRHTkdnbGlNcXR1S1ZzTF9ScERVR3RVN2ExUmpuZkhTOHVuTlZZSG1iY3FILXBVMWI5TWpmMWhwU0k4bmdQdDR4WGtrdFdpb09uT1FpQTdNanluUFhTdHVDTHZkdzJVVDlPcFRra3RfREtwOTRnS0ROMDUzTkZqR2JPclVuZ201MWF6dE1ISmZ3ZF9oRmNEbFhkM1o4eHFXb3lSeVgwWk1N?oc=5",
-   "ts": 1797385408.0,
-   "id": "80e529cf803af126",
-   "region": "國外",
-   "category": "體育"
-  },
-  {
-   "title": "台積電德州新廠拍板！砸7458億鎖定2奈米 魏哲家揭布局關鍵",
-   "source": "自由財經",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtUTdhODBrUUpIZ3podVoyUWtzQzNoUi04bDlzXzdrcmtMbXJDaXZiNWlNancyckh2bGRLVkFkbTY3b1d2Mzd1YVQ3ZHJmSm5lb1RkZVJIVzIwY3gxNjNN0gFkQVVfeXFMTzFZRVRzWEpCT1BWU19zdURLbWNXUkJraUt0UXNlOTJvTVZ2ZVhTMVh6blFWdWFWc3BrdXpFRmZva0tVR2szSkxhM0tma21WdkFTT0FxM0pXYVNYOWwyQnpyZnhpUw?oc=5",
-   "ts": 1797384759.0,
-   "id": "c8149e0c7fb2be40",
-   "region": "國內",
-   "category": "財經"
-  },
-  {
    "title": "台股35K沒了！狂殺千點　高價股5檔觸跌停、1檔盤中脫隊",
    "source": "ETtoday財經雲",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45dzRrRlBoTHVuOXktOVlfUDhwZ3JBSlFEaW1KbGlXWkZ5b2w4NFpmVDBPdVU0OHA2b3c4bzBuRXZ2ZG04R1ZGUTRoNmNOdGw1bGfSAVBBVV95cUxPV2FsT2NqNzRTMk0yelRyMUlSYlVHeUxkTTdfMmtOVjY0dVZseW8zLXFxTEd0YUdyNjY1QVFrZVJ6eFAyYlNINy0ycG1LVEkzQw?oc=5",
@@ -2064,24 +1847,6 @@
     "con": 40,
     "neutral": 20
    }
-  },
-  {
-   "title": "《復仇者聯盟：末日崛起》12/16上映為何非看不可？三團漫威英雄各顯神通人性化大反派要你共情",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMixgRBVV95cUxQdS1laHMwRGJkWWxpUi1BYmdnSVpGd2ktNklrQ05kc1pBM2pfVDJOalRJanlGY1U1czhxaGRfNTd5Y3g5eW9nZ2xFV1dINDJBMjBCWVRxWlZFWFVRUm16NjRZdmhwYnZJTG02aXA5VW9iakE4SnFkRklIcTBzV1VkUGZIVzgyVHA4VGREMGxjNkRYRndvV2d5Q2FTbWF1QmU5d1oxbm0wejRPeWY2SG1vaGhOb0NXTHkzVE5jSWdabER3QXJTNGVic0Z3M0RRMnBpaHRmcGZmSlN6NnVMVHFXb25xUEdobENhSXVHODZnLWYxRXJZNzVoc08tNU5NaXpSektic1Zla2xNM3ZPSXBRb2JTc1BDV3lfT2phZ0M4UFRKMXg5WWZVdjdhdS1abWR1VVJRaEdZRTNjaHRFYUZnSW9sUFhUMGRvV3B4ZVZEY0VYa0xTNHZWRXd2Y0dMOWNtaTBRSXpiNmV4S25sUUtvSWVjVVdWNjdpWFo5a1Fybk1DR2hVMnU4bGlmYmxTTVY1OFhLWEs2SFVDNVpTdnNiU054blpNcThYUEdUckNHblJka2RBc2VIbnhSVXB2V3dxbkdRM25wTVkzRzNqYnY0bHJ6YkR0ZjltMERfM0xmME80UW1FaGEwcldIdW5wSTVOcGJhNmdrcmc4SllEN2E3U05faGluTGdPajE4NWt5Rlp0WVI1ZUpOQ2xhQVVxSlJGTHdXa2tkRXJpT2c5OWhnZlJ4b2NJX0l0WlZGb3h6NUJvUnVhNFE?oc=5",
-   "ts": 1797383971.0,
-   "id": "7dd5b12d09f12ad9",
-   "region": "國外",
-   "category": "娛樂"
-  },
-  {
-   "title": "NBA》終止大谷翔平3連霸 Brunson獲選年度運動員",
-   "source": "Yahoo運動",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOX3hqMjFjaDVKbW9OcEpxWlZyaG1kSUlXX1V4NS1aTHkyWkFpdGVCUGhGNGlvZkktVFd3d1UwRFBJSFkyLTF1R2ZCeGJELXA2ZjFGTFZncHg1em5Eck5ZQWJOd19ZRmdsYnByenQycU9xWWFVTGxyWVpjLW5jVV9jRHI5R0Yya083azZyeWJFVUU1Q3JUNGlXZkVtSi1PUFhfQVBPX2ZpQ2pYcXhYczJXd25TM1FRMHZoMVhoVnA3dGFpdnFIRWN2cmtqNDhNNjdaaENOOEQzM2VjU2sxb1VNeGVkMlV6bHVQM0d4YmY2LVR2SjZQdGJZLVAtcVdrTzBHTC1mOXlrV0FNVWFRZ1pOS19VUTFxNHgyUm5oTmdSQ3lSZw?oc=5",
-   "ts": 1797383056.0,
-   "id": "252d1cdce56a31eb",
-   "region": "國外",
-   "category": "體育"
   },
   {
    "title": "紐時爆料黃仁勳婚外情+2！在台灣有性關係對象 美國會將查是否作偽證",
@@ -2211,88 +1976,88 @@
  "repo": "chienhunglin0316-collab/news-procon",
  "error": null,
  "top": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "ids": [
-   "68eaa014a280ba18",
-   "bde44bed4a8c2e8f",
-   "45ede48fc9a8ba18",
-   "3dbd715fbb873c4d",
-   "462a97be16be95a1"
+   "92983d2f4ddc1326",
+   "8b56bcfd672cd45f",
+   "eefc3b1e998c0267",
+   "7852e7834dd71e9e",
+   "176ef3dc98152ac3"
   ]
  },
  "beauties": {
-  "date": "2026-12-18",
-  "updated": 1797554895.5264475,
+  "date": "2026-12-19",
+  "updated": 1797640929.3131313,
   "items": [
    {
-    "id": "Q136376505",
-    "name": "蘇詠淳",
-    "desc": "香港女歌手",
-    "views": 2125,
-    "day": "2026-12-16",
+    "id": "Q8963594",
+    "name": "郭雪芙",
+    "desc": "台灣女演員",
+    "views": 2073,
+    "day": "2026-12-17",
     "wiki": "中文維基百科",
-    "page": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%A9%A0%E6%B7%B3",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/%E8%98%87%E8%A9%A0%E6%B7%B3_20260627.jpg/500px-%E8%98%87%E8%A9%A0%E6%B7%B3_20260627.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "photo_page": "https://commons.wikimedia.org/wiki/File:%E8%98%87%E8%A9%A0%E6%B7%B3_20260627.jpg",
+    "page": "https://zh.wikipedia.org/wiki/%E9%83%AD%E9%9B%AA%E8%8A%99",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/20240716_%E9%83%AD%E9%9B%AA%E8%8A%99Kuo_Hsueh_Fu.jpg/500px-20240716_%E9%83%AD%E9%9B%AA%E8%8A%99Kuo_Hsueh_Fu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:20240716_%E9%83%AD%E9%9B%AA%E8%8A%99Kuo_Hsueh_Fu.jpg",
+    "license": "CC BY 3.0",
+    "author": "ELLE TAIWAN",
+    "taken": "2024-07-16"
+   },
+   {
+    "id": "Q18357504",
+    "name": "沈殷怡",
+    "desc": "香港女藝人",
+    "views": 1712,
+    "day": "2026-12-17",
+    "wiki": "中文維基百科",
+    "page": "https://zh.wikipedia.org/wiki/%E6%B2%88%E6%AE%B7%E6%80%A1",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Shirley_Sham%2C_Miss_Earth_China_2014_%28cropped%29.jpg/500px-Shirley_Sham%2C_Miss_Earth_China_2014_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Shirley_Sham,_Miss_Earth_China_2014_(cropped).jpg",
     "license": "CC BY-SA 4.0",
-    "author": "Herbertman",
-    "taken": "2026-06-27"
+    "author": "User:Zhangchaodao",
+    "taken": "2013-10-25"
    },
    {
-    "id": "Q20091616",
-    "name": "莊端兒",
-    "desc": "香港女演員、模特兒",
-    "views": 1748,
-    "day": "2026-12-16",
+    "id": "Q15715461",
+    "name": "程予希",
+    "desc": "臺灣模特兒與女演員",
+    "views": 1506,
+    "day": "2026-12-17",
     "wiki": "中文維基百科",
-    "page": "https://zh.wikipedia.org/wiki/%E8%8E%8A%E9%9F%BB%E6%BE%84",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/0/04/Xeniachong2023interview2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "photo_page": "https://commons.wikimedia.org/wiki/File:Xeniachong2023interview2.png",
-    "license": "CC BY 3.0",
-    "author": "PCM.TV",
-    "taken": "2023-10-15"
-   },
-   {
-    "id": "Q15909183",
-    "name": "王敏奕",
-    "desc": "香港女演員",
-    "views": 1701,
-    "day": "2026-12-16",
-    "wiki": "中文維基百科",
-    "page": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E6%95%8F%E5%A5%95",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Venus_Wong_20251116.jpg/500px-Venus_Wong_20251116.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "photo_page": "https://commons.wikimedia.org/wiki/File:Venus_Wong_20251116.jpg",
-    "license": "CC0",
-    "author": "Will629",
-    "taken": "2025-11-16"
-   },
-   {
-    "id": "Q704145",
-    "name": "安心亞",
-    "desc": "臺灣女藝人",
-    "views": 1217,
-    "day": "2026-12-16",
-    "wiki": "中文維基百科",
-    "page": "https://zh.wikipedia.org/wiki/%E5%AE%89%E5%BF%83%E4%BA%9E",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/6/61/%E5%AE%89%E5%BF%83%E4%BA%9E_-%E3%80%8C2017%E8%B7%A8%E5%B9%B4%E6%99%9A%E6%9C%83%E6%96%B0%E5%B9%B4%E5%9F%8E%E9%96%8B%E5%9F%8E%E3%80%8D%E8%A8%98%E8%80%85%E6%9C%83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "photo_page": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%BF%83%E4%BA%9E_-%E3%80%8C2017%E8%B7%A8%E5%B9%B4%E6%99%9A%E6%9C%83%E6%96%B0%E5%B9%B4%E5%9F%8E%E9%96%8B%E5%9F%8E%E3%80%8D%E8%A8%98%E8%80%85%E6%9C%83.jpg",
+    "page": "https://zh.wikipedia.org/wiki/%E7%A8%8B%E4%BA%88%E5%B8%8C",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/%E7%A8%8B%E4%BA%88%E5%B8%8C_2022.jpg/500px-%E7%A8%8B%E4%BA%88%E5%B8%8C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:%E7%A8%8B%E4%BA%88%E5%B8%8C_2022.jpg",
     "license": "Attribution",
-    "author": "臺北市政府 Taipei City Government",
-    "taken": "2016-12-08"
+    "author": "高雄市政府文化局",
+    "taken": "2022-10-09"
    },
    {
-    "id": "Q488828",
-    "name": "金賢珠",
-    "desc": "韓國女演員",
-    "views": 1163,
-    "day": "2026-12-16",
+    "id": "Q6748345",
+    "name": "黃智雯",
+    "desc": "香港女藝人",
+    "views": 1492,
+    "day": "2026-12-17",
     "wiki": "中文維基百科",
-    "page": "https://zh.wikipedia.org/wiki/%E9%87%91%E8%B3%A2%E7%8F%A0",
-    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Kim_Hyun-joo_in_October_2024.png/500px-Kim_Hyun-joo_in_October_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "photo_page": "https://commons.wikimedia.org/wiki/File:Kim_Hyun-joo_in_October_2024.png",
-    "license": "CC BY 3.0",
-    "author": "TV10",
-    "taken": "2024-10-21"
+    "page": "https://zh.wikipedia.org/wiki/%E9%BB%83%E6%99%BA%E9%9B%AF",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/1/19/Mandy_Wong%2C_2021_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:Mandy_Wong,_2021_(cropped).png",
+    "license": "CC BY-SA 4.0",
+    "author": "Wendy 612",
+    "taken": "2021-10-03"
+   },
+   {
+    "id": "Q18111633",
+    "name": "巴鈺",
+    "desc": "台灣女藝人",
+    "views": 1267,
+    "day": "2026-12-17",
+    "wiki": "中文維基百科",
+    "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%88%BA",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/%E5%A4%96%E5%A0%B4%E9%A0%98%E7%8F%AD-%E6%9E%97%E5%AF%B6%E7%8F%A0.JPG/500px-%E5%A4%96%E5%A0%B4%E9%A0%98%E7%8F%AD-%E6%9E%97%E5%AF%B6%E7%8F%A0.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "photo_page": "https://commons.wikimedia.org/wiki/File:%E5%A4%96%E5%A0%B4%E9%A0%98%E7%8F%AD-%E6%9E%97%E5%AF%B6%E7%8F%A0.JPG",
+    "license": "CC BY-SA 4.0",
+    "author": "影小夜",
+    "taken": "2014-10-11"
    }
   ]
  },
@@ -2316,6 +2081,11 @@
   "Q20091616": "2026-12-18",
   "Q15909183": "2026-12-18",
   "Q704145": "2026-12-18",
-  "Q488828": "2026-12-18"
+  "Q488828": "2026-12-18",
+  "Q8963594": "2026-12-19",
+  "Q18357504": "2026-12-19",
+  "Q15715461": "2026-12-19",
+  "Q6748345": "2026-12-19",
+  "Q18111633": "2026-12-19"
  }
 }
