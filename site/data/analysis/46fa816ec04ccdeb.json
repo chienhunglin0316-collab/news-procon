@@ -1,0 +1,203 @@
+{
+ "found": true,
+ "region": "國外",
+ "category": "國際關係",
+ "summary": "美國國會通過收緊AI晶片與設備對中出口的法案，晶片股下跌。川普質疑法案恐衝擊晶片股，是否簽署僅回「再看看」。",
+ "summary_src": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "pro": {
+  "stance": "支持法案：應以法律收緊先進晶片與設備流向中國，維護美國國安與科技優勢。",
+  "points": [
+   {
+    "text": "法案禁止政府核准向中國出售最強的資料中心AI晶片，把限制寫進法律。",
+    "src": [
+     2
+    ]
+   },
+   {
+    "text": "法案要求追蹤晶片流向，以堵住走私等管制漏洞。",
+    "src": [
+     0
+    ]
+   },
+   {
+    "text": "法案要求荷蘭、日本等盟友跟進管制設備，可減少中國改向他國取得設備的空間。",
+    "src": [
+     2
+    ]
+   },
+   {
+    "text": "眾院以331票對0票通過，參院也無異議通過，顯示跨黨派對此有高度共識。",
+    "src": [
+     2,
+     4
+    ]
+   }
+  ]
+ },
+ "con": {
+  "stance": "質疑法案：管制過嚴可能傷害晶片產業與股市，並引發盟友不滿和中國反制。",
+  "points": [
+   {
+    "text": "川普警告法案可能讓晶片公司股價下跌，認為這對生產晶片的美國不利。",
+    "src": [
+     1
+    ]
+   },
+   {
+    "text": "法案消息衝擊晶片股，輝達、超微等股價在眾院通過後明顯下挫。",
+    "src": [
+     3,
+     5
+    ]
+   },
+   {
+    "text": "設備大廠ASML警告，法案可能適得其反，並加劇晶片短缺。",
+    "src": [
+     6,
+     7
+    ]
+   },
+   {
+    "text": "歐盟、日本等對法案提出批評，單方面要求盟友配合可能造成摩擦。",
+    "src": [
+     7
+    ]
+   },
+   {
+    "text": "中國批評法案威脅全球供應鏈，並表示可能採取反制措施。",
+    "src": [
+     8
+    ]
+   }
+  ]
+ },
+ "support_pct": {
+  "pro": 40,
+  "con": 30,
+  "neutral": 30
+ },
+ "basis": "這是粗略推估，不是民調。本次未查到PTT、Dcard、Facebook、X、Threads、YouTube的相關網友留言，也沒有針對此法案的民調。僅能參考新聞報導中的國會表決、川普發言、企業與各國政府反應；國會全票通過不等於民意支持。",
+ "basis_src": [
+  1,
+  2,
+  7
+ ],
+ "confidence": "低",
+ "comparison": [
+  {
+   "aspect": "國家安全",
+   "pro": "限制中國取得最先進AI晶片，並追查走私流向。",
+   "con": "反對者較著重產業代價，以及中國反制的風險。",
+   "src": [
+    0,
+    2,
+    8
+   ]
+  },
+  {
+   "aspect": "經濟與股市",
+   "pro": "支持方以國安與長期科技優勢為優先考量。",
+   "con": "晶片股下跌，川普擔心衝擊美國晶片產業。",
+   "src": [
+    1,
+    3
+   ]
+  },
+  {
+   "aspect": "法律與權限",
+   "pro": "由國會立法，管制不易隨行政部門態度改變。",
+   "con": "行政部門調整出口政策與對外談判的彈性會縮小。",
+   "src": []
+  },
+  {
+   "aspect": "盟友關係",
+   "pro": "要求盟友同步管制，避免出現缺口。",
+   "con": "歐盟、荷蘭、日本等有異議，恐增加外交摩擦。",
+   "src": [
+    2,
+    7
+   ]
+  },
+  {
+   "aspect": "政治支持",
+   "pro": "參眾兩院一致支持，跨黨派基礎強。",
+   "con": "總統尚未承諾簽署，能否生效仍有變數。",
+   "src": [
+    2,
+    4
+   ]
+  },
+  {
+   "aspect": "長期影響",
+   "pro": "有助延緩中國取得先進運算與製造能力。",
+   "con": "可能加劇供應短缺，並招致中國反制。",
+   "src": [
+    6,
+    8
+   ]
+  }
+ ],
+ "commentary": "支持方的優勢在於目標明確，且有兩院一致通過作後盾；但管制能否有效，仍取決於盟友配合與走私查緝，對企業營收和供應鏈的代價也需要正面回答。質疑方指出的股價下跌、盟友反彈與中國反制都是實際風險，不過單日股價反應不等於長期獲利受損，業者的警告也涉及自身利益。川普目前只表示「再看看」，不能解讀為確定否決。後續可觀察：他是否簽署、否決或擱置；本屆國會會期將於1月初結束，可能影響法案命運與國會能否推翻否決；條文中的緩衝期與例外如何執行；以及對台積電等台灣供應鏈的實際影響。",
+ "sources": [
+  {
+   "title": "AI晶片管制法案簽不簽？ 川普拒表態：再看看",
+   "url": "https://www.ettoday.net/news/20261223/3293268.htm",
+   "site": "ETtoday",
+   "date": "2026-12-23 08:22"
+  },
+  {
+   "title": "Trump signals skepticism on chip export bill in WSJ interview",
+   "url": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html",
+   "site": "Yahoo Finance",
+   "date": "2026-12-23 07:31"
+  },
+  {
+   "title": "Chip stocks fall after House passes bill tightening AI export controls",
+   "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+   "site": "CNBC",
+   "date": "2026-12-22 15:49"
+  },
+  {
+   "title": "Nvidia falls 4.7% premarket and AMD drops 4.8% as House sends chip export curbs to Trump",
+   "url": "https://stockanalysis.com/news/chip-stocks-fall-house-export-bill/",
+   "site": "StockAnalysis",
+   "date": "2026-12-22 18:45"
+  },
+  {
+   "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
+   "url": "https://www.investing.com/news/stock-market-news/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-5101530",
+   "site": "Investing.com（路透）",
+   "date": ""
+  },
+  {
+   "title": "川普對AI晶片管制案踩煞車 憂重創美股與晶片業",
+   "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E5%B0%8Dai%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E6%A1%88%E8%B8%A9%E7%85%9E%E8%BB%8A-%E6%86%82%E9%87%8D%E5%89%B5%E7%BE%8E%E8%82%A1%E8%88%87%E6%99%B6%E7%89%87%E6%A5%AD-232753311.html",
+   "site": "Yahoo奇摩新聞",
+   "date": "2026-12-23 07:27"
+  },
+  {
+   "title": "川普還沒簽字 晶片股先倒一片！輝達盤前跌逾4%、ASML警告恐適得其反",
+   "url": "https://news.cnyes.com/news/id/6701798",
+   "site": "鉅亨網",
+   "date": "2026-12-22 22:13"
+  },
+  {
+   "title": "Global chip stocks tumble after U.S. House passes sweeping export-control bill",
+   "url": "https://au.finance.yahoo.com/news/european-chip-stocks-slide-u-092730837.html",
+   "site": "Yahoo Finance Australia",
+   "date": "2026-12-22 17:27"
+  },
+  {
+   "title": "Beijing denounces US chip curbs as threat to global supply chains",
+   "url": "https://www.scmp.com/news/us/article/3360846/beijing-denounces-us-chip-curbs-threat-global-supply-chains",
+   "site": "南華早報（SCMP）",
+   "date": "2026-07-17 03:21"
+  }
+ ],
+ "generated": 1797989475.4789999
+}

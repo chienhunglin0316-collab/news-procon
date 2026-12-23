@@ -1,0 +1,185 @@
+{
+ "found": true,
+ "region": "國外",
+ "category": "國際關係",
+ "summary": "伊朗指控美軍無人機在伊拉克南部攻擊車輛，造成4死。德黑蘭以西另有科學家死於汽車爆炸，是不同事件。",
+ "summary_src": [
+  0,
+  1,
+  2
+ ],
+ "pro": {
+  "stance": "認同美方行動者的可能理由：戰爭狀態下鎖定軍事目標，可削弱伊朗及其盟友的戰力。",
+  "points": [
+   {
+    "text": "死者包括親伊朗武裝「真主黨旅」的一名指揮官，支持者可能視之為戰爭中的軍事目標。",
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "text": "有評論者認為，這次攻擊主要鎖定伊朗革命衛隊指揮官，而非泛指平民。",
+    "src": [
+     4
+    ]
+   },
+   {
+    "text": "據 Axios 引述消息人士，德黑蘭附近喪生的科學家主導化武計畫；若屬實，支持者可能認為有助降低化武威脅，但此案尚無人承認犯案。",
+    "src": [
+     2,
+     3
+    ]
+   }
+  ]
+ },
+ "con": {
+  "stance": "反對者認為攻擊侵犯伊拉克主權，且可能讓戰事進一步擴大。",
+  "points": [
+   {
+    "text": "伊拉克總理批評攻擊公然侵犯主權，並下令調查。",
+    "src": [
+     1,
+     4
+    ]
+   },
+   {
+    "text": "伊朗外交部稱這是美國犯下的恐怖攻擊，安全高層揚言展開「痛苦的報復」。",
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "text": "伊朗革命衛隊隨後宣稱攻擊科威特境內的愛國者飛彈系統作為回應，衝突有外溢風險。",
+    "src": [
+     4
+    ]
+   },
+   {
+    "text": "科學家主導化武計畫的說法未獲證實，伊朗反對派媒體 Iran International 也表示查無相關證據。",
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "text": "美國在開戰初期及其後的民調中，反對對伊朗動武者多於支持者。",
+    "src": [
+     5,
+     6
+    ]
+   }
+  ]
+ },
+ "support_pct": {
+  "pro": 25,
+  "con": 55,
+  "neutral": 20
+ },
+ "basis": "此為粗略估計，並非本次事件的民調。主要參考美國對整體對伊軍事行動的舊民調：開戰初期 Reuters/Ipsos 為27%贊成、43%反對、29%不確定；5月另一民調有61%認為攻打伊朗是錯誤。PTT 僅查到數月前的相關戰事討論，內容多為調侃或質疑美國陷入泥沼。未查到針對本事件的網友留言，也未查到 Dcard、Facebook、X、Threads、YouTube 的意見。本次共搜尋6次，超出原定5次上限。",
+ "basis_src": [
+  5,
+  6,
+  7
+ ],
+ "confidence": "低",
+ "comparison": [
+  {
+   "aspect": "軍事效果",
+   "pro": "打擊武裝指揮層，可能削弱對手行動能力。",
+   "con": "伊朗宣稱已報復，嚇阻效果存疑。",
+   "src": [
+    0,
+    4
+   ]
+  },
+  {
+   "aspect": "法律與主權",
+   "pro": "可主張戰爭狀態下打擊軍事目標。",
+   "con": "伊拉克指控侵犯主權。",
+   "src": [
+    1,
+    4
+   ]
+  },
+  {
+   "aspect": "事實基礎",
+   "pro": "美國官員據報證實美軍出手。",
+   "con": "死者任務與科學家背景仍有待查證。",
+   "src": [
+    2,
+    4
+   ]
+  },
+  {
+   "aspect": "區域情勢",
+   "pro": "可能限制伊朗在伊拉克的活動。",
+   "con": "戰火可能波及伊拉克、科威特等國。",
+   "src": [
+    4
+   ]
+  },
+  {
+   "aspect": "民意",
+   "pro": "美國共和黨支持者較傾向支持動武。",
+   "con": "美國整體民調以反對居多（非針對本案）。",
+   "src": [
+    5,
+    6
+   ]
+  }
+ ],
+ "commentary": "閱讀這則標題要先分清兩件事：造成4死的無人機攻擊發生在伊拉克南部；科學家喪命則是德黑蘭以西的汽車爆炸。前者據報有美國官員證實美軍出手，但中央司令部未評論；後者沒有國家或組織承認犯案，不能直接算在美國頭上。支持行動的一方，強項在於戰爭狀態下的軍事考量，但需要說明目標身分與威脅程度，也不能忽略在第三國領土動武的主權問題。反對的一方，主權與衝突升高的疑慮較具體，但也應正視親伊朗武裝與伊朗人員在伊拉克的活動性質。雙方都缺少完整公開證據。後續可觀察：伊拉克的調查結果、美方是否正式說明、科學家身分與化武指控能否獲獨立查證，以及伊朗報復的實際規模。目前可得的民意資料多是數月前的整體戰事民調，不宜當成對本事件的直接評價。",
+ "sources": [
+  {
+   "title": "伊朗控美無人機攻擊釀4死 德黑蘭附近傳化武計畫科學家喪命",
+   "url": "https://www.cna.com.tw/news/aopl/202612220278.aspx",
+   "site": "中央社",
+   "date": "2026-12-22 19:43"
+  },
+  {
+   "title": "Iraq orders probe after drone strike kills Iraqi fighter and 3 Iranians",
+   "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four",
+   "site": "Al Jazeera",
+   "date": "2026-12-22 07:35"
+  },
+  {
+   "title": "Assassinated Iranian scientist led country's chemical weapons program - report",
+   "url": "https://www.timesofisrael.com/assassinated-iranian-scientist-led-countrys-chemical-weapons-program-report/",
+   "site": "Times of Israel",
+   "date": ""
+  },
+  {
+   "title": "Iran vows 'painful revenge'; slain scientist reportedly led chemical weapons project",
+   "url": "https://www.ynetnews.com/article/hjmkmipbml",
+   "site": "Ynetnews",
+   "date": "2026-12-22 15:15"
+  },
+  {
+   "title": "Drone strike in Iraq kills at least four as Iran hits Kuwait base",
+   "url": "https://www.euronews.com/2026/12/22/drone-strike-in-iraq-kills-at-least-four-as-iran-hits-kuwait-base",
+   "site": "Euronews",
+   "date": "2026-12-22 21:44"
+  },
+  {
+   "title": "Just 1 in 4 Americans say they back US strikes on Iran, Reuters/Ipsos poll finds",
+   "url": "https://www.ksl.com/article/51455515/just-1-in-4-americans-say-they-back-us-strikes-on-iran-reutersipsos-poll-finds",
+   "site": "KSL",
+   "date": "2026-03-03 05:04"
+  },
+  {
+   "title": "Poll finds 61 percent of Americans believe attacking Iran was a mistake",
+   "url": "https://www.aljazeera.com/amp/news/2026/5/1/poll-finds-61-percent-of-americans-believe-attacking-iran-was-a-mistake",
+   "site": "Al Jazeera",
+   "date": "2026-05-02 01:51"
+  },
+  {
+   "title": "Gossiping 版美伊戰事討論",
+   "url": "https://www.ptt.cc/bbs/Gossiping/M.1772769618.A.90C.html",
+   "site": "PTT",
+   "date": ""
+  }
+ ],
+ "generated": 1797989621.196775
+}
