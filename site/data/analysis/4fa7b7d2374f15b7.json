@@ -1,0 +1,173 @@
+{
+ "found": true,
+ "region": "國外",
+ "category": "國際關係",
+ "summary": "聖誕48小時停火於12月23日深夜生效前，俄烏互相大舉攻擊；俄軍空襲烏克蘭多地，多家媒體報導至少19死。",
+ "summary_src": [
+  0,
+  1,
+  2
+ ],
+ "pro": {
+  "stance": "認同烏方立場：俄軍在停火前大舉空襲造成平民傷亡，應受譴責，烏方有權反擊。",
+  "points": [
+   {
+    "text": "俄軍在停火生效前數小時以大量飛彈和無人機攻擊基輔、札波羅熱等地，造成嚴重傷亡。",
+    "src": [
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "text": "加拿大總理譴責俄方攻擊殘暴；加拿大駐基輔外交人員住所受損後，加方召見俄國大使。",
+    "src": [
+     4
+    ]
+   },
+   {
+    "text": "澤倫斯基譴責這波攻擊，並表示若俄方違反停火，烏方將以同等方式回應。",
+    "src": [
+     2
+    ]
+   },
+   {
+    "text": "KIIS民調顯示，多數烏克蘭受訪者不相信目前談判能帶來持久和平，也反對交出頓巴斯其餘地區。",
+    "src": [
+     5
+    ]
+   }
+  ]
+ },
+ "con": {
+  "stance": "質疑烏方行動（含俄方主張）：烏方在停火前發動大規模無人機攻擊，同樣推高衝突、危及停火。",
+  "points": [
+   {
+    "text": "俄國防部宣稱一夜攔截852架烏克蘭無人機，範圍涵蓋俄國多地與克里米亞，此數字未獲獨立查證。",
+    "src": [
+     3
+    ]
+   },
+   {
+    "text": "有台灣媒體將俄軍空襲描述為對烏方大規模無人機攻勢的報復。",
+    "src": [
+     1
+    ]
+   },
+   {
+    "text": "俄方事先警告，若烏方不停止軍事行動或違反停火，俄軍將作出回應。",
+    "src": [
+     6
+    ]
+   },
+   {
+    "text": "停火前的雙向猛攻加深彼此敵意，可能讓短暫停火更脆弱，也不利後續談判。",
+    "src": []
+   }
+  ]
+ },
+ "support_pct": {
+  "pro": 55,
+  "con": 15,
+  "neutral": 30
+ },
+ "basis": "本次未查到PTT、Dcard、Facebook、X、Threads或YouTube上針對此事的網友留言，也沒有針對本事件的民調。比例只是依中外媒體報導與各國官方反應所做的粗略推測，不代表實際網路聲量。KIIS民調調查的是烏克蘭人對談判與領土的態度（2026年11至12月），並非對本事件的看法。",
+ "basis_src": [
+  4,
+  5
+ ],
+ "confidence": "低",
+ "comparison": [
+  {
+   "aspect": "事件因果",
+   "pro": "俄軍在停火前猛烈空襲，是傷亡主因",
+   "con": "烏方也大舉出動無人機，有媒體稱俄方為報復",
+   "src": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "aspect": "平民影響",
+   "pro": "多地有人死傷，基輔停電，外交人員住所受損",
+   "con": "俄方稱大量無人機來襲，俄境同樣面臨威脅",
+   "src": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "aspect": "軍事正當性",
+   "pro": "烏方作為被入侵國，打擊俄境屬自衛",
+   "con": "俄方主張只打擊軍事、能源與港口設施，並回應烏方攻擊",
+   "src": [
+    0
+   ]
+  },
+  {
+   "aspect": "停火前景",
+   "pro": "烏方支持停火，但俄方違反就會回擊",
+   "con": "俄方稱停火協議仍有效，違反者將招致回應",
+   "src": [
+    2,
+    6
+   ]
+  },
+  {
+   "aspect": "長期和平",
+   "pro": "缺乏安全保證的停火難獲烏國民眾信任",
+   "con": "停火期間持續對抗，會壓縮外交空間",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "commentary": "標題用「報復」串起兩邊行動，容易讓人理解成烏方先動手、俄方才還擊。俄烏長期互相發動遠程攻擊，單憑一晚的先後順序，難以認定因果，讀者宜把「報復」視為一種說法，而非已查證的事實。\n\n支持烏方的論點，在平民傷亡與外交設施受損方面有較具體的報導佐證，但較少討論烏方無人機在俄境造成的影響。質疑烏方的論點指出雙方都在停火前加大攻擊，不過主要依據是俄方片面數字與警告，也難以解釋俄軍空襲造成的平民死傷是否符合其「只打軍事目標」的說法。\n\n後續可觀察：48小時停火是否確實遵守、違反行為由誰認定；傷亡數字是否上修（各媒體有17至19人以上的差異）；俄軍打擊目標與平民損害是否有獨立查證；以及接下來的新年等節日停火能否落實、是否帶動實質談判。",
+ "sources": [
+  {
+   "title": "耶誕休戰前俄羅斯空襲烏克蘭 教宗致電澤倫斯基聲援",
+   "url": "https://www.cna.com.tw/news/aopl/202612240019.aspx",
+   "site": "中央社",
+   "date": "2026-12-24 07:56"
+  },
+  {
+   "title": "聖誕停火前夕！烏發動大規模無人機攻勢 俄大舉空襲報復釀至少19死",
+   "url": "https://news.pchome.com.tw/internation/m00361/20261224/index-79807098949323361011.html",
+   "site": "PChome Online 新聞",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
+   "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
+   "site": "France 24",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Drones Hit Russia, Missiles Pummel Ukraine Ahead of Holiday Truce",
+   "url": "https://www.themoscowtimes.com/2026/12/23/drones-hit-russia-missiles-pummel-ukraine-ahead-of-holiday-truce-a812602",
+   "site": "The Moscow Times",
+   "date": "2026-12-23 18:31"
+  },
+  {
+   "title": "Fragile Christmas truce begins after deadly Russian strikes on Ukraine",
+   "url": "https://euronews.com/2026/12/23/canada-summons-russian-ambassador-after-kyiv-strike-damages-diplomatic-building",
+   "site": "Euronews",
+   "date": "2026-12-24 03:15"
+  },
+  {
+   "title": "80% of Ukrainians doubt Trump's peace talks, and most won't hand Russia the rest of the Donbas",
+   "url": "https://euromaidanpress.com/2026/12/07/80-of-ukrainians-doubt-trumps-peace-talks-and-most-wont-hand-russia-the-rest-of-the-donbas/",
+   "site": "Euromaidan Press",
+   "date": "2026-12-07 21:27"
+  },
+  {
+   "title": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv continues fighting",
+   "url": "https://www.adn.com/nation-world/2026/12/14/russia-announces-3-holiday-ceasefires-in-ukraine-warning-it-will-respond-if-kyiv-continues-fighting/",
+   "site": "Anchorage Daily News",
+   "date": "2026-12-15 02:53"
+  }
+ ],
+ "generated": 1798076400.1082907
+}
