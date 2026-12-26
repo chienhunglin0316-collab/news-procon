@@ -1,0 +1,178 @@
+{
+ "found": true,
+ "region": "國外",
+ "category": "國際關係",
+ "summary": "俄烏聖誕停火期間互控違規，首日合計逾400起，但未見大規模攻勢。澤倫斯基提議停火延長約2週，俄方未接受。",
+ "summary_src": [
+  0,
+  1,
+  3
+ ],
+ "pro": {
+  "stance": "支持澤倫斯基的提議：應把短暫停火延長至1月，減少傷亡並為和談留空間。",
+  "points": [
+   {
+    "text": "澤倫斯基主張停火持續兩週、涵蓋1月7日東正教聖誕節，之後也不應重啟戰火。",
+    "src": [
+     3
+    ]
+   },
+   {
+    "text": "英、法、德等歐洲國家支持延長，歐洲領袖呼籲12月24日至1月8日全面且持續停火。",
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "text": "停火期間雖有違規，但未見大規模地面攻勢或飛彈空襲，顯示降低戰事強度有可能做到。",
+    "src": [
+     1
+    ]
+   },
+   {
+    "text": "有前線烏軍形容停火讓他們難得能當普通人，反映短暫休戰對第一線人員有實際意義。",
+    "src": [
+     1
+    ]
+   }
+  ]
+ },
+ "con": {
+  "stance": "不接受或質疑延長：現有安排已足夠，或認為在互不信任下延長停火難以落實。",
+  "points": [
+   {
+    "text": "俄方表示普丁未收到具體的延長提議，除三段各48小時的停火外沒有其他安排。",
+    "src": [
+     1
+    ]
+   },
+   {
+    "text": "俄國防部稱自身嚴守停火、指控烏方多次違規，依此說法，延長的前提並不穩固。",
+    "src": [
+     1,
+     4
+    ]
+   },
+   {
+    "text": "俄方事先警告，若烏方違反停火，將作出相應回擊。",
+    "src": [
+     7
+    ]
+   },
+   {
+    "text": "雙方首日就互控數百起違規，且缺乏獨立證實，停火能否監督與執行令人存疑。",
+    "src": [
+     1
+    ]
+   }
+  ]
+ },
+ "support_pct": {
+  "pro": 50,
+  "con": 15,
+  "neutral": 35
+ },
+ "basis": "這是粗略推估，不是民調。本次搜尋沒有查到PTT、Dcard、Facebook、X、Threads、YouTube或Reddit的網友留言，也沒有相關民調。比例僅參考新聞中的各方表態：烏克蘭與歐洲支持延長，俄方未接受；中立部分是保留給觀望或對雙方都不信任的意見。不能視為實際網路聲量。",
+ "basis_src": [
+  1,
+  3
+ ],
+ "confidence": "低",
+ "comparison": [
+  {
+   "aspect": "人道影響",
+   "pro": "延長停火可減少傷亡，讓軍民喘息",
+   "con": "停火期間仍傳出死傷，保護效果有限",
+   "src": [
+    1,
+    4
+   ]
+  },
+  {
+   "aspect": "可行性",
+   "pro": "首日無大規模攻勢，具延續基礎",
+   "con": "互控逾400起違規，缺乏互信",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "aspect": "程序與提議",
+   "pro": "烏方在停火開始時即提出延長兩週",
+   "con": "俄方稱未收到具體提議，僅認三段停火",
+   "src": [
+    1,
+    3
+   ]
+  },
+  {
+   "aspect": "國際態度",
+   "pro": "歐洲領袖支持全假期持續停火",
+   "con": "俄方維持分段安排，未隨歐洲呼籲調整",
+   "src": [
+    1,
+    3
+   ]
+  },
+  {
+   "aspect": "長期影響",
+   "pro": "持續停火可望為和平談判創造空間",
+   "con": "和談仍有僵局，短期停火未必能化解",
+   "src": []
+  }
+ ],
+ "commentary": "標題的「破功」需要分層理解。雙方確實互控違規，也傳出死傷；但報導同時指出沒有大規模地面攻勢或飛彈空襲，較接近「戰事降溫但未完全停止」。違規次數來自交戰方自行通報，未經獨立查證，各報導引用的數字與統計時段也有落差，不宜直接用來判斷誰較守約。\n\n支持延長的一方有減少傷亡的明確理由，但需要回答由誰監督、違規如何認定。不接受延長的一方指出互信不足與程序問題，但既然雙方能同意分段停火，為何空檔期間不能延續，仍需更清楚的說明。另外，提出或拒絕停火都可能帶有爭取國際觀感、特別是美國態度的考量，單看表態難以判斷誠意。\n\n接下來可觀察：12月31日起與1月6日起的兩段停火是否如期實施、空檔期間攻擊強度如何、美國是否施壓延長，以及和談有無具體進展。",
+ "sources": [
+  {
+   "title": "俄烏聖誕停火首日破功！互控逾400起違規 澤倫斯基盼延2週遭普丁拒",
+   "url": "https://tw.news.yahoo.com/%E4%BF%84%E7%83%8F%E8%81%96%E8%AA%95%E5%81%9C%E7%81%AB%E9%A6%96%E6%97%A5%E7%A0%B4%E5%8A%9F-%E4%BA%92%E6%8E%A7%E9%80%BE400%E8%B5%B7%E9%81%95%E8%A6%8F-%E6%BE%A4%E5%80%AB%E6%96%AF%E5%9F%BA%E7%9B%BC%E5%BB%B62%E9%80%B1%E9%81%AD%E6%99%AE%E4%B8%81%E6%8B%92-134600181.html",
+   "site": "Yahoo新聞",
+   "date": "2026-12-25 21:46"
+  },
+  {
+   "title": "俄烏聖誕無重大攻勢但互控違規、普丁拒延長停火 前線烏軍：難得能當普通人",
+   "url": "https://tw.news.yahoo.com/%E4%BF%84%E7%83%8F%E8%81%96%E8%AA%95%E7%84%A1%E9%87%8D%E5%A4%A7%E6%94%BB%E5%8B%A2%E4%BD%86%E4%BA%92%E6%8E%A7%E9%81%95%E8%A6%8F-%E6%99%AE%E4%B8%81%E6%8B%92%E5%BB%B6%E9%95%B7%E5%81%9C%E7%81%AB-%E5%89%8D%E7%B7%9A%E7%83%8F%E8%BB%8D-%E9%9B%A3%E5%BE%97%E8%83%BD%E7%95%B6%E6%99%AE%E9%80%9A%E4%BA%BA-041200003.html",
+   "site": "Yahoo新聞",
+   "date": "2026-12-25 12:12"
+  },
+  {
+   "title": "普丁：烏俄大致遵守耶誕停火 僅零星違規",
+   "url": "https://news.cts.com.tw/cts/international/202612/202612253116012.html",
+   "site": "華視新聞網",
+   "date": ""
+  },
+  {
+   "title": "Zelenskyy backs extending ceasefire as both sides report breaches",
+   "url": "https://www.koreatimes.co.kr/world/20261225/zelenskyy-backs-extending-ceasefire-as-both-sides-report-breaches",
+   "site": "The Korea Times",
+   "date": "2026-12-25 16:35"
+  },
+  {
+   "title": "Russian attack kills two in Ukraine as both countries trade accusations of Christmas truce violations",
+   "url": "https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200",
+   "site": "ABC News（澳洲）",
+   "date": "2026-12-25 21:06"
+  },
+  {
+   "title": "Russia-Ukraine Christmas truce ends despite requests for an extension",
+   "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
+   "site": "NBC News",
+   "date": "2026-12-26 05:07"
+  },
+  {
+   "title": "Russia agrees additional holiday pause in hostilities against Ukraine",
+   "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine",
+   "site": "Al Jazeera",
+   "date": "2026-12-14 23:31"
+  },
+  {
+   "title": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv continues fighting",
+   "url": "https://www.adn.com/nation-world/2026/12/14/russia-announces-3-holiday-ceasefires-in-ukraine-warning-it-will-respond-if-kyiv-continues-fighting/",
+   "site": "Anchorage Daily News",
+   "date": "2026-12-15 02:53"
+  }
+ ],
+ "generated": 1798248372.145546
+}
