@@ -1,0 +1,188 @@
+{
+ "found": true,
+ "region": "國外",
+ "category": "健康",
+ "summary": "民主剛果官方數據：伊波拉累計7021人死亡、13946例確診，致死率逾50%，為該國史上最嚴重疫情。",
+ "summary_src": [
+  0,
+  3,
+  4
+ ],
+ "pro": {
+  "stance": "值得肯定：在戰亂中，各方防疫作為仍有進展，應持續投入支持。",
+  "points": [
+   {
+    "text": "世衛秘書長譚德塞親赴布尼亞，呼籲停火，讓醫護人員能安全工作。",
+    "src": [
+     0,
+     2
+    ]
+   },
+   {
+    "text": "本次病毒株尚無核准的疫苗或專門療法，相關試驗已在進行。",
+    "src": [
+     0
+    ]
+   },
+   {
+    "text": "據報導已有4個省連續42天沒有新增病例，顯示部分地區的疫情有機會受控。",
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "text": "美國一項民調顯示，75%受訪者支持恢復對外援助以對抗這波疫情。",
+    "src": [
+     7
+    ]
+   }
+  ]
+ },
+ "con": {
+  "stance": "有問題：疫情仍在擴大，現行應對不足以阻止大量死亡。",
+  "points": [
+   {
+    "text": "非洲疾管中心資料顯示，逾六成死亡發生在伊波拉治療中心以外。",
+    "src": [
+     0
+    ]
+   },
+   {
+    "text": "公衛專家指出，監測、病例發現與就醫管道仍有缺口。",
+    "src": [
+     0
+    ]
+   },
+   {
+    "text": "東部戰事與針對醫療人員、設施的攻擊，讓世衛直言控制疫情「幾乎不可能」。",
+    "src": [
+     2
+    ]
+   },
+   {
+    "text": "美國KFF 7月民調中，許多人尚無意見；有意見者裡，認為美國政府應對不足的較多。",
+    "src": [
+     6
+    ]
+   }
+  ]
+ },
+ "support_pct": {
+  "pro": 20,
+  "con": 45,
+  "neutral": 35
+ },
+ "basis": "這是粗略推估，不是實測聲量。這次沒有查到PTT、Dcard、Facebook、X、Threads或YouTube的網友留言，也沒有查到針對民主剛果防疫成效的民調。依據僅有世衛與專家說法、新聞報導，以及兩項美國民調（KFF、洛克斐勒基金會）；美國民調問的是美國的應對與援助，只能間接參考。",
+ "basis_src": [
+  0,
+  2,
+  6,
+  7
+ ],
+ "confidence": "低",
+ "comparison": [
+  {
+   "aspect": "疫情控制",
+   "pro": "部分省份已連續42天無新增病例",
+   "con": "全國死亡逾7000人，確診近1萬4000例",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "aspect": "醫療量能",
+   "pro": "疫苗與療法試驗進行中",
+   "con": "尚無核准疫苗，多數死亡發生在治療中心外",
+   "src": [
+    0
+   ]
+  },
+  {
+   "aspect": "安全環境",
+   "pro": "世衛高層到場並呼籲停火",
+   "con": "戰事與攻擊持續干擾防疫",
+   "src": [
+    0,
+    2
+   ]
+  },
+  {
+   "aspect": "國際支持",
+   "pro": "美國民調多數支持恢復援助抗疫",
+   "con": "有意見的美國受訪者較多認為政府做得不夠",
+   "src": [
+    6,
+    7
+   ]
+  },
+  {
+   "aspect": "對台影響",
+   "pro": "台灣已對剛果居民實施暫時入境管制",
+   "con": "有專家認為轉機旅客也應納管",
+   "src": [
+    5,
+    8
+   ]
+  }
+ ],
+ "commentary": "標題的數字與查到的官方數據相符：7021除以13946約為50.3%。這是以確診病例計算的粗略致死率，疫情仍在進行，加上可能有未通報個案，數值還會變動。\n\n肯定方指出的進展確實存在，但部分省份清零不代表整體趨緩，試驗中的疫苗與療法也還不能當作成效。批評方的死亡數據與世衛警告較具體，不過把結果全歸因於防疫單位並不公平，戰亂、攻擊事件與缺乏核准疫苗都是重要限制。雙方較少談到的是當地居民的就醫意願、對防疫人員的信任，以及經費是否足夠，這次搜尋也沒有取得當地民眾的意見。\n\n後續可觀察：每週新增病例是否下降、治療中心外的死亡比例、停火能否落實、試驗結果，以及是否再出現跨境傳播。台灣民眾若有非洲行程，請以疾管署最新公告為準。",
+ "sources": [
+  {
+   "title": "Ebola death toll surpasses 7,000 in DR Congo",
+   "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo",
+   "site": "Al Jazeera",
+   "date": "2026-12-26 19:35"
+  },
+  {
+   "title": "Congo's Ebola death toll pushes past 7,000 in country's deadliest outbreak",
+   "url": "https://www.abc.net.au/news/2026-12-26/conflict-in-congo-disrupts-ebola-treament-as-death-toll-rises/107538296",
+   "site": "ABC News（澳洲）",
+   "date": "2026-12-26 20:09"
+  },
+  {
+   "title": "WHO warns violence in DRC making it ‘nearly impossible’ to contain Ebola",
+   "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola",
+   "site": "Al Jazeera",
+   "date": "2026-12-06 20:49"
+  },
+  {
+   "title": "民主剛果伊波拉疫情逾7000死 致死率超過50%",
+   "url": "https://www.worldjournal.com/wj/story/121480/9964103",
+   "site": "世界新聞網",
+   "date": "2026-12-27 02:56"
+  },
+  {
+   "title": "防堵趕不上蔓延！民主剛果伊波拉疫情累計7021死，確診病例逼近1萬4000例",
+   "url": "https://tw.news.yahoo.com/%E9%98%B2%E5%A0%B5%E8%B6%95%E4%B8%8D%E4%B8%8A%E8%94%93%E5%BB%B6-%E6%B0%91%E4%B8%BB%E5%89%9B%E6%9E%9C%E4%BC%8A%E6%B3%A2%E6%8B%89%E7%96%AB%E6%83%85%E7%B4%AF%E8%A8%887021%E6%AD%BB-%E7%A2%BA%E8%A8%BA%E7%97%85%E4%BE%8B%E9%80%BC%E8%BF%911%E8%90%AC4000%E4%BE%8B-135656843.html",
+   "site": "Yahoo奇摩新聞",
+   "date": "2026-12-26 21:56"
+  },
+  {
+   "title": "伊波拉肆虐民主剛果 台灣入境禁令延長至11/28",
+   "url": "https://www.cna.com.tw/news/ahel/202608210201.aspx",
+   "site": "中央社",
+   "date": "2026-08-21 16:31"
+  },
+  {
+   "title": "KFF Health Tracking Poll: Ebola and Pandemic Preparedness",
+   "url": "https://www.kff.org/public-opinion/kff-health-tracking-poll-ebola-pandemic-preparedness/",
+   "site": "KFF",
+   "date": "2026-07-28 20:00"
+  },
+  {
+   "title": "As Ebola Surges, Americans Back Restoring US Aid (Echelon Poll)",
+   "url": "https://www.rockefellerfoundation.org/news/ebola-surges-americans-back-restoring-us-aid-echelon-poll-rockefeller-foundation/",
+   "site": "Rockefeller Foundation",
+   "date": "2026-07-08 12:01"
+  },
+  {
+   "title": "全面防堵伊波拉 專家：邊境管制仍不夠 轉機旅客須控管",
+   "url": "https://tw.news.yahoo.com/%E5%85%A8%E9%9D%A2%E9%98%B2%E5%A0%B5%E4%BC%8A%E6%B3%A2%E6%8B%89-%E5%B0%88%E5%AE%B6-%E9%82%8A%E5%A2%83%E7%AE%A1%E5%88%B6%E4%BB%8D%E4%B8%8D%E5%A4%A0-%E8%BD%89%E6%A9%9F%E6%97%85%E5%AE%A2%E9%A0%88%E6%8E%A7%E7%AE%A1-083348955.html",
+   "site": "Yahoo奇摩新聞",
+   "date": "2026-05-31 16:33"
+  }
+ ],
+ "generated": 1798333292.494353
+}

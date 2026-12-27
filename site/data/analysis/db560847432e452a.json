@@ -1,0 +1,178 @@
+{
+ "found": true,
+ "region": "國外",
+ "category": "國際關係",
+ "summary": "美國國會無異議通過晶片出口管制法案，川普稱會簽署，中國警告將反制。截至12月25日晚間尚未簽署，之後是否簽署未查到。",
+ "summary_src": [
+  1,
+  3
+ ],
+ "pro": {
+  "stance": "支持立法者認為，應以法律收緊中國取得先進晶片與製造設備的管道。",
+  "points": [
+   {
+    "text": "法案限制輸往中國的晶片及晶片製造設備，使中國更難取得先進AI運算能力。",
+    "src": [
+     1,
+     3
+    ]
+   },
+   {
+    "text": "法案在國會無異議通過，眾議院表決為331比0，顯示跨黨派共識很高。",
+    "src": [
+     1
+    ]
+   },
+   {
+    "text": "法案要求出口許可須通知國會，並納入防走私機制，可加強對行政部門與晶片流向的監督。",
+    "src": [
+     5
+    ]
+   },
+   {
+    "text": "走私晶片可能幫助中國追趕AI技術，支持者因此認為僅靠行政部門裁量不足。",
+    "src": []
+   }
+  ]
+ },
+ "con": {
+  "stance": "反對與質疑者認為，法案可能激化美中貿易衝突，並衝擊全球供應鏈。",
+  "points": [
+   {
+    "text": "中國商務部表示，法案一旦實施，必然嚴重擾亂全球產供鏈，中方將堅決反制。",
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "text": "路透引述消息指出，中國考慮擴大稀土出口管制作為反制，可能波及全球半導體業。",
+    "src": [
+     6
+    ]
+   },
+   {
+    "text": "川普雖稱會簽署，但也認為法案沒有必要、可能引發許多問題。",
+    "src": [
+     1,
+     5
+    ]
+   },
+   {
+    "text": "設備商的對中銷售可能受限，法案通過後晶片股下挫，艾司摩爾與應用材料股價也走低。",
+    "src": [
+     4
+    ]
+   },
+   {
+    "text": "除北京外，歐洲盟友也對法案提出批評。",
+    "src": [
+     3
+    ]
+   }
+  ]
+ },
+ "support_pct": {
+  "pro": 35,
+  "con": 40,
+  "neutral": 25
+ },
+ "basis": "沒有查到相關民調，也沒有查到 PTT、Dcard、Reddit、X、Facebook、Threads 或 YouTube 的網友意見。比例只是依新聞報導中的國會表決、官方表態、盟友與市場反應所做的粗略推估，不代表實際民意。國會無異議通過也不等於網路支持度。",
+ "basis_src": [
+  1,
+  3,
+  4
+ ],
+ "confidence": "低",
+ "comparison": [
+  {
+   "aspect": "國家安全",
+   "pro": "限制先進晶片與設備輸中，延緩中國AI能力提升。",
+   "con": "中國可能以稀土等手段反制，帶來新的安全與供應風險。",
+   "src": [
+    1,
+    6
+   ]
+  },
+  {
+   "aspect": "經濟影響",
+   "pro": "輝達財測原已排除中國資料中心營收，部分企業受影響可能有限。",
+   "con": "設備商現有的中國業務受衝擊，晶片股波動加大。",
+   "src": [
+    4
+   ]
+  },
+  {
+   "aspect": "法律與權限",
+   "pro": "以立法訂定管制，並要求通知國會，監督較明確。",
+   "con": "總統仍保有裁量空間，實際管制力道不確定。",
+   "src": [
+    1,
+    5
+   ]
+  },
+  {
+   "aspect": "美中關係",
+   "pro": "川普稱與中國關係良好，淡化反制疑慮。",
+   "con": "北京批評法案背離兩國元首共識，貿易休戰添變數。",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "aspect": "盟友與供應鏈",
+   "pro": "收緊設備與晶片管道，有助減少管制漏洞。",
+   "con": "歐洲盟友有批評聲音，全球供應鏈恐受擾動。",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "commentary": "支持方的主要依據是技術安全與國會高度共識，但管制能否有效防堵走私、會不會加速中國自主研發，仍缺乏足夠證據。反對方指出的稀土反制與供應鏈風險相當具體，不過中方的警告同時帶有談判施壓性質，擴大稀土管制目前也多出自匿名消息，不宜視為定案。股價短期下跌同樣不能直接代表長期經濟損害。後續可觀察：川普是否正式簽署、如何運用裁量權執行、中國實際採取哪些措施、貿易休戰能否維持，以及盟友是否配合。對台灣讀者而言，稀土供應與台積電等半導體供應鏈受到的實際影響，也值得持續留意。",
+ "sources": [
+  {
+   "title": "特朗普擬簽署晶片出口管制法案，中國警告將引發全球經濟混亂",
+   "url": "https://tw.news.yahoo.com/%E7%89%B9%E6%9C%97%E6%99%AE%E6%93%AC%E7%B0%BD%E7%BD%B2%E6%99%B6%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88-%E4%B8%AD%E5%9C%8B%E8%AD%A6%E5%91%8A%E5%B0%87%E5%BC%95%E7%99%BC%E5%85%A8%E7%90%83%E7%B6%93%E6%BF%9F%E6%B7%B7%E4%BA%82-055123972.html",
+   "site": "BBC（Yahoo新聞轉載）",
+   "date": "2026-12-26 13:51"
+  },
+  {
+   "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+   "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+   "site": "NPR",
+   "date": "2026-12-25 18:56"
+  },
+  {
+   "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+   "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+   "site": "Al Jazeera",
+   "date": "2026-12-25 12:52"
+  },
+  {
+   "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+   "url": "https://www.onmanorama.com/news/world/2026/12/26/us-export-controls-microchip-legislation.html",
+   "site": "Onmanorama",
+   "date": "2026-12-26 10:03"
+  },
+  {
+   "title": "\"I'm Going to Sign It\": Trump Folds on the China Chip Bill He Said Was Crashing Chip Stocks",
+   "url": "https://247wallst.com/investing/2026/12/25/im-going-to-sign-it-trump-folds-on-the-china-chip-bill-he-said-was-crashing-chip-stocks/",
+   "site": "24/7 Wall St.",
+   "date": "2026-12-25 20:17"
+  },
+  {
+   "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings",
+   "url": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
+   "site": "Tom's Hardware",
+   "date": "2026-12-25 20:37"
+  },
+  {
+   "title": "反制美晶片法 路透：中國擬祭稀土新規 含中稀土外國設備也恐受限",
+   "url": "https://money.udn.com/money/story/5599/9958305",
+   "site": "經濟日報",
+   "date": "2026-12-23 17:04"
+  }
+ ],
+ "generated": 1798333169.775333
+}
