@@ -1,0 +1,176 @@
+{
+ "found": true,
+ "region": "國外",
+ "category": "國際關係",
+ "summary": "俄烏48小時耶誕停火屆滿後不久，俄軍以飛彈、無人機攻擊基輔等地，造成死傷及停水斷暖；澤倫斯基警告元旦前恐再有大空襲。",
+ "summary_src": [
+  0,
+  1,
+  2
+ ],
+ "pro": {
+  "stance": "俄方立場：停火大致有遵守，期滿後沒有延長的義務，且指控烏軍違規。（此處多為俄國官方說法，未經獨立查證）",
+  "points": [
+   {
+    "text": "俄方同意耶誕、新年、東正教耶誕三段各48小時的停火，攻擊發生在第一段期滿之後。",
+    "src": [
+     2,
+     5
+    ]
+   },
+   {
+    "text": "俄國國防部稱耶誕停火大致獲得遵守，並指控烏軍違規數千次。",
+    "src": [
+     2,
+     4
+    ]
+   },
+   {
+    "text": "克里姆林宮表示，普丁未收到任何延長停火的具體提議。",
+    "src": [
+     5
+    ]
+   }
+  ]
+ },
+ "con": {
+  "stance": "批評方立場：停火一結束就重啟大規模攻擊，傷及平民與民生設施，削弱和平努力的可信度。",
+  "points": [
+   {
+    "text": "攻擊造成平民死傷，基輔大範圍停水，各地傷亡統計仍有出入。",
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "text": "基輔電力、供水與供暖設施受損，數千棟公寓在低溫中面臨斷暖。",
+    "src": [
+     1
+    ]
+   },
+   {
+    "text": "澤倫斯基認為，俄方在停火前後發動飛彈攻擊，是不尊重美國等夥伴及結束戰爭的努力。",
+    "src": [
+     6
+    ]
+   },
+   {
+    "text": "烏方指俄軍在停火期間就有違規，並造成頓內茨克地區平民死亡。",
+    "src": [
+     4,
+     5
+    ]
+   },
+   {
+    "text": "俄方拒絕延長停火的呼籲，澤倫斯基並警告俄軍正囤積飛彈，準備再發動大型攻擊。",
+    "src": [
+     4,
+     6
+    ]
+   }
+  ]
+ },
+ "support_pct": {
+  "pro": 10,
+  "con": 70,
+  "neutral": 20
+ },
+ "basis": "這是很粗略的推估，不是實測結果。本次搜尋沒有查到PTT、Dcard、Facebook、X、Threads、YouTube的網友留言，也沒有針對此事的民調。比例僅依新聞報導的角度與各方公開表態推測，不能代表實際民意。",
+ "basis_src": [],
+ "confidence": "低",
+ "comparison": [
+  {
+   "aspect": "停火約定",
+   "pro": "攻擊在48小時期滿後，未超出約定時限",
+   "con": "期滿隨即猛攻，有損後續停火互信",
+   "src": [
+    2,
+    6
+   ]
+  },
+  {
+   "aspect": "違規爭議",
+   "pro": "指控烏軍在停火期間多次違規",
+   "con": "指控俄軍違規並造成平民死亡",
+   "src": [
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "aspect": "平民影響",
+   "pro": "搜尋結果未見俄方對本次基輔民生損害的說明",
+   "con": "死傷、停水、斷暖，冬季衝擊尤大",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "aspect": "延長停火",
+   "pro": "稱未收到具體提議",
+   "con": "稱俄方拒絕烏克蘭與歐洲的延長呼籲",
+   "src": [
+    5,
+    6
+   ]
+  },
+  {
+   "aspect": "和平前景",
+   "pro": "仍有兩段停火安排，雙方也進行換俘",
+   "con": "永久停戰談判進展有限，攻勢恐升高",
+   "src": [
+    4,
+    5
+   ]
+  }
+ ],
+ "commentary": "就形式而言，俄方在停火期滿後出手，並未超出約定時限；但「沒有違約」不等於攻擊本身正當，尤其是供水、供暖等民生設施受損，在冬季對平民影響很大，這是俄方說法沒有回應的部分。批評方在平民損害上有較具體的事證，不過停火期間誰違規較多，雙方各執一詞，次數也缺乏獨立查證，不宜直接採信任何一方的數字。另需留意，戰事雙方都有軍事行動，俄國國防部也通報曾攔截烏克蘭無人機，只看單日單方的攻擊，難以呈現全貌。標題的「元旦前恐大空襲」主要來自澤倫斯基的警告，屬於預判而非已發生的事。後續可觀察：元旦前是否出現大規模空襲、12月31日起的第二段停火能否如期執行、基輔供水供暖修復情況，以及美國是否推動延長停火或重啟實質談判。",
+ "sources": [
+  {
+   "title": "耶誕停火結束70分鐘！俄軍飛彈無人機狂轟烏克蘭10地 元旦前恐大空襲",
+   "url": "https://udn.com/news/story/6809/9964172",
+   "site": "聯合新聞網",
+   "date": "2026-12-27 08:20"
+  },
+  {
+   "title": "耶誕停火結束1小時開轟！俄飛彈無人機炸基輔 0度低溫3千棟公寓斷暖",
+   "url": "https://www.chinatimes.com/realtimenews/20261227001150-260408",
+   "site": "中時新聞網",
+   "date": "2026-12-27 10:08"
+  },
+  {
+   "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+   "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+   "site": "NPR",
+   "date": "2026-12-26 17:09"
+  },
+  {
+   "title": "Russian strikes kill at least 5, injure 20 in Ukraine after Christmas ceasefire expires",
+   "url": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448",
+   "site": "ABC News",
+   "date": "2026-12-27 00:56"
+  },
+  {
+   "title": "Russia pounds Ukraine with missiles shortly after Christmas ceasefire ends",
+   "url": "https://www.business-standard.com/world-news/russia-pounds-ukraine-with-missiles-shortly-after-christmas-ceasefire-ends-126122700115_1.html",
+   "site": "Business Standard",
+   "date": "2026-12-27 12:04"
+  },
+  {
+   "title": "俄烏48小時耶誕節停火落幕 和平談判仍陷僵局",
+   "url": "https://www.cna.com.tw/news/aopl/202612260007.aspx",
+   "site": "中央社",
+   "date": "2026-12-26 06:27"
+  },
+  {
+   "title": "Zelensky: Putin's strikes around Christmas send message of disrespect to Ukraine's partners",
+   "url": "https://www.ukrinform.net/rubric-polytics/4199166-zelensky-putins-strikes-around-christmas-send-message-of-disrespect-to-ukraines-partners.html",
+   "site": "Ukrinform",
+   "date": "2026-12-27 00:21"
+  }
+ ],
+ "generated": 1798421234.658373
+}
