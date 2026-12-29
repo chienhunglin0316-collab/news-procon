@@ -1,0 +1,175 @@
+{
+ "found": true,
+ "region": "國外",
+ "category": "國際關係",
+ "summary": "美軍12月28日空襲古巴軍事設施，川普稱「還沒完」，古巴宣布斷交。媒體分析後續可能是以打促談、推動政權更迭或衝突長期化。",
+ "summary_src": [
+  0,
+  2
+ ],
+ "pro": {
+  "stance": "支持者認為軍事施壓能消除安全威脅，並為古巴帶來政治改變的機會。",
+  "points": [
+   {
+    "text": "川普政府稱打擊目的是消除古巴的無人機與飛彈威脅；古巴則否認擁有攻擊性武器。",
+    "src": []
+   },
+   {
+    "text": "邁阿密小哈瓦那有數百名古巴裔民眾上街慶祝，視空襲為推動古巴自由的契機。",
+    "src": [
+     4
+    ]
+   },
+   {
+    "text": "空襲前的佛州國際大學2026年民調顯示，邁阿密古巴裔表態者中有73%希望美國以軍事行動推翻古巴政府。",
+    "src": [
+     6
+    ]
+   },
+   {
+    "text": "有報導指部分古巴民眾抱持審慎樂觀，認為國家需要改變。",
+    "src": [
+     5
+    ]
+   }
+  ]
+ },
+ "con": {
+  "stance": "反對者認為空襲缺乏國會授權、有違國際法，且可能引發更大衝突。",
+  "points": [
+   {
+    "text": "美國民主黨議員與部分共和黨議員批評行動未經國會授權，有違戰爭權力相關規定。",
+    "src": [
+     2
+    ]
+   },
+   {
+    "text": "聯合國秘書長批評空襲違反國際法，歐洲多國也有民眾上街抗議。",
+    "src": [
+     2,
+     7
+    ]
+   },
+   {
+    "text": "哈瓦那有數千人上街譴責空襲，古巴政府也表明不在脅迫下談判。",
+    "src": [
+     0
+    ]
+   },
+   {
+    "text": "前美軍南方司令警告，衝突若升高，古巴可能威脅佛羅里達海峽的商船航行。",
+    "src": [
+     0
+    ]
+   }
+  ]
+ },
+ "support_pct": {
+  "pro": 27,
+  "con": 53,
+  "neutral": 20
+ },
+ "basis": "主要參考YouGov於12月28日對3,891名美國成人的調查（贊成26%、反對52%），其餘歸為未表態並取整估計；共和黨人有54%贊成，黨派差異大。另參考美國議員表態、邁阿密與哈瓦那街頭反應的報導。未查到PTT、Dcard、Threads或YouTube的具體留言，因此比例不代表台灣或全球網路聲量。",
+ "basis_src": [
+  1,
+  2,
+  4
+ ],
+ "confidence": "低",
+ "comparison": [
+  {
+   "aspect": "安全考量",
+   "pro": "打擊無人機與飛彈設施，可先行降低對美威脅。",
+   "con": "古巴否認有攻擊性武器，衝突反可能危及海峽航運。",
+   "src": [
+    0
+   ]
+  },
+  {
+   "aspect": "法律依據",
+   "pro": "川普稱已知會國會。",
+   "con": "批評者指未獲國會授權，也違反國際法。",
+   "src": [
+    2
+   ]
+  },
+  {
+   "aspect": "民意",
+   "pro": "多數共和黨人與邁阿密部分古巴裔支持。",
+   "con": "美國整體受訪者反對多於贊成。",
+   "src": [
+    1,
+    4
+   ]
+  },
+  {
+   "aspect": "古巴政局",
+   "pro": "外部壓力可能促成期待已久的改革。",
+   "con": "也可能激起反美情緒，使政府立場更強硬。",
+   "src": [
+    5,
+    0
+   ]
+  },
+  {
+   "aspect": "長期影響",
+   "pro": "若能以打促談，有機會在有限衝突下達成讓步。",
+   "con": "若談判破局，可能升級為長期對抗。",
+   "src": [
+    0
+   ]
+  }
+ ],
+ "commentary": "支持方的主要力量來自古巴裔社群長年對政治改變的期待，但這個群體的意見不能代表全美，更不能代表古巴境內民眾。政權若更迭，由誰接手、如何維持秩序與供應民生，是支持論點較少回答的問題。反對方在國會授權與國際法上的質疑具體，民調也顯示反對較多；不過只批評動武，同樣需要面對古巴的經濟困境與政治自由如何改善。標題的「荷莫茲2.0」是一種風險情境，目前是警告與推測，不代表航運已經受阻；「三種可能」也不是官方公布的路線。後續可觀察美方是否再度空襲、雙方有無實際接觸、古巴是否軍事報復、美國新國會如何處理戰爭權力，以及海峽航運是否出現異常。事件仍在快速發展，民意也可能隨傷亡與戰事規模改變。",
+ "sources": [
+  {
+   "title": "佛羅里達海峽變荷莫茲2.0？川普開打古巴 下一步有3種可能",
+   "url": "https://udn.com/news/story/125104/9967728",
+   "site": "聯合新聞網",
+   "date": "2026-12-29 09:41"
+  },
+  {
+   "title": "Do you approve or disapprove of the U.S. attacks on Cuba?",
+   "url": "https://yougov.com/en-us/daily-results/20261228-f83b5-1",
+   "site": "YouGov",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Democrats condemn Trump’s Cuba strikes as Republicans offer mixed reactions",
+   "url": "https://spectrumlocalnews.com/us/snplus/military/2026/12/28/cuba-u-s--military-strikes-reactions",
+   "site": "Spectrum News",
+   "date": "2026-12-29 01:11"
+  },
+  {
+   "title": "Republicans divided over Trump's Cuba strikes and war powers",
+   "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions",
+   "site": "Axios",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "邁阿密小哈瓦那數百人慶祝美軍空襲古巴",
+   "url": "https://www.bastillepost.com/hongkong/article/17483496-%E9%82%81%E9%98%BF%E5%AF%86%E5%B0%8F%E5%93%88%E7%93%A6%E9%82%A3%E6%95%B8%E7%99%BE%E4%BA%BA%E6%85%B6%E7%A5%9D%E7%BE%8E%E8%BB%8D%E7%A9%BA%E8%A5%B2%E5%8F%A4%E5%B7%B4",
+   "site": "巴士的報",
+   "date": "2026-12-28 21:15"
+  },
+  {
+   "title": "美國真的打了！ 古巴民眾審慎樂觀：國家需要改變了",
+   "url": "https://news.ltn.com.tw/news/world/breakingnews/5686435",
+   "site": "自由時報",
+   "date": "2026-12-29 09:33"
+  },
+  {
+   "title": "Poll: 59% of Republicans Back Arming Cubans to Overthrow Regime",
+   "url": "https://www.breitbart.com/politics/2026/12/28/cuba-poll-cuban-americans-back-military-action-topple-havana-regime/",
+   "site": "Breitbart",
+   "date": "2026-12-29 07:40"
+  },
+  {
+   "title": "美空襲哈瓦那引反彈 歐洲多國民眾上街高喊「別碰古巴」",
+   "url": "https://www.cna.com.tw/news/aopl/202612290027.aspx",
+   "site": "中央社",
+   "date": "2026-12-29 09:11"
+  }
+ ],
+ "generated": 1798516143.4162333
+}
