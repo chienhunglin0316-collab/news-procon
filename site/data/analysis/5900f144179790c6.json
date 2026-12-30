@@ -1,0 +1,200 @@
+{
+ "found": true,
+ "region": "國外",
+ "category": "國際關係",
+ "summary": "美軍空襲古巴後，聯合國安理會緊急開會。秘書長呼籲停止進一步衝突，美大使為行動辯護，並提出解除禁運的4項條件。",
+ "summary_src": [
+  0,
+  1
+ ],
+ "pro": {
+  "stance": "支持者認為這是針對古巴無人機與飛彈威脅的精準打擊，也可能推動古巴政治改變。",
+  "points": [
+   {
+    "text": "美國駐聯合國大使表示，美軍依總統命令精準打擊古巴攻擊性無人機與飛彈計畫的核心設施。",
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "text": "美方主張，古巴只要開放政治活動、釋放政治犯、撤除壓迫性安全機構並承諾自由公正選舉，即可依美國法律解除禁運。",
+    "src": [
+     0,
+     1
+    ]
+   },
+   {
+    "text": "邁阿密小哈瓦那有數百名古巴裔民眾聚集慶祝，部分人視此為古巴邁向自由的一步。",
+    "src": [
+     5,
+     6
+    ]
+   },
+   {
+    "text": "國務卿盧比歐表示，總統有「義務」對古巴採取行動。",
+    "src": [
+     5,
+     6
+    ]
+   }
+  ]
+ },
+ "con": {
+  "stance": "反對者質疑動武的必要性與正當性，擔心衝突升高。",
+  "points": [
+   {
+    "text": "古巴政府否認構成美方所稱的直接軍事威脅。",
+    "src": [
+     0
+    ]
+   },
+   {
+    "text": "華郵民調中，僅11%受訪美國人認為古巴是嚴重威脅，49%認為根本不是威脅。",
+    "src": [
+     2,
+     3
+    ]
+   },
+   {
+    "text": "YouGov民調中，61%受訪者認為川普動武前應先取得國會授權。",
+    "src": [
+     4
+    ]
+   },
+   {
+    "text": "邁阿密戴德郡郡長要求政府說明攻擊的必要性，並表示「空襲不等於爭取自由的策略」。",
+    "src": [
+     5,
+     6
+    ]
+   },
+   {
+    "text": "英國與法國在安理會緊急會議上拒絕支持美軍行動。",
+    "src": [
+     7
+    ]
+   }
+  ]
+ },
+ "support_pct": {
+  "pro": 26,
+  "con": 56,
+  "neutral": 18
+ },
+ "basis": "主要參考兩項美國民調：華郵為支持27%、反對58%、不確定15%；YouGov為支持26%、反對52%、不確定22%。此比例反映美國民意，不代表台灣或全球網路聲量。本次未查到PTT、Dcard、Facebook、X、Threads或YouTube留言的具體意見。",
+ "basis_src": [
+  2,
+  3,
+  4
+ ],
+ "confidence": "低",
+ "comparison": [
+  {
+   "aspect": "安全理由",
+   "pro": "打擊無人機與飛彈設施，消除威脅",
+   "con": "古巴否認威脅，多數受訪美國人不視為嚴重威脅",
+   "src": [
+    0,
+    2
+   ]
+  },
+  {
+   "aspect": "法律與程序",
+   "pro": "美方稱依總統命令行動",
+   "con": "民調多數認為應先經國會授權",
+   "src": [
+    0,
+    4
+   ]
+  },
+  {
+   "aspect": "民意",
+   "pro": "共和黨支持者多數傾向支持，部分古巴裔慶祝",
+   "con": "整體美國民調反對明顯多於支持",
+   "src": [
+    2,
+    4,
+    6
+   ]
+  },
+  {
+   "aspect": "國際立場",
+   "pro": "美方在安理會為行動辯護",
+   "con": "秘書長籲停止衝突，英法未表支持",
+   "src": [
+    0,
+    7
+   ]
+  },
+  {
+   "aspect": "政治改革",
+   "pro": "以解除禁運為誘因，要求自由選舉等4條件",
+   "con": "有地方首長認為空襲無法構成爭取自由的策略",
+   "src": [
+    0,
+    5
+   ]
+  },
+  {
+   "aspect": "長期影響",
+   "pro": "支持者期待成為古巴改變的契機",
+   "con": "局勢可能僵持，也可能擴大衝突",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "commentary": "正方的主要依據是安全威脅與古巴的人權、政治問題，但這兩者需要分開檢視。解除禁運的4項條件出自美國既有法律，說明的是經濟制裁如何解除，本身不能證明空襲有必要或合法。部分古巴裔的慶祝反映長期的政治訴求，也不能代表整體民意。\n\n反方在威脅證據、國會授權與衝突風險上的質疑較具體，但民調反對不等於行動必然違法，且目前民調是事件後短期內的反應，之後可能變動。反方也需回答：若不動武，如何處理美方所指的武器威脅，以及古巴政治犯與選舉問題。同一份華郵民調顯示，對經濟施壓的支持（45%）高於反對（26%），可見反對空襲不代表反對向古巴施壓。\n\n後續宜觀察美方是否公開威脅證據、傷亡與設施損害的查證結果、國會是否介入、古巴如何回應，以及美方是否再度動武。",
+ "sources": [
+  {
+   "title": "美軍空襲古巴 聯合國召開緊急會議、美大使提解除禁運4要求",
+   "url": "https://www.cna.com.tw/news/aopl/202612300010.aspx",
+   "site": "中央社",
+   "date": "2026-12-30 04:20"
+  },
+  {
+   "title": "美軍空襲古巴聯合國召開緊急會議 美大使提解除禁運4要求",
+   "url": "https://news.ltn.com.tw/news/world/breakingnews/5687414",
+   "site": "自由時報",
+   "date": "2026-12-30 04:30"
+  },
+  {
+   "title": "Most Americans oppose U.S. strikes in Cuba, Washington Post poll finds",
+   "url": "https://www.washingtonpost.com/politics/interactive/2026/12/29/most-americans-oppose-us-strikes-cuba-washington-post-poll-finds/",
+   "site": "Washington Post",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Poll finds Americans oppose US airstrikes on Cuban weapons facilities",
+   "url": "https://thehill.com/policy/defense/6306057-americans-oppose-cuban-strikes-poll/",
+   "site": "The Hill",
+   "date": ""
+  },
+  {
+   "title": "Most Americans disapprove of Cuba strikes as Trump defends attack: Poll",
+   "url": "https://www.washingtonexaminer.com/policy/defense/4846275/most-americans-disapprove-cuba-strikes-poll/",
+   "site": "Washington Examiner",
+   "date": "2026-12-29 08:19"
+  },
+  {
+   "title": "In Miami, US strikes on Cuba draw mixed emotions",
+   "url": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions",
+   "site": "Al Jazeera",
+   "date": "2026-12-29 19:36"
+  },
+  {
+   "title": "Cuban Americans mark US strikes on Cuba with a mix of celebration and concern",
+   "url": "https://www.nbc26.com/us-news/cuban-americans-mark-us-strikes-on-cuba-with-a-mix-of-celebration-and-concern",
+   "site": "NBC26（美聯社）",
+   "date": "2026-12-29 20:17"
+  },
+  {
+   "title": "美空襲古巴引發國際譴責 英法罕見與華府立場分歧",
+   "url": "https://money.udn.com/money/story/5599/9970121",
+   "site": "經濟日報",
+   "date": "2026-12-30 09:55"
+  }
+ ],
+ "generated": 1798595943.9436417
+}
