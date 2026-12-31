@@ -1,0 +1,185 @@
+{
+ "found": true,
+ "region": "國外",
+ "category": "國際關係",
+ "summary": "美軍12月28日依川普命令空襲古巴軍事目標。王毅譴責美方，同日又稱今年是中美關係「歷史性」一年，外媒認為北京對古巴的支持有限。",
+ "summary_src": [
+  0,
+  1,
+  6
+ ],
+ "pro": {
+  "stance": "支持空襲：古巴的無人載具構成威脅，美方有理由先行打擊。",
+  "points": [
+   {
+    "text": "白宮向國會表示，空襲是回應古巴無人武器系統的威脅，目的在保衛美國本土，且未動用地面部隊。",
+    "src": []
+   },
+   {
+    "text": "美國駐聯合國大使在安理會緊急會議上為行動辯護，強調川普下令精準打擊是正確的。",
+    "src": [
+     7
+    ]
+   },
+   {
+    "text": "邁阿密小哈瓦那有古巴裔民眾聚集慶祝，支持者期待此舉有助結束古巴共產政權。",
+    "src": []
+   },
+   {
+    "text": "美國民調中共和黨支持者有過半（YouGov約54%）贊成這次空襲。",
+    "src": []
+   }
+  ]
+ },
+ "con": {
+  "stance": "反對空襲：對主權國家動武缺乏正當性，也有違法與局勢升高的疑慮。",
+  "points": [
+   {
+    "text": "中國、俄羅斯等國譴責美方，法國認為違反國際法，英國表示無法支持。",
+    "src": [
+     1,
+     6
+    ]
+   },
+   {
+    "text": "民主黨人批評政府事前未諮詢國會，參院民主黨領袖舒默認為行動沒有正當理由。",
+    "src": [
+     6
+    ]
+   },
+   {
+    "text": "古巴總統否認美方指控，稱其開戰理由是徹底的誣衊與虛假說法。",
+    "src": [
+     6
+    ]
+   },
+   {
+    "text": "美國多數受訪者不贊成空襲，也不希望再發動更多攻擊。",
+    "src": [
+     5
+    ]
+   },
+   {
+    "text": "PTT軍事板部分網友批評美國是侵略者，或質疑川普是為了轉移焦點而動武。",
+    "src": [
+     3,
+     4
+    ]
+   }
+  ]
+ },
+ "support_pct": {
+  "pro": 27,
+  "con": 55,
+  "neutral": 18
+ },
+ "basis": "主要參考美國民調：YouGov在空襲當天的結果為贊成26%、反對52%、不確定22%；華盛頓郵報民調為支持27%、反對58%。另參考PTT軍事板少量留言，多為批評或嘲諷。這個比例主要反映美國民意，不代表台灣網友；Dcard、Threads、Facebook、YouTube的意見沒有查到。民調調查期間很短，數字可能變動。",
+ "basis_src": [
+  5,
+  3,
+  4
+ ],
+ "confidence": "中",
+ "comparison": [
+  {
+   "aspect": "動武理由",
+   "pro": "古巴無人武器構成威脅，須先行清除",
+   "con": "古巴否認指控，威脅的迫切性受質疑",
+   "src": [
+    6
+   ]
+  },
+  {
+   "aspect": "法律依據",
+   "pro": "白宮已向國會提交戰爭權力通知",
+   "con": "被批違反國際法，且事前未諮詢國會",
+   "src": [
+    6
+   ]
+  },
+  {
+   "aspect": "民意",
+   "pro": "共和黨支持者過半贊成",
+   "con": "整體美國受訪者過半反對",
+   "src": [
+    5
+   ]
+  },
+  {
+   "aspect": "國際反應",
+   "pro": "哥倫比亞、阿根廷等親美政府表示歡迎",
+   "con": "中俄譴責，英法等盟友也未背書",
+   "src": [
+    6
+   ]
+  },
+  {
+   "aspect": "中國因素",
+   "pro": "北京支持多屬表態，美方面臨的直接阻力可能有限",
+   "con": "中方要求停止軍事行動，並表明支持古巴主權",
+   "src": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "aspect": "長期影響",
+   "pro": "可能削弱古巴軍事能力並增加政權壓力",
+   "con": "衝突可能擴大，也可能成為大國動武先例",
+   "src": []
+  }
+ ],
+ "commentary": "標題的「攻打」就目前資訊是指空襲，白宮表示未動用地面部隊，不宜直接理解為全面入侵。正方的關鍵在於古巴無人載具的威脅是否真實且迫切，這需要可查證的情報；只有官方說法，還不足以回答國際法上的質疑。古巴裔社群的歡迎反映對現政權的不滿，但不滿政權與支持外國動武是兩回事。反方在程序與國際法上的論點較具體，不過較少回應：若威脅屬實，還有哪些可行的替代手段。至於王毅的發言，譴責空襲的同時肯定中美關係，可解讀為北京不想讓古巴問題影響對美關係；但這是外媒與評論的推斷，中方並未如此表示。後續可觀察美方是否公布威脅證據、是否再度攻擊、國會能否限制總統動武權，以及中國除了聲明之外有無實質援助。",
+ "sources": [
+  {
+   "title": "川普下令攻打古巴！王毅「一句話」藏玄機　外媒揭中國背後盤算",
+   "url": "https://www.setn.com/news/1963728",
+   "site": "三立新聞",
+   "date": "2026-12-30 16:05"
+  },
+  {
+   "title": "王毅譴責美襲古巴同時讚中美關係 歐媒關注北京立場",
+   "url": "https://www.worldjournal.com/wj/story/121474/9969808",
+   "site": "世界新聞網",
+   "date": "2026-12-30 03:08"
+  },
+  {
+   "title": "共產兄弟遭美痛擊！北京「口頭聲援」古巴就沒了？盤算曝光",
+   "url": "https://news.nextapple.com/international/20261230/AEFDDA2BE30A7331DD68E2660586FE47",
+   "site": "壹蘋新聞網",
+   "date": "2026-12-30 06:46"
+  },
+  {
+   "title": "[情報] 美國剛剛轟炸了古巴",
+   "url": "https://www.ptt.cc/bbs/Military/M.1798442881.A.8CA.html",
+   "site": "PTT Military板",
+   "date": ""
+  },
+  {
+   "title": "Re: [情報] 美國剛剛轟炸了古巴",
+   "url": "https://www.ptt.cc/bbs/Military/M.1798444948.A.8F1.html",
+   "site": "PTT Military板",
+   "date": ""
+  },
+  {
+   "title": "Majority of Americans disapprove of US strikes on Cuba, poll finds",
+   "url": "https://aa.com.tr/en/americas/majority-of-americans-disapprove-of-us-strikes-on-cuba-poll-finds/4174268",
+   "site": "Anadolu Agency",
+   "date": "2026-12-29 11:07"
+  },
+  {
+   "title": "World leaders denounce U.S. airstrikes on Cuba despite Trump claims of \"new and deadly threat\"",
+   "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+   "site": "CBS News",
+   "date": "2026-12-28 21:00"
+  },
+  {
+   "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+   "site": "NPR",
+   "date": "2026-12-29 19:20"
+  }
+ ],
+ "generated": 1798681752.0842202
+}
