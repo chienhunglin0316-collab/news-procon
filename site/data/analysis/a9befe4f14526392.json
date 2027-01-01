@@ -1,0 +1,180 @@
+{
+ "found": true,
+ "region": "國外",
+ "category": "國際關係",
+ "summary": "美國空襲古巴後，傳川普考慮近期恢復對伊朗大規模攻擊，但尚未決定；以色列保持戒備、等待美方拍板，國際油價應聲大漲。",
+ "summary_src": [
+  0,
+  1,
+  3
+ ],
+ "pro": {
+  "stance": "支持或傾向支持者認為，伊朗未讓步，美國應保留甚至動用武力施壓。",
+  "points": [
+   {
+    "text": "伊朗在談判上不讓步，且傳出頻繁在荷莫茲海峽發動攻擊，支持動武者可據此主張需要加大軍事壓力。",
+    "src": [
+     2
+    ]
+   },
+   {
+    "text": "部分 PTT 網友在今年較早的討論中認為，不能讓伊朗擁有核武，而有能力阻止的主要是美國。",
+    "src": []
+   },
+   {
+    "text": "保留恢復攻擊的選項，可能提高美方談判籌碼，促使伊朗讓步。",
+    "src": []
+   },
+   {
+    "text": "共和黨支持者多數力挺川普近期的軍事行動，例如古巴空襲有約六成共和黨人支持（此數字並非針對伊朗）。",
+    "src": [
+     5
+    ]
+   }
+  ]
+ },
+ "con": {
+  "stance": "反對或質疑者認為，再度開戰可能擴大衝突、推高物價，且成效存疑。",
+  "points": [
+   {
+    "text": "伊朗外長表示已準備好重新開戰，伊方並揚言報復，衝突可能擴及中東其他地區。",
+    "src": [
+     3,
+     4
+    ]
+   },
+   {
+    "text": "部分美國政府幕僚擔心能源價格與通膨升高，對再度攻擊能否達成目標也看法分歧。",
+    "src": [
+     4,
+     6
+    ]
+   },
+   {
+    "text": "消息傳出後油價單日漲逾 5%，一般民眾的油費與生活成本可能受影響。",
+    "src": [
+     3
+    ]
+   },
+   {
+    "text": "部分民主黨國會議員打算推動立法，限制總統自行恢復大規模作戰的權限。",
+    "src": [
+     6
+    ]
+   },
+   {
+    "text": "部分 PTT 網友在今年較早的討論中認為，光靠飛彈與轟炸難以讓伊朗屈服，若派地面部隊則傷亡代價很高。",
+    "src": []
+   }
+  ]
+ },
+ "support_pct": {
+  "pro": 27,
+  "con": 56,
+  "neutral": 17
+ },
+ "basis": "沒有查到針對「這次是否再轟伊朗」的民調或網友留言。比例是粗略推估，主要參考《華盛頓郵報》對古巴空襲的民調（反對 58%、支持 27%、不確定 15%），以及該報在伊朗戰爭初期的調查（反對 52%）。另有 Economist/YouGov 古巴民調（贊成 26%、反對 52%）。這些都是美國民意，不代表台灣或全球網路聲量。網友意見只查到 PTT 較早的美伊衝突討論，非本次事件的反應，且無法逐則對應到特定貼文，故未標來源；未查到 Dcard、Facebook、X、Threads 或 YouTube 的相關留言。",
+ "basis_src": [
+  5
+ ],
+ "confidence": "低",
+ "comparison": [
+  {
+   "aspect": "安全考量",
+   "pro": "以武力壓制伊朗核武與海峽威脅",
+   "con": "伊朗揚言應戰，衝突恐擴大",
+   "src": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "aspect": "經濟影響",
+   "pro": "若能確保荷莫茲航道，有助長期能源穩定",
+   "con": "油價已急漲，通膨壓力升高",
+   "src": [
+    3
+   ]
+  },
+  {
+   "aspect": "法律與權限",
+   "pro": "總統可主張依職權保護國家利益",
+   "con": "部分民主黨議員主張應限制總統動武權",
+   "src": [
+    6
+   ]
+  },
+  {
+   "aspect": "民意",
+   "pro": "共和黨支持者較支持川普軍事行動",
+   "con": "近期相關民調顯示反對者居多",
+   "src": [
+    5
+   ]
+  },
+  {
+   "aspect": "外交",
+   "pro": "軍事壓力可能成為談判籌碼",
+   "con": "伊朗稱相關消息與動武會破壞外交努力",
+   "src": [
+    4
+   ]
+  },
+  {
+   "aspect": "可行性",
+   "pro": "傳五角大廈已備妥方案",
+   "con": "幕僚對能否達成目標意見分歧",
+   "src": [
+    1,
+    6
+   ]
+  }
+ ],
+ "commentary": "目前能確定的是川普表示尚未決定，「考慮再轟」多來自媒體引述知情人士，不宜當成已定案的行動。支持施壓的一方，重點在伊朗的核武與航道風險，但需要說明再次轟炸要達成什麼具體目標、何時停止，以及如何應付伊朗報復。質疑的一方指出油價、戰事擴大與國會權限等代價，這些較容易觀察，但也需回答：若不動武，要用什麼方法處理伊朗的威脅與談判僵局。民調方面，手上數字多半針對古巴空襲或戰爭初期，不能直接當作對本次決策的態度。對台灣民眾而言，較切身的是油價、物價與股市波動。後續可觀察川普是否正式下令、荷莫茲海峽通行狀況、美伊是否仍有外交接觸、以色列是否參與，以及美國新國會對戰爭權限的動作。",
+ "sources": [
+  {
+   "title": "才襲古巴…美國考慮近期再轟伊朗 以色列：等川普決定",
+   "url": "https://udn.com/news/story/6809/9974015",
+   "site": "聯合新聞網",
+   "date": "2027-01-01 00:29"
+  },
+  {
+   "title": "川普才攻擊古巴又要對伊朗動武？傳召集國安高層 考慮恢復大規模作戰",
+   "url": "https://money.udn.com/money/story/5599/9972227",
+   "site": "經濟日報",
+   "date": "2026-12-31 07:27"
+  },
+  {
+   "title": "伊朗不讓步又頻襲荷莫茲 川普海湖莊園密商再度動武",
+   "url": "https://tw.news.yahoo.com/%E4%BC%8A%E6%9C%97%E4%B8%8D%E8%AE%93%E6%AD%A5%E5%8F%88%E9%A0%BB%E8%A5%B2%E8%8D%B7%E8%8E%AB%E8%8C%B2-%E5%B7%9D%E6%99%AE%E6%B5%B7%E6%B9%96%E8%8E%8A%E5%9C%92%E5%AF%86%E5%95%86%E5%86%8D%E5%BA%A6%E5%8B%95%E6%AD%A6-061000394.html",
+   "site": "Yahoo奇摩新聞",
+   "date": "2026-12-31 14:10"
+  },
+  {
+   "title": "傳美國擬再對伊朗動武 國際油價聞訊飆漲逾5%",
+   "url": "https://www.cna.com.tw/news/aopl/202612310264.aspx",
+   "site": "中央社",
+   "date": "2026-12-31 18:28"
+  },
+  {
+   "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
+   "url": "https://www.brecorder.com/news/40456274/iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes",
+   "site": "Business Recorder",
+   "date": "2027-01-01 08:38"
+  },
+  {
+   "title": "Most Americans oppose U.S. strikes in Cuba, Washington Post poll finds",
+   "url": "https://www.washingtonpost.com/politics/interactive/2026/12/29/most-americans-oppose-us-strikes-cuba-washington-post-poll-finds/",
+   "site": "Washington Post",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes",
+   "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision",
+   "site": "Axios",
+   "date": "2026-12-31"
+  }
+ ],
+ "generated": 1798768854.362835
+}

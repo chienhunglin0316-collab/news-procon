@@ -1,0 +1,188 @@
+{
+ "found": true,
+ "region": "國外",
+ "category": "國際關係",
+ "summary": "美軍空襲古巴後，川普12/30在海湖莊園召集國安團隊；盧比歐籲古巴達成協議。「卡斯楚家族重掌」仍屬未證實傳聞。",
+ "summary_src": [
+  0,
+  1
+ ],
+ "pro": {
+  "stance": "支持川普政府以軍事與外交壓力迫使古巴達成協議",
+  "points": [
+   {
+    "text": "盧比歐表示美方目的是消除哈瓦那的武力威脅並推動民主進程，無意統治或佔領古巴。",
+    "src": [
+     0
+    ]
+   },
+   {
+    "text": "美方稱空襲目標是古巴的無人機與飛彈能力，認為這些能力對美國構成威脅。",
+    "src": [
+     1,
+     7
+    ]
+   },
+   {
+    "text": "部分古巴裔流亡者對空襲表示歡迎，希望藉此為古巴帶來自由。",
+    "src": [
+     6
+    ]
+   },
+   {
+    "text": "打擊後仍保持聯繫並由盧比歐傳達條件，支持者可視為以壓力換取談判、避免衝突擴大的途徑。",
+    "src": [
+     1,
+     2
+    ]
+   }
+  ]
+ },
+ "con": {
+  "stance": "質疑空襲的正當性，以及與卡斯楚家族交涉能否帶來真正改變",
+  "points": [
+   {
+    "text": "聽取簡報的民主黨議員表示，未看到古巴武器構成迫切威脅的證據。",
+    "src": [
+     7
+    ]
+   },
+   {
+    "text": "早期民調顯示反對空襲的美國人約為支持者的兩倍。",
+    "src": [
+     3,
+     4
+    ]
+   },
+   {
+    "text": "有民主黨眾議員批評政府未知會國會、未經授權就動武，並主張彈劾川普。",
+    "src": [
+     4
+    ]
+   },
+   {
+    "text": "若協議讓卡斯楚家族成員繼續掌權，預料會引起邁阿密古巴流亡社群不滿。",
+    "src": [
+     5
+    ]
+   },
+   {
+    "text": "古巴副外長稱雙方只有「溝通」而無結構化談判，協議前景仍不明。",
+    "src": [
+     1
+    ]
+   }
+  ]
+ },
+ "support_pct": {
+  "pro": 27,
+  "con": 55,
+  "neutral": 18
+ },
+ "basis": "主要參考美國早期民調：華郵調查反對空襲58%、支持27%；YouGov反對52%、支持26%。這些民調問的是空襲，不是協議或卡斯楚家族安排，也不代表台灣民意。另參考美國媒體對古巴裔社群反應的報導。本次未查到PTT、Dcard、Facebook、X、Threads或YouTube的網友留言。",
+ "basis_src": [
+  3,
+  4,
+  5,
+  6
+ ],
+ "confidence": "低",
+ "comparison": [
+  {
+   "aspect": "安全理由",
+   "pro": "消除無人機與飛彈威脅",
+   "con": "議員稱未見迫切威脅證據",
+   "src": [
+    1,
+    7
+   ]
+  },
+  {
+   "aspect": "法律程序",
+   "pro": "政府以威脅為由採取行動",
+   "con": "批評未經國會授權",
+   "src": [
+    1,
+    4
+   ]
+  },
+  {
+   "aspect": "民意",
+   "pro": "共和黨人過半支持空襲",
+   "con": "整體民調反對明顯多於支持",
+   "src": [
+    3,
+    4
+   ]
+  },
+  {
+   "aspect": "談判可行性",
+   "pro": "川普稱盧比歐已傳達條件，聯繫頻繁",
+   "con": "古巴否認有結構化談判",
+   "src": [
+    1
+   ]
+  },
+  {
+   "aspect": "政治轉型",
+   "pro": "盧比歐稱目標包括推動民主",
+   "con": "家族續掌權恐使改革有限",
+   "src": [
+    0,
+    5
+   ]
+  }
+ ],
+ "commentary": "標題中的「恢復卡斯楚家族統治」是最需要保留的部分。目前可見的是傳聞指白宮可能與卡斯楚家族相關人士合作取代現任共黨政府，另有媒體報導盧比歐與勞爾．卡斯楚之孫通話，但都不等於雙方已有安排，也沒有查到達成協議的消息。正方的依據在於施壓可能促成談判，但「威脅有多迫切」仍缺乏公開證據，空襲是否有助談判也有待觀察。反方對授權與證據的質疑具體，不過較少說明若不施壓，要如何促成古巴改變。民調反映的是對空襲的態度，不能直接推論民眾反對談判。後續可留意：美方開出的條件內容、古巴是否承認談判、國會聽證與情報揭露，以及任何方案是否包含選舉、人權與權力移轉的安排。",
+ "sources": [
+  {
+   "title": "(影) 川普召開國安內閣會議 盧比歐籲古共「達成協議」傳將恢復卡斯楚家族統治",
+   "url": "https://newtalk.tw/news/view/2026-12-31/1079642",
+   "site": "Newtalk新聞",
+   "date": "2026-12-31 11:45"
+  },
+  {
+   "title": "Trump says Rubio delivering U.S. 'terms' to Cuba",
+   "url": "https://www.upi.com/Top_News/US/2026/12/30/latam-us-Rubio-delivering-terms-Cuba/1101798606295",
+   "site": "UPI",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "盧比歐傳與卡斯楚孫「小勞爾」通話 美方仍盼與古巴協議",
+   "url": "https://udn.com/news/story/125104/9970090",
+   "site": "聯合新聞網",
+   "date": "2026-12-30 09:48"
+  },
+  {
+   "title": "Trump's Cuba strikes face public skepticism and opposition, poll finds",
+   "url": "https://www.axios.com/2026/12/30/trump-cuba-strikes-poll-americans-oppose",
+   "site": "Axios",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Just 27% of Americans back Trump’s Cuba strike as two polls find broad opposition",
+   "url": "https://www.msn.com/en-us/news/other/just-27-of-americans-back-trump-s-cuba-strike-as-two-polls-find-broad-opposition/ar-AA2kz8Oo",
+   "site": "MSN",
+   "date": ""
+  },
+  {
+   "title": "Exclusive: Rubio's secret squeeze on Raul Castro's Cuba",
+   "url": "https://www.axios.com/2026/02/18/marco-rubio-cuba-secret-talks",
+   "site": "Axios",
+   "date": "2026-02-18"
+  },
+  {
+   "title": "Marco Rubio is reportedly fed up with Cuban exiles who have ‘100 opinions’ even as they celebrate Trump’s strikes on Havana",
+   "url": "https://www.newsbreak.com/knewz-1594593/5099082905551-marco-rubio-is-reportedly-fed-up-with-cuban-exiles-who-have-100-opinions-even-as-they-celebrate-trump-s-strikes-on-havana",
+   "site": "NewsBreak",
+   "date": "2026-12-30 23:36"
+  },
+  {
+   "title": "Trump administration's intel reportedly casts doubt on Cuban weapons threat as Havana braces for further U.S. attacks — latest updates",
+   "url": "https://www.yahoo.com/news/politics/live/trump-says-he-ordered-us-to-launch-precision-strike-on-cuba-live-updates-143038679.html",
+   "site": "Yahoo News",
+   "date": "2027-01-01 08:04"
+  }
+ ],
+ "generated": 1798769003.095304
+}
