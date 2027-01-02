@@ -1,0 +1,179 @@
+{
+ "found": true,
+ "region": "國外",
+ "category": "健康",
+ "summary": "英國世代禁菸規定2027年元旦生效，2009年1月1日以後出生者終身不得合法購買菸品；吸菸本身與電子菸不在此禁令範圍。",
+ "summary_src": [
+  0,
+  6
+ ],
+ "pro": {
+  "stance": "支持者認為應讓新世代從一開始就不接觸菸品，長期降低成癮與健康危害。",
+  "points": [
+   {
+    "text": "禁令逐步阻斷新世代合法取得菸品的管道，目標是在成癮發生前預防。",
+    "src": [
+     0
+    ]
+   },
+   {
+    "text": "ASH委託YouGov於2024年調查13,266名成人，69%支持、12%反對，顯示政策有相當民意基礎。",
+    "src": [
+     2
+    ]
+   },
+   {
+    "text": "法律不追溯剝奪現有成年菸民的購菸資格，2008年底以前出生者仍可購買。",
+    "src": [
+     0
+    ]
+   },
+   {
+    "text": "同時禁止成年人替受限世代代購，有助於減少規避管道。",
+    "src": [
+     0
+    ]
+   }
+  ]
+ },
+ "con": {
+  "stance": "反對者認為禁令限制成年人的選擇，造成年齡差別待遇，且可能助長非法交易。",
+  "points": [
+   {
+    "text": "受限世代成年後仍不能買菸，被質疑侵犯個人自由。",
+    "src": [
+     3
+    ]
+   },
+   {
+    "text": "出生僅差一天，終身購菸資格就不同，公平性受到質疑。",
+    "src": [
+     0,
+     3
+    ]
+   },
+   {
+    "text": "批評者警告需求可能轉向黑市，使非法菸品網絡坐大、政府稅收流失。",
+    "src": [
+     1
+    ]
+   },
+   {
+    "text": "隨著年齡推移，店家須持續查驗成年人的出生日期，代購與身分核驗都是執行難題。",
+    "src": [
+     3
+    ]
+   }
+  ]
+ },
+ "support_pct": {
+  "pro": 60,
+  "con": 27,
+  "neutral": 13
+ },
+ "basis": "這是粗略估計，主要參考英國民調：ASH（倡議禁菸團體）委託的YouGov調查為69%支持、12%反對；反對方團體Freedom Association委託的民調則稱約三分之二反對，其問法與代表性受到ASH批評。考量兩者落差後下修支持比例。本次未查到PTT、Dcard、Facebook、X、Threads或YouTube的網友留言，因此不代表網路實際聲量，也不代表台灣民意。",
+ "basis_src": [
+  2,
+  4
+ ],
+ "confidence": "低",
+ "comparison": [
+  {
+   "aspect": "公共健康",
+   "pro": "阻止新世代開始吸菸，長期可望減少菸害。",
+   "con": "成效尚待驗證，需求可能轉往非法管道。",
+   "src": [
+    0,
+    1
+   ]
+  },
+  {
+   "aspect": "個人自由",
+   "pro": "菸品具成癮性，事前預防有其正當性。",
+   "con": "成年人應能自行決定是否購買合法商品。",
+   "src": [
+    3
+   ]
+  },
+  {
+   "aspect": "公平性",
+   "pro": "以出生年分劃線，不影響原本可購菸者。",
+   "con": "同為成年人，僅因生日不同而權利有別。",
+   "src": [
+    0
+   ]
+  },
+  {
+   "aspect": "執行可行性",
+   "pro": "零售違規有罰則，也禁止代購。",
+   "con": "黑市、代購與身分查驗仍是挑戰。",
+   "src": [
+    0,
+    3
+   ]
+  },
+  {
+   "aspect": "民意",
+   "pro": "ASH委託的民調顯示多數支持。",
+   "con": "反對團體委託的民調得出相反結果。",
+   "src": [
+    2,
+    4
+   ]
+  },
+  {
+   "aspect": "政策範圍",
+   "pro": "鎖定菸品，保留成人使用電子菸的選擇。",
+   "con": "未納入電子菸，新世代仍可能接觸尼古丁。",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "commentary": "支持方的長處是目標明確，且不直接衝擊既有菸民；但民調支持不等於政策有效，主要調查又由倡議團體委託，解讀時應一併考量。反對方提出的自由與公平問題是制度設計的實質爭點，年齡界線造成的差異會隨時間持續存在。黑市風險同樣值得重視，不過「可能擴大」仍屬預測，須與禁令前的非法菸品比例比較才能判斷。雙方也容易忽略，禁止販售不等於禁止吸菸，親友轉讓、境外購買及電子菸替代都會影響成效。後續可觀察青少年與年輕成人的吸菸率、電子菸使用率、非法菸品查緝量、零售端違規情形，以及英國政局變動是否影響法律存續。台灣衛福部於2026年4月表示，是否引進仍須社會共識，會進一步研議；兩地的菸害現況與執法條件不同，不宜直接套用。",
+ "sources": [
+  {
+   "title": "英國無菸世代禁令生效開歐洲先河 2009年後出生者終身禁買菸",
+   "url": "https://www.cna.com.tw/news/aopl/202701010200.aspx",
+   "site": "中央社",
+   "date": "2027-01-01 19:20"
+  },
+  {
+   "title": "Britain's Lifelong Smoking Ban Begins Amid £3.9B Tax Loss Claims and Warning of 'Tobacco Turf-Wars'",
+   "url": "https://www.ibtimes.co.uk/britains-lifelong-smoking-ban-begins-amid-gbp39b-tax-loss-claims-warning-tobacco-turf-wars-1842282",
+   "site": "IBTimes UK",
+   "date": "2027-01-01 19:34"
+  },
+  {
+   "title": "New poll shows every parliamentary constituency in Great Britain backs phasing out sale of tobacco",
+   "url": "https://ash.org.uk/media-centre/news/press-releases/new-poll-shows-every-parliamentary-constituency-in-great-britain-backs-phasing-out-sale-of-tobacco",
+   "site": "ASH",
+   "date": ""
+  },
+  {
+   "title": "英国立法打造“无烟一代”，面临黑市、代购、身份核验等执行挑战",
+   "url": "https://www.jiemian.com/article/14301974.html",
+   "site": "界面新聞",
+   "date": ""
+  },
+  {
+   "title": "Dodgy data: how can polls on the same topic give us such different results",
+   "url": "https://ash.org.uk/media-centre/news/blog/dodgy-data-how-can-polls-on-the-same-topic-give-us-such-different-results",
+   "site": "ASH",
+   "date": ""
+  },
+  {
+   "title": "英國2009年後出生者終身不得買菸 石崇良：研議是否引入台灣",
+   "url": "https://www.cna.com.tw/news/ahel/202604230036.aspx",
+   "site": "中央社",
+   "date": "2026-04-23 09:50"
+  },
+  {
+   "title": "英國無煙世代元旦上路：2009年後出生終身買不到紙菸，電子菸不在禁售範圍",
+   "url": "https://vapetaiwan-media.com/news/uk-smoke-free-generation-new-year-2027-taiwan/",
+   "site": "台灣威卜",
+   "date": "2026-12-31 07:00"
+  }
+ ],
+ "generated": 1798855604.1558454
+}

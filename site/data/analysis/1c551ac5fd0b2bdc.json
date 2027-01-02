@@ -1,0 +1,198 @@
+{
+ "found": true,
+ "region": "國外",
+ "category": "財經",
+ "summary": "川普於2026年12月31日簽署公告，將加拿大乘用車及核心零組件關稅由25%提高到35%，低於先前揚言的50%；豐田與本田受影響最大。",
+ "summary_src": [
+  0,
+  1,
+  2
+ ],
+ "pro": {
+  "stance": "支持加稅者認為，此舉可保護美國汽車產業與勞工，並回應加拿大的作為。",
+  "points": [
+   {
+    "text": "白宮主張，加拿大採取的行動損害美國汽車產業所涉的國家安全，因此需要提高關稅因應。",
+    "src": [
+     3
+    ]
+   },
+   {
+    "text": "支持方表示，這項關稅展現政府捍衛美國汽車業、把美國勞工放在優先位置的決心。",
+    "src": [
+     3
+    ]
+   },
+   {
+    "text": "符合美墨加協定的車輛與零件只就非美國成分課稅，可減輕對使用美國零件者的衝擊。",
+    "src": [
+     2
+    ]
+   },
+   {
+    "text": "稅率定為35%而非先前揚言的50%，可解讀為仍保留談判空間。",
+    "src": [
+     1
+    ]
+   }
+  ]
+ },
+ "con": {
+  "stance": "反對者認為，加稅會推高成本與車價、傷害北美供應鏈，並讓貿易衝突升高。",
+  "points": [
+   {
+    "text": "加拿大總理卡尼批評加稅完全沒有道理，違反美墨加協定義務，加方正研議回應。",
+    "src": [
+     2
+    ]
+   },
+   {
+    "text": "豐田警告，35%關稅的影響遠不只限於加拿大的生產。",
+    "src": [
+     4
+    ]
+   },
+   {
+    "text": "美國民主黨議員批評此舉危及密西根州車廠與勞工，也會推升通膨。",
+    "src": [
+     4
+    ]
+   },
+   {
+    "text": "評論指出，美國消費者可能面臨車價上漲、品質下降的後果。",
+    "src": [
+     5
+    ]
+   },
+   {
+    "text": "美國車廠與供應商也從加拿大進口數十億美元零組件（含引擎），供應鏈恐受壓。",
+    "src": [
+     0,
+     6
+    ]
+   }
+  ]
+ },
+ "support_pct": {
+  "pro": 18,
+  "con": 62,
+  "neutral": 20
+ },
+ "basis": "這是粗略推估。未查到針對本次35%汽車關稅的民調，也未查到PTT、Dcard、Reddit等平台的網友留言。比例參考先前對加拿大關稅的民調：Reuters/Ipsos顯示美國人約20%支持、57%反對；另一跨境民調顯示56%美國人、83%加拿大人認為對加關稅是錯誤。另參考新聞中的政府、業者、議員與評論者表態。上述民調不代表台灣民意。",
+ "basis_src": [
+  7,
+  8
+ ],
+ "confidence": "低",
+ "comparison": [
+  {
+   "aspect": "經濟影響",
+   "pro": "有利保護美國本土汽車生產與就業",
+   "con": "成本上升，車價與通膨壓力增加",
+   "src": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "aspect": "供應鏈",
+   "pro": "僅課非美國成分，減輕部分衝擊",
+   "con": "美國車廠依賴加國引擎等零件",
+   "src": [
+    0,
+    2
+   ]
+  },
+  {
+   "aspect": "法律依據",
+   "pro": "白宮以汽車產業國安受損為由",
+   "con": "加方主張違反美墨加協定",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "aspect": "民意",
+   "pro": "先前民調中支持者約兩成",
+   "con": "先前民調中過半美國人反對",
+   "src": [
+    7,
+    8
+   ]
+  },
+  {
+   "aspect": "長期影響",
+   "pro": "可能促使生產移往美國（推論）",
+   "con": "加方報復恐使貿易戰擴大",
+   "src": [
+    9
+   ]
+  }
+ ],
+ "commentary": "正方的主要理由是保護本土產業與勞工，對重視製造業就業的人有一定說服力；但本次搜尋到的支持說法多來自官方，缺少能證明加稅可增加多少產能或工作的具體數據。反方在成本、供應鏈與條約義務上的論點較具體，不過車價實際漲多少，仍要看車廠自行吸收多少、產線能否調整；有分析認為豐田與本田初期可能先吸收部分成本。反方也較少回應美國對本土產能流失的顧慮。另外，現有民調多針對整體對加關稅，而非這次汽車措施，不宜直接當成對本案的民意。後續可觀察：新稅率實際生效日（據報導為聯邦公報公布細節後一週內）、加拿大的反制內容（安大略省長主張對美車同樣課35%）、美加是否重啟談判，以及豐田、本田的定價與生產調整。",
+ "sources": [
+  {
+   "title": "貿易戰升溫！美升高加國汽車關稅至35％ 豐田與本田衝擊最大",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5689994",
+   "site": "自由財經",
+   "date": "2027-01-01 22:04"
+  },
+  {
+   "title": "Trump to slap 35% tariff on Canadian cars and auto parts",
+   "url": "https://www.nbcnews.com/business/economy/trump-hit-canadian-cars-auto-parts-35-tariff-rcna617286",
+   "site": "NBC News",
+   "date": "2027-01-01 10:20"
+  },
+  {
+   "title": "Trump raises tariffs on Canadian autos and parts to 35 percent",
+   "url": "https://theinference.org/article/trump-raises-tariffs-on-canadian-autos-and-parts-to-35-percent",
+   "site": "The Inference",
+   "date": "2027-01-02 00:22"
+  },
+  {
+   "title": "US Raises Tariffs on Canadian Autos and Auto Parts to 35%",
+   "url": "https://ca.headtopics.com/news/us-raises-tariffs-on-canadian-autos-and-auto-parts-to-35-91186773",
+   "site": "Headtopics",
+   "date": "2027-01-02 05:26"
+  },
+  {
+   "title": "'Wrong direction': Industry, Democrats slam Trump Canada tariff hike",
+   "url": "https://finance.yahoo.com/economy/policy/articles/wrong-direction-industry-democrats-slam-020926755.html",
+   "site": "Yahoo Finance",
+   "date": "2027-01-01 10:09"
+  },
+  {
+   "title": "Trump's New 35% Tariffs on Canadian Auto Imports",
+   "url": "https://reason.com/volokh/2027/01/01/trumps-new-35-tariffs-on-canadian-auto-imports/",
+   "site": "Reason (Volokh Conspiracy)",
+   "date": "2027-01-02 06:23"
+  },
+  {
+   "title": "美祭35％重稅 鍘加國汽車",
+   "url": "https://www.ctee.com.tw/news/20270102700068-439901",
+   "site": "工商時報",
+   "date": "2027-01-02 03:00"
+  },
+  {
+   "title": "Only 20% of Americans Back Trump's New Canada Tariffs — 57% Oppose Them: Reuters/Ipsos",
+   "url": "https://trendonomist.com/%E2%81%A0carneys-liberals-sweep-all-3-byelections-as-conservatives-crash-to-13-in-tariff-hit-quebec-seat/",
+   "site": "Trendonomist",
+   "date": "2026-09-02 01:11"
+  },
+  {
+   "title": "Majority of Americans, Canadians agree Trump's tariffs were wrong: Poll",
+   "url": "https://www.yahoo.com/news/politics/articles/majority-americans-canadians-agree-trump-141349746.html",
+   "site": "Yahoo News",
+   "date": "2026-09-23 22:13"
+  },
+  {
+   "title": "Trump Raises Canada Auto Tariffs to 35%, Not 50%: What Changes, When It Starts and How Carney May Respond",
+   "url": "https://www.ibtimes.com.au/trump-raises-tariffs-canadian-cars-auto-parts-1882667",
+   "site": "IBTimes Australia",
+   "date": "2027-01-02 00:06"
+  }
+ ],
+ "generated": 1798855560.5833244
+}
